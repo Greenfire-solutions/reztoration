@@ -9,6 +9,8 @@ import { TreatyStore } from './lib/treaty-store.mjs';
 import { Today } from './lib/today.mjs';
 import { Places, STATES } from './lib/places.mjs';
 import { RateLimit, visitorIp } from './lib/ratelimit.mjs';
+import { MakeRight } from './lib/make-right.mjs';
+import { Signatures } from './lib/signatures.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 8600);
@@ -21,6 +23,37 @@ const lib = new Library(root);
 const treaties = new TreatyStore(root, lib);
 const today = new Today(root, lib);
 const places = new Places(root, lib, treaties, today);
+const makeRight = new MakeRight(root);
+// Signatures live outside the code (deploy keeps them in /var/lib/reztoration); never in git.
+const signatures = new Signatures(process.env.REZ_SIGNATURES_DIR || path.join(root, 'data/signatures'), { perHour: Number(process.env.REZ_SIGNS_PER_HOUR || 20) });
+const MAX_BODY = 4096;
+function readJson(req) {
+  return new Promise((resolve) => {
+    let size = 0; const chunks = [];
+    // Too large: answer at once and let the rest drain, so the client still gets its 413.
+    req.on('data', (c) => { size += c.length; if (size > MAX_BODY) { chunks.length = 0; resolve({ tooBig: true }); } else chunks.push(c); });
+    req.on('end', () => { if (size > MAX_BODY) return; try { resolve({ body: JSON.parse(Buffer.concat(chunks).toString('utf8')) }); } catch { resolve({ bad: true }); } });
+    req.on('error', () => resolve({ bad: true }));
+  });
+}
+// Signing is only for a treaty with a documented wrong (or a nation's documented account).
+const signable = (id) => { const t = treaties.treaty(id); return t && t.canSign && !t.sameEventAs ? t : null; };
+async function handlePost(req, res, p) {
+  if (!String(req.headers['content-type'] || '').startsWith('application/json')) return send(res, 415, { error: 'send JSON' });
+  const { body, tooBig, bad } = await readJson(req);
+  if (tooBig) return send(res, 413, { error: 'too large' });
+  if (bad || !body || typeof body !== 'object') return send(res, 400, { error: 'not JSON' });
+  if (p === '/api/sign') {
+    if (!signable(String(body.treaty || ''))) return send(res, 404, { error: 'This treaty is not open for signatures.' });
+    const r = signatures.sign(body, visitorIp(req, behindProxy));
+    return r.ok ? send(res, 200, { ...r, ...signatures.publicFor(body.treaty) }) : send(res, r.status, { error: r.error });
+  }
+  if (p === '/api/unsign') {
+    const r = signatures.remove(body.id, body.token);
+    return r.ok ? send(res, 200, r) : send(res, r.status, { error: r.error });
+  }
+  return send(res, 404, { error: 'unknown api' });
+}
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
 const STATIC = [
@@ -60,6 +93,11 @@ const server = http.createServer((req, res) => {
     res.writeHead(429, { 'content-type': 'application/json', 'retry-after': '60' });
     return res.end(JSON.stringify({ error: 'too many requests; try again in a minute' }));
   }
+  if (req.method === 'POST') {
+    if (!p.startsWith('/api/')) return send(res, 405, { error: 'not allowed' });
+    return handlePost(req, res, p).catch((e) => { console.error(e); send(res, 500, { error: 'server error' }); });
+  }
+  if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, { error: 'not allowed' });
   try {
     // Identity without disclosure: no folder path or process number. A test or launcher that must know
     // the server is its own starts it with REZ_INSTANCE=<random> and looks for that token here.
@@ -98,8 +136,20 @@ const server = http.createServer((req, res) => {
     }
     const one = (out, what) => (out ? send(res, 200, out) : send(res, 404, { error: `unknown ${what}` }));
     if (p === '/api/treaties') return send(res, 200, treaties.summary());
-    if (p === '/api/broken') return send(res, 200, treaties.broken());
-    if (p.startsWith('/api/treaty/')) return one(treaties.treaty(dec(p.slice(12))), 'treaty');
+    if (p === '/api/broken') { const b = treaties.broken(); const n = signatures.counts(); for (const c of b.cards) c.signatures = n[c.id] || 0; return send(res, 200, b); }
+    if (p === '/api/signatures') return send(res, 200, signatures.counts());
+    if (p.startsWith('/api/signatures/')) return send(res, 200, signatures.publicFor(dec(p.slice(16))));
+    if (p.startsWith('/api/treaty/')) {
+      const t = treaties.treaty(dec(p.slice(12)));
+      if (!t) return send(res, 404, { error: 'unknown treaty' });
+      if (t.canSign) {
+        const primary = t.sameEventAs ? treaties.treaty(t.sameEventAs.id) : t;
+        t.signFor = primary.id;
+        t.makeRight = makeRight.forTreaty(primary.presentDayTribes, [primary.id, ...primary.alsoRecordedAs.map((x) => x.id)]);
+        t.signatures = signatures.publicFor(primary.id);
+      }
+      return send(res, 200, t);
+    }
     if (p.startsWith('/api/cession/')) return one(treaties.cession(dec(p.slice(13))), 'cession');
     if (p === '/api/today') return send(res, 200, today.map());
     if (p === '/api/businesses') {

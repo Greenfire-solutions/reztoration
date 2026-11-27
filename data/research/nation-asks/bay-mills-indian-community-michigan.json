@@ -1,0 +1,41 @@
+{
+  "nation": "Bay Mills Indian Community, Michigan",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "baymills.org Enbridge Information Portal",
+    "BMIC press release May 11, 2021 (via indianz.com)",
+    "web search: 1836 treaty fishing rights, US v. Michigan",
+    "UN DESA paper by President Gravelle (blocked, 403)"
+  ],
+  "asks": [
+    {
+      "ask": "Bay Mills Indian Community banished Enbridge's Line 5 pipelines from its reservation and its 1836 Treaty ceded lands and waters, including the Straits of Mackinac, and asks the State, the United States and other tribes to enforce it.",
+      "remedy": "rights-honored",
+      "speaker": "nation-resolution",
+      "who": "Bay Mills Executive Council, banishment resolution of May 10, 2021; President Whitney Gravelle",
+      "date": "2021-05-10",
+      "treaties": [
+        "kappler-458"
+      ],
+      "quote": "Enbridge's continued harm to our treaty rights, our environment, our history, our citizens, and our culture",
+      "source": {
+        "title": "BMIC bans Enbridge pipelines from the Straits (press release)",
+        "url": "https://indianz.com/News/wp-content/uploads/2021/05/24/baymills051121.pdf",
+        "publisher": "Bay Mills Indian Community"
+      }
+    },
+    {
+      "ask": "Bay Mills Indian Community supports decommissioning the Enbridge Line 5 oil pipeline under the Straits of Mackinac.",
+      "remedy": "rights-honored",
+      "speaker": "nation-resolution",
+      "who": "Bay Mills Tribal Council, Certificate of Tribal Council Action, 2015",
+      "date": "2015",
+      "treaties": [],
+      "source": {
+        "title": "Enbridge Information Portal",
+        "url": "https://www.baymills.org/enbridge-information-portal",
+        "publisher": "Bay Mills Indian Community"
+      }
+    }
+  ]
+}

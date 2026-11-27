@@ -1,0 +1,39 @@
+{
+  "nation": "Crow Tribe of Montana",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "NARF page on the Crow Tribe amicus brief in Herrera v. Wyoming",
+    "Senate Indian Affairs testimony of Chairman Carl Venne (May 2008)",
+    "web search: chairman testimony, 1868 treaty, land"
+  ],
+  "asks": [
+    {
+      "ask": "The Crow Tribe told the Supreme Court that its 1868 treaty right to hunt on the lands it gave up, including the Big Horn Mountains, still stands and must be honored.",
+      "remedy": "rights-honored",
+      "speaker": "nation-lawsuit",
+      "who": "Crow Tribe, amicus curiae brief in Herrera v. Wyoming, September 2018",
+      "date": "2018-09-11",
+      "treaties": [
+        "kappler-1016"
+      ],
+      "source": {
+        "title": "Herrera v. Wyoming (Crow Tribe amicus)",
+        "url": "https://narf.org/?p=5230",
+        "publisher": "Native American Rights Fund (counsel for the Crow Tribe)"
+      }
+    },
+    {
+      "ask": "The Crow Nation asked Congress to pass the Crow Tribe Land Restoration Act, a program and loan of up to $380 million for the Nation to buy back land on its reservation from willing sellers.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "Chairman Carl Venne, Senate Committee on Indian Affairs oversight hearing on Indian energy development, May 1, 2008",
+      "date": "2008-05-01",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of Chairman Carl Venne, Crow Nation",
+        "url": "https://www.indian.senate.gov/wp-content/uploads/upload/files/CarlVennetestimony.pdf",
+        "publisher": "US Senate Committee on Indian Affairs"
+      }
+    }
+  ]
+}

@@ -11,6 +11,9 @@ import { isSacred, itemBlocked, plantUseBlocked } from '../lib/protocols.mjs';
 import { checkBusiness } from '../lib/businesses.mjs';
 import { checkFinding } from '../lib/treaties.mjs';
 import { RateLimit, visitorIp } from '../lib/ratelimit.mjs';
+import { checkAsks } from '../lib/asks.mjs';
+import { Signatures } from '../lib/signatures.mjs';
+import os from 'node:os';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORT = Number(process.env.TEST_PORT || 8602);
@@ -29,10 +32,12 @@ const json = async (p) => { const r = await get(p); assert.equal(r.status, 200, 
 const q = (s) => encodeURIComponent(s);
 
 const INSTANCE = randomUUID();
+// Signatures go to a throwaway folder, never the project's.
+const SIGDIR = fs.mkdtempSync(path.join(os.tmpdir(), 'rez-sig-'));
 before(async () => {
   // Refuse to test against a stranger already on the port.
   try { const r = await fetch(`${BASE}/api/whoami`); if (r.ok) throw new Error(`port ${PORT} is already taken; set TEST_PORT`); } catch (e) { if (String(e.message).includes('taken')) throw e; }
-  srv = spawn(process.execPath, ['server.mjs'], { cwd: root, env: { ...process.env, PORT: String(PORT), REZ_INSTANCE: INSTANCE }, stdio: ['ignore', 'pipe', 'pipe'] });
+  srv = spawn(process.execPath, ['server.mjs'], { cwd: root, env: { ...process.env, PORT: String(PORT), REZ_INSTANCE: INSTANCE, REZ_SIGNATURES_DIR: SIGDIR, REZ_SIGNS_PER_HOUR: '5' }, stdio: ['ignore', 'pipe', 'pipe'] });
   let err = '';
   srv.stderr.on('data', (d) => { err += d; });
   for (let i = 0; i < 60; i++) {
@@ -41,7 +46,7 @@ before(async () => {
   }
   throw new Error(`server did not start: ${err}`);
 });
-after(() => srv?.kill());
+after(() => { srv?.kill(); fs.rmSync(SIGDIR, { recursive: true, force: true }); });
 
 test('whoami names this app and this server, and nothing about the machine', async () => {
   const w = await json('/api/whoami');
@@ -437,4 +442,112 @@ test('the visitor address trusts the proxy header only from the proxy itself', (
   assert.equal(visitorIp(req('127.0.0.1', '6.6.6.6, 203.0.113.9'), true), '203.0.113.9', 'Caddy appends the real address last');
   assert.equal(visitorIp(req('198.51.100.7', '1.2.3.4'), true), '198.51.100.7', 'a header from the open internet is ignored');
   assert.equal(visitorIp(req('127.0.0.1', '1.2.3.4'), false), '127.0.0.1', 'not behind a proxy: the header is ignored');
+});
+
+// ---------- making it right, and signing ----------
+const post = async (p, data, type = 'application/json') => {
+  const r = await fetch(BASE + p, { method: 'POST', headers: { 'content-type': type }, body: typeof data === 'string' ? data : JSON.stringify(data) });
+  return { status: r.status, body: await r.json().catch(() => ({})) };
+};
+const SIGN = { treaty: 'kappler-1006', name: 'Ada Lovelace', town: 'Rapid City', state: 'SD', consent: true, elapsed: 5000 };
+
+test('a broken treaty carries its plain lines, the ways to make it right and its signatures', async () => {
+  const t = await json('/api/treaty/kappler-1006');
+  assert.equal(t.canSign, true);
+  assert.equal(t.signFor, 'kappler-1006');
+  for (const k of ['promised', 'happened', 'today']) assert.ok(t.plain[k], `plain.${k}`);
+  assert.ok(Array.isArray(t.makeRight.asks) && Array.isArray(t.makeRight.alsoAsked));
+  assert.equal(t.makeRight.remedies.length, 7, 'the seven remedies');
+  for (const r of t.makeRight.remedies) { assert.ok(r.title && r.plain, r.id); for (const x of r.examples || []) assert.match(x.source.url, /^https:/); }
+  assert.equal(typeof t.signatures.count, 'number');
+});
+
+test('a treaty with no documented wrong cannot be signed', async () => {
+  const s = await json('/api/treaties');
+  const nb = s.treaties.find((t) => t.status === 'no-breach-found');
+  const t = await json(`/api/treaty/${q(nb.id)}`);
+  assert.equal(t.canSign, false);
+  assert.equal(t.makeRight, undefined);
+  assert.equal((await post('/api/sign', { ...SIGN, treaty: nb.id, device: 'x1' })).status, 404);
+});
+
+test('signing: refused without a name, a town, consent, or when too fast or a bot', async () => {
+  for (const bad of [{ name: '' }, { town: '' }, { consent: false }, { elapsed: 300 }, { website: 'http://spam' }, { email: 'not-an-email' }]) {
+    const r = await post('/api/sign', { ...SIGN, ...bad, device: `bad-${Object.keys(bad)[0]}` });
+    assert.equal(r.status, 400, JSON.stringify(bad));
+    assert.ok(r.body.error);
+  }
+  assert.equal((await post('/api/sign', 'name=x', 'application/x-www-form-urlencoded')).status, 415);
+  assert.equal((await post('/api/sign', '{not json')).status, 400);
+  assert.equal((await post('/api/sign', JSON.stringify({ ...SIGN, name: 'x'.repeat(5000) }))).status, 413);
+  assert.equal((await fetch(BASE + '/api/sign', { method: 'PUT' })).status, 405);
+});
+
+test('signing: once per person, shown as first name and initial, never an email, and can be taken back', async () => {
+  const r = await post('/api/sign', { ...SIGN, email: 'Ada@Example.org', updates: true, device: 'dev-ada' });
+  assert.equal(r.status, 200, JSON.stringify(r.body));
+  assert.ok(r.body.id && r.body.token);
+  assert.equal(r.body.count, 1);
+  assert.deepEqual(r.body.recent[0], { name: 'Ada L.', place: 'Rapid City, SD', date: new Date().toISOString().slice(0, 10) });
+  // same email from another device, or the same device with no email: refused
+  assert.equal((await post('/api/sign', { ...SIGN, email: 'ada@example.org', device: 'dev-other' })).status, 409);
+  assert.equal((await post('/api/sign', { ...SIGN, name: 'Someone Else', device: 'dev-ada' })).status, 409);
+  const pub = await json('/api/signatures/kappler-1006');
+  assert.equal(pub.count, 1);
+  assert.ok(!JSON.stringify(pub).includes('example.org'), 'no email in the public list');
+  assert.ok(!JSON.stringify(pub).includes('Lovelace'), 'no full surname in the public list');
+  assert.equal((await json('/api/signatures'))['kappler-1006'], 1);
+  assert.equal((await json('/api/broken')).cards.find((c) => c.id === 'kappler-1006').signatures, 1);
+  assert.equal((await post('/api/unsign', { id: r.body.id, token: 'wrong' })).status, 404);
+  const u = await post('/api/unsign', { id: r.body.id, token: r.body.token });
+  assert.equal(u.status, 200);
+  assert.equal(u.body.count, 0);
+  // taken back, so the same person may sign again
+  assert.equal((await post('/api/sign', { ...SIGN, email: 'ada@example.org', device: 'dev-ada' })).status, 200);
+});
+
+test('signing: one connection is capped per hour', async () => {
+  let last;
+  for (let i = 0; i < 6; i++) last = await post('/api/sign', { ...SIGN, treaty: 'kappler-602', name: `Person ${i}`, device: `cap-${i}` });
+  assert.equal(last.status, 429);
+});
+
+test('signatures survive a restart, removals included, and the nation list has no emails', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rez-sig-unit-'));
+  try {
+    const a = new Signatures(dir);
+    const one = a.sign({ ...SIGN, email: 'x@y.org', updates: true, device: 'd1' }, '1.1.1.1');
+    const two = a.sign({ ...SIGN, name: 'Bo Diddley', device: 'd2' }, '1.1.1.1');
+    a.remove(two.id, two.token);
+    fs.appendFileSync(path.join(dir, 'signatures.jsonl'), '{"op":"sign","torn');
+    const b = new Signatures(dir);
+    assert.equal(b.count('kappler-1006'), 1);
+    assert.equal(b.forNation('kappler-1006')[0].name, 'Ada Lovelace');
+    assert.ok(!JSON.stringify(b.forNation('kappler-1006')).includes('x@y.org'));
+    assert.deepEqual(b.updatesList().map((x) => x.email), ['x@y.org']);
+    assert.equal(b.remove(one.id, one.token).ok, true);
+    assert.equal((fs.statSync(dir).mode & 0o777).toString(8), '700');
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('protocol 16: an ask is shown only in the nation\'s own voice, with a source', () => {
+  const ok = { ask: 'The Tribe asks for the land back.', remedy: 'land-back', speaker: 'nation-government', who: 'Tribal Council', source: { url: 'https://example.org/r' }, treaties: [] };
+  assert.equal(checkAsks({ nation: 'X', searchedAt: '2026-11-27', asks: [ok] }).asks.length, 1);
+  for (const bad of [{ speaker: 'journalist' }, { speaker: 'activist-group' }, { source: { url: 'http://x.org' } }, { source: {} }, { remedy: 'magic' }, { ask: 'a — b' }, { ask: 'w '.repeat(46) }]) {
+    assert.equal(checkAsks({ nation: 'X', searchedAt: '2026-11-27', asks: [{ ...ok, ...bad }] }).asks.length, 0, JSON.stringify(bad));
+  }
+});
+
+test('every nation-asks file and the remedies pass their checks', () => {
+  const dir = path.join(root, 'data/research/nation-asks');
+  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.json')) : []) {
+    const r = checkAsks(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
+    assert.deepEqual(r.problems, [], f);
+  }
+  const rem = JSON.parse(fs.readFileSync(path.join(root, 'data/research/remedies.json'), 'utf8'));
+  assert.ok(!JSON.stringify(rem).includes('—'), 'no em dash in the remedies');
+});
+
+test('signatures are never committed', () => {
+  assert.match(fs.readFileSync(path.join(root, '.gitignore'), 'utf8'), /^data\/signatures\/$/m);
 });

@@ -1,0 +1,77 @@
+{
+  "nation": "Oglala Sioux Tribe of the Pine Ridge Reservation, South Dakota",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Senate testimony of President Frank Star Comes Out on S. 2088 (July 2023) and House testimony on H.R. 3371 (June 2023)",
+    "Standing Rock Sioux Tribe release on the Black Hills National Forest MOU (Aug 2024)",
+    "Dakota News Now on the nine-tribe Pe' Sla drilling lawsuit (May 2026)",
+    "ICT on the draft He Sapa Restoration Act and on the 2025 FOIA request",
+    "web search: Black Hills resolutions, award refusal"
+  ],
+  "asks": [
+    {
+      "ask": "The Oglala Sioux Tribe refuses the Black Hills award because it did not return the land, and with the other Lakota nations it keeps seeking the return of the Black Hills.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "President Frank Star Comes Out, Senate Committee on Indian Affairs, S. 2088, July 19, 2023",
+      "date": "2023-07-19",
+      "treaties": [
+        "kappler-1006",
+        "cession-1876-09-26-arapaho-northern-cheyenne-sioux"
+      ],
+      "quote": "We declined to accept the award because it did not include the return of land by the United States",
+      "source": {
+        "title": "Testimony of Frank Star Comes Out, President, Oglala Sioux Tribe, on S. 2088",
+        "url": "https://www.indian.senate.gov/sites/default/files/2023-07-19-HRG-Testimony-StarComesOut.pdf",
+        "publisher": "US Senate Committee on Indian Affairs"
+      }
+    },
+    {
+      "ask": "The Oglala Sioux Tribe asks Congress to place the 40 acres at Wounded Knee it bought with the Cheyenne River Sioux Tribe in restricted fee status, protected as Indian country and kept free of commercial development.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "President Frank Star Comes Out, Senate Committee on Indian Affairs, S. 2088, July 19, 2023",
+      "date": "2023-07-19",
+      "treaties": [
+        "kappler-1006"
+      ],
+      "source": {
+        "title": "Testimony of Frank Star Comes Out, President, Oglala Sioux Tribe, on S. 2088",
+        "url": "https://www.indian.senate.gov/sites/default/files/2023-07-19-HRG-Testimony-StarComesOut.pdf",
+        "publisher": "US Senate Committee on Indian Affairs"
+      }
+    },
+    {
+      "ask": "The Oglala Sioux Tribe signed an agreement with the US Forest Service to co-steward the Black Hills National Forest, asserting its continuing treaty rights under the 1851 and 1868 Fort Laramie treaties.",
+      "remedy": "co-management",
+      "speaker": "nation-government",
+      "who": "Oglala Sioux Tribe, one of eight Oceti Sakowin tribal governments signing the Black Hills National Forest MOU, August 22, 2024",
+      "date": "2024-08-22",
+      "treaties": [
+        "kappler-602",
+        "kappler-1006"
+      ],
+      "source": {
+        "title": "Eight Oceti Sakowin Leaders Sign Memorandum of Understanding (Black Hills National Forest MOU)",
+        "url": "https://www.standingrock.org/wp-content/uploads/2024/08/Black-Hills-National-Forest-MOU-01-SRST-08.26.24-2.pdf",
+        "publisher": "Standing Rock Sioux Tribe"
+      }
+    },
+    {
+      "ask": "The Oglala Sioux Tribe joined eight other Oceti Sakowin tribes in suing the US Forest Service to stop approved exploratory graphite drilling near Pe' Sla in the Black Hills, land the tribes say they never ceded.",
+      "remedy": "consent",
+      "speaker": "nation-lawsuit",
+      "who": "Oglala Sioux Tribe (President Frank Star Comes Out), one of nine tribal plaintiffs in a federal lawsuit against the US Forest Service, 2026",
+      "date": "2026",
+      "treaties": [
+        "kappler-1006",
+        "cession-1876-09-26-arapaho-northern-cheyenne-sioux"
+      ],
+      "source": {
+        "title": "Nine Native American tribes sue US Forest Service over approval of drilling at sacred site",
+        "url": "https://www.dakotanewsnow.com/2026/05/02/nine-native-american-tribes-sue-us-forest-service-over-approval-drilling-sacred-site/?outputType=amp",
+        "publisher": "Dakota News Now"
+      }
+    }
+  ]
+}

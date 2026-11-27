@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-LISC2v1R94i6G5TO2ZfX7kL9O6LzktVbLzzZapzId28='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; media-src https:; frame-src https://archive.org; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Reztoration</title>
+<title>Reztoration: broken treaties, and how to make them right</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.svg">
@@ -20,35 +20,44 @@
 <header class="top" id="top">
   <div class="brand">
     <h1>Reztoration</h1>
-    <p>The land, by the nations who belong to it</p>
+    <p>Broken treaties, and how to make them right</p>
   </div>
   <div class="search">
-    <input id="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" placeholder="Search a nation, treaty, business or town" aria-label="Search everything" autocomplete="off">
+    <input id="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" placeholder="Search a treaty, a nation, a state or a town" aria-label="Search everything" autocomplete="off">
     <ul id="results" hidden role="listbox" aria-label="Search results"></ul>
     <span id="results-count" class="sr" aria-live="polite"></span>
   </div>
-  <div class="mode" role="group" aria-label="Map era">
-    <button data-mode="then" class="on" title="The homelands, and the treaties that took them">Then</button>
-    <button data-mode="today" title="Nations today, and Native businesses to support">Today</button>
-  </div>
-  <a class="libbtn" href="#where">Where am I?</a>
-  <a class="libbtn" href="#library/art">Library</a>
-  <a class="libbtn brokenbtn" href="#broken">Broken treaties</a>
+  <a class="libbtn brokenbtn" href="#broken">List of broken treaties</a>
+  <details class="moremenu">
+    <summary class="libbtn">More</summary>
+    <div class="menu">
+      <div class="mode" role="group" aria-label="What the map shows">
+        <button data-mode="then" class="on" title="Land taken by treaty, coloured by what was found">Treaties map</button>
+        <button data-mode="today" title="Nations today, and Native businesses to support">Nations today</button>
+      </div>
+      <a href="#where">What land am I on?</a>
+      <a href="#treaties">Every treaty, broken or not</a>
+      <a href="#businesses">Native businesses</a>
+      <a href="#library/art">Library: art, films, stories</a>
+      <button type="button" class="about-open">How this works</button>
+    </div>
+  </details>
 </header>
 
 <div id="tip" hidden></div>
 
 <section id="welcome" hidden role="dialog" aria-modal="true" aria-labelledby="welcome-title">
   <button class="x" aria-label="Close">×</button>
-  <h2 id="welcome-title">The land, by the nations who belong to it</h2>
-  <p id="welcome-lede">Every coloured shape is a homeland. Gold shapes are tribal lands held today. Click anything on the map, or start with one of these.</p>
+  <h2 id="welcome-title">A map of broken treaties</h2>
+  <p id="welcome-lede">Every red area is land the United States took while breaking a treaty, on the record of a court, Congress or the government itself. Click one to see three things:</p>
+  <ol class="steps3"><li><b>What was done wrong</b></li><li><b>How to make it right</b>, starting with what the nation has asked for</li><li><b>Sign</b> for its restoration</li></ol>
   <div class="doors">
+    <a href="#treaty/kappler-1006"><b>Start with one</b><span>The Treaty of Fort Laramie, 1868, and the Black Hills</span></a>
+    <a href="#where"><b>Near me</b><span>Type a town or zip code, or use your location</span></a>
+    <a href="#broken"><b>See them as a list</b><span>Every broken treaty, by state, easy to read</span></a>
     <button data-door="find"><b>Find a nation</b><span>By the name you use: Diné, Lakota, Ojibwe, Haudenosaunee</span></button>
-    <a href="#where"><b>What land am I on?</b><span>A town, a zip code, or your location</span></a>
-    <a href="#broken"><b>Broken treaties</b><span>What was promised and what was done, by state</span></a>
-    <a href="#businesses"><b>Native businesses</b><span>Owned by Native people and nations, near you or anywhere</span></a>
   </div>
-  <button class="explore">Explore the map</button>
+  <button class="explore">Go to the map</button>
 </section>
 <div id="legend" hidden></div>
 
@@ -60,8 +69,8 @@
 <footer class="bottom" id="bottom">
   <button id="key-btn" aria-expanded="false" aria-controls="layers">Map key</button>
   <div class="layers" id="layers">
-    <label class="then-only" id="l-territories-row"><input type="checkbox" id="l-territories" checked> Traditional territories</label>
-    <label class="then-only"><input type="checkbox" id="l-treaties"> Treaties</label>
+    <label class="then-only" id="l-territories-row"><input type="checkbox" id="l-territories"> Traditional territories</label>
+    <label class="then-only"><input type="checkbox" id="l-treaties" checked> Treaties</label>
     <label class="then-only"><input type="checkbox" id="l-lands" checked> Tribal lands today</label>
     <label><input type="checkbox" id="l-states"> State lines</label>
   </div>
@@ -70,6 +79,10 @@
 </footer>
 
 <dialog id="about">
+  <h2>How this works</h2>
+  <p><b>What was done wrong.</b> A treaty is called broken only where a court, the Indian Claims Commission, an Act of Congress or the government itself documents the breach, with the source one click away. Where the nation has told it in its own words, that comes first.</p>
+  <p><b>How to make it right.</b> First, what the nation has itself asked for, in its own government's or leaders' words, with the source. Nothing is put in a nation's mouth: if we have not found what it asks for, the page says so. Below that, the ways treaties have actually been made right before, each with a real example: land returned, shared care of land, rights honored, payment, consent, return by private owners, and direct support of the nation.</p>
+  <p><b>Signing.</b> When you sign for a treaty's restoration, your first name, last initial and town show on that treaty. Each treaty's list (names and towns only) is offered to the nations tied to it, and each nation decides whether and how to use it. Your email is optional, never shown and never shared; it is used only if you ask for updates. You can take your signature back from the same device, or by asking.</p>
   <h2>About this map</h2>
   <p>Reztoration shows the United States the way it was first known: as the homelands of hundreds of nations. Coloured shapes are traditional territories. Raised gold shapes are tribal lands held today.</p>
   <p><b>Territories are approximate and overlap.</b> Borders between nations were shared, seasonal and negotiated, not fenced. The territory outlines come from <a href="https://native-land.ca" target="_blank" rel="noopener">Native Land Digital</a>, an Indigenous-led nonprofit, which asks that they be used as a starting point and not as a legal or authoritative source. Present-day lands come from the US Census Bureau (2020).</p>

@@ -1,0 +1,41 @@
+{
+  "nation": "Leech Lake Band of the Minnesota Chippewa Tribe, Minnesota",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "indian.senate.gov: Chairman Faron Jackson Sr. testimony on S. 2599, 2018-07-11",
+    "House and Senate records on the Leech Lake Band of Ojibwe Reservation Restoration Act and later bills",
+    "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)"
+  ],
+  "asks": [
+    {
+      "ask": "The Leech Lake Band of Ojibwe asked Congress to return 11,760 acres of Chippewa National Forest land inside its reservation, taken from tribal allotment owners between 1948 and 1955 without the owners' consent.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "Chairman Faron Jackson Sr., testimony to the Senate Committee on Indian Affairs on S. 2599",
+      "date": "2018-07-11",
+      "treaties": [
+        "kappler-693"
+      ],
+      "quote": "The passage of this legislation is extremely important to our Tribe and will go a long way to restore our limited land base",
+      "source": {
+        "title": "Verbal Testimony, Chairman Faron Jackson, Sr., Leech Lake Band of Ojibwe",
+        "url": "https://www.indian.senate.gov/sites/default/files/LLBO%20Chairman%20Faron%20Jackson%20Sr%20-%20Testimony.pdf",
+        "publisher": "U.S. Senate Committee on Indian Affairs"
+      }
+    },
+    {
+      "ask": "Tribal leaders across Michigan, Minnesota and Wisconsin asked President Biden to back the Bad River Band against Enbridge's Line 5 trespass and uphold tribes' treaty right to remove trespassers from their homelands.",
+      "remedy": "rights-honored",
+      "speaker": "elected-leader",
+      "who": "Chairman Faron Jackson Sr., Leech Lake Band of Ojibwe, one of the signers of the tribal leaders' letter to President Biden",
+      "date": "2024-02-27",
+      "treaties": [],
+      "quote": "We urge your Administration to voice its unequivocal support for the Bad River Band",
+      "source": {
+        "title": "Tribal leaders' letter to President Biden on Bad River Band v. Enbridge (Line 5)",
+        "url": "https://narf.org/wordpress/wp-content/uploads/2024/02/20240227line5-tribal-biden-letter.pdf",
+        "publisher": "Native American Rights Fund (letter signed by tribal leaders)"
+      }
+    }
+  ]
+}

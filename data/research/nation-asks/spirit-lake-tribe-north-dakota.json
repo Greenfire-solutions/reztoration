@@ -1,0 +1,60 @@
+{
+  "nation": "Spirit Lake Tribe, North Dakota",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "ICT on the 2025 return of land from the Fish and Wildlife Service",
+    "Standing Rock Sioux Tribe release on the Black Hills National Forest MOU (Aug 2024)",
+    "Dakota News Now on the nine-tribe Pe' Sla drilling lawsuit (May 2026)",
+    "web search: chairman testimony, 1867 treaty land"
+  ],
+  "asks": [
+    {
+      "ask": "The Spirit Lake Tribe formally sought the return of federal game preserve land carved from its 1867 treaty reservation; 680 acres came back in 2025, and its chair says leaders hope for more returns.",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "Chairperson Lonna Jackson-Street, on the land transfer from the US Fish and Wildlife Service, 2025",
+      "date": "2025",
+      "treaties": [
+        "kappler-964"
+      ],
+      "quote": "Our leadership and community are hopeful regarding the return of lands back to the tribe.",
+      "source": {
+        "title": "Landback: Spirit Lake Nation regains land from Fish and Wildlife Service",
+        "url": "https://ictnews.org/news/landback-spirit-lake-nation-regains-land-from-fish-and-wildlife-service",
+        "publisher": "ICT"
+      }
+    },
+    {
+      "ask": "The Spirit Lake Tribe signed an agreement with the US Forest Service to co-steward the Black Hills National Forest, asserting its continuing treaty rights under the 1851 and 1868 Fort Laramie treaties.",
+      "remedy": "co-management",
+      "speaker": "nation-government",
+      "who": "Spirit Lake Tribe, one of eight Oceti Sakowin tribal governments signing the Black Hills National Forest MOU, August 22, 2024",
+      "date": "2024-08-22",
+      "treaties": [
+        "kappler-602",
+        "kappler-1006"
+      ],
+      "source": {
+        "title": "Eight Oceti Sakowin Leaders Sign Memorandum of Understanding (Black Hills National Forest MOU)",
+        "url": "https://www.standingrock.org/wp-content/uploads/2024/08/Black-Hills-National-Forest-MOU-01-SRST-08.26.24-2.pdf",
+        "publisher": "Standing Rock Sioux Tribe"
+      }
+    },
+    {
+      "ask": "The Spirit Lake Tribe joined eight other Oceti Sakowin tribes in suing the US Forest Service to stop approved exploratory graphite drilling near Pe' Sla in the Black Hills, land the tribes say they never ceded.",
+      "remedy": "consent",
+      "speaker": "nation-lawsuit",
+      "who": "Spirit Lake Sioux Tribe, one of nine tribal plaintiffs in a federal lawsuit against the US Forest Service, 2026",
+      "date": "2026",
+      "treaties": [
+        "kappler-1006",
+        "cession-1876-09-26-arapaho-northern-cheyenne-sioux"
+      ],
+      "source": {
+        "title": "Nine Native American tribes sue US Forest Service over approval of drilling at sacred site",
+        "url": "https://www.dakotanewsnow.com/2026/05/02/nine-native-american-tribes-sue-us-forest-service-over-approval-drilling-sacred-site/?outputType=amp",
+        "publisher": "Dakota News Now"
+      }
+    }
+  ]
+}

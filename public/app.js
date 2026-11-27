@@ -154,13 +154,12 @@ async function load() {
   if (!territories.length) {
     // No homeland outlines in this copy: say what the map does show, and drop the switch for a layer that is not there.
     $('#l-territories-row').hidden = true;
-    $('#welcome-lede').textContent = 'Gold shapes are tribal lands held today. Click anything on the map, or start with one of these.';
   }
   state.lands = lands;
   makeLabels(territories);
   getJSON('/api/stats').then(showStats).catch(() => {});
   let saved = 'then';
-  try { saved = localStorage.getItem('rez-mode') || 'then'; } catch {}
+  try { saved = localStorage.getItem('rez-view') || 'then'; } catch {}
   setMode(saved === 'today' ? 'today' : 'then');
   loadTreaties().catch(() => {});
   routeFromHash();
@@ -270,7 +269,16 @@ canvas.addEventListener('pointerleave', () => { $('#tip').hidden = true; setHove
 canvas.addEventListener('pointerup', (e) => {
   if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 5) return;
   const h = pick(e);
-  if (h) { freshNav = true; location.hash = `${h.kind}/${encodeURIComponent(h.id)}`; }
+  if (!h) return;
+  freshNav = true;
+  // A piece of land taken by one broken treaty opens that treaty: what was wrong, how to make it right, sign.
+  if (h.kind === 'cession') {
+    const ts = tre.list.filter((t) => t.cessions.includes(h.id));
+    const open = ts.filter((t) => SIGNABLE.includes(t.status));
+    const one = open.length === 1 ? open[0] : ts.length === 1 ? ts[0] : null;
+    if (one) { location.hash = `treaty/${encodeURIComponent(one.id)}`; return; }
+  }
+  location.hash = `${h.kind}/${encodeURIComponent(h.id)}`;
 });
 
 // ---------- camera flight ----------
@@ -402,11 +410,11 @@ function hideWelcome() {
   const w = $('#welcome');
   if (w.hidden) return;
   w.hidden = true;
-  try { localStorage.setItem('rez-welcomed', '1'); } catch {}
+  try { localStorage.setItem('rez-welcomed-2', '1'); } catch {}
 }
 function maybeWelcome() {
   let seen = false;
-  try { seen = localStorage.getItem('rez-welcomed') === '1'; } catch {}
+  try { seen = localStorage.getItem('rez-welcomed-2') === '1'; } catch {}
   if (!seen && !location.hash) { $('#welcome').hidden = false; $('#welcome .doors > *')?.focus(); }
 }
 $('#welcome .x').onclick = hideWelcome;
@@ -846,6 +854,10 @@ $('#l-treaties').onchange = (e) => { groups.treaties.visible = mode === 'then' &
 document.querySelectorAll('.mode button').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.mode)));
 $('#l-states').onchange = (e) => { groups.states.visible = e.target.checked; };
 $('#about-btn').onclick = () => $('#about').showModal();
+document.querySelector('.about-open').onclick = () => { document.querySelector('.moremenu').open = false; $('#about').showModal(); };
+// The More menu closes once something in it is chosen, or on a click elsewhere.
+document.querySelector('.moremenu .menu').addEventListener('click', (e) => { if (e.target.closest('a, button')) document.querySelector('.moremenu').open = false; });
+document.addEventListener('pointerdown', (e) => { const m = document.querySelector('.moremenu'); if (m.open && !m.contains(e.target)) m.open = false; });
 
 // ---------- loop ----------
 const clock = new THREE.Clock();
@@ -869,6 +881,7 @@ renderer.setAnimationLoop(() => {
 
 
 // ================= Treaties (Then mode) and the present-day map (Today mode) =================
+const SIGNABLE = ['broken', 'unratified', 'contested'];
 const STATUS_COLOR = { broken: '#d9462f', unratified: '#e8892e', contested: '#e6c34a', 'no-breach-found': '#8a8f8c', unresearched: '#5a4c40' };
 const CAT_COLOR = { arts: '#e47fa0', food: '#eba63e', agriculture: '#86c45e', education: '#62ade6', retail: '#d4ad74', tourism: '#5fc2b4', media: '#b893e6', health: '#e8705f', finance: '#dccb5c', trades: '#a8937d', technology: '#72d4ec', nonprofit: '#f2e8d8' };
 const KIND_LABEL = { 'court-ruling': 'Court ruling', 'claims-commission': 'Claims commission', 'act-of-congress': 'Act of Congress', 'executive-action': 'Executive action', 'government-admission': 'Government admission', 'never-ratified': 'Never ratified', 'nation-statement': "The nation's account", historian: 'Historian', litigation: 'In litigation' };
@@ -972,7 +985,7 @@ function drawBusinesses() {
 
 function setMode(m) {
   mode = m;
-  try { localStorage.setItem('rez-mode', m); } catch {}
+  try { localStorage.setItem('rez-view', m); } catch {}
   document.body.dataset.mode = m;
   document.querySelectorAll('.mode button').forEach((b) => b.classList.toggle('on', b.dataset.mode === m));
   const today = m === 'today';
@@ -1035,28 +1048,135 @@ async function openTreaty(id) {
   const b = tre.cById.size ? highlightCessions(t.cessions, t.status) : null;
   if (b) flyTo(b.mid, Math.max(b.size, 40));
   const f = t.finding;
-  let h = `<h2 style="margin-top:18px">${esc(t.name)}</h2>
+  let head = `<h2 style="margin-top:18px">${esc(t.name)}</h2>
     <p class="sub">${esc(t.date || '')}${f?.citation ? ` · ${esc(f.citation)}` : ''}${t.cessions.length ? ` · Royce cession ${t.cessions.map(esc).join(', ')}` : ''}</p>
     <div class="status s-${esc(t.status)}">${dot(t.status)}<b>${esc(t.statusLabel)}</b><span>${esc(t.statusNote)}</span></div>`;
-  if (t.sameEventAs) h += `<p class="note">This row of the government's list records the same taking as <a href="#treaty/${encodeURIComponent(t.sameEventAs.id)}">${esc(t.sameEventAs.name)}</a>. It is counted once, there.</p>`;
-  if (t.alsoRecordedAs?.length) h += `<p class="note">The same taking is also recorded as ${t.alsoRecordedAs.map((o) => `<a href="#treaty/${encodeURIComponent(o.id)}">${esc(o.name)}</a>`).join(', ')}. It is counted once, here.</p>`;
-  if (f?.unsupported) h += `<p class="note">The research claimed "${esc(f.claimed)}"; the evidence recorded so far supports "${esc(t.statusLabel)}", so that is what is shown.</p>`;
-  if (f?.nationVoice?.length) h += `<h3>In the nation's words</h3>${f.nationVoice.map((v) => `<div class="card own"><b>${esc(v.nation)}</b><div>${esc(v.summary)}</div>${link(v.url, 'Read it from the nation')}</div>`).join('')}`;
-  if (f?.promises?.length) h += `<h3>What the United States promised</h3><ul class="promises">${f.promises.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
-  if (f?.breaches?.length) h += `<h3>How it was broken, on the record</h3>${f.breaches.map((x) => `<div class="card breach"><div class="k">${esc(KIND_LABEL[x.kind] || x.kind)}${x.date ? ` · ${esc(x.date)}` : ''}</div><div>${esc(x.what)}</div>${x.whoFoundIt ? `<div class="k">${esc(x.whoFoundIt)}</div>` : ''}${x.quote ? `<blockquote>"${esc(x.quote)}"</blockquote>` : ''}<div class="links">${link(x.source?.url, x.source?.title || 'Source')}</div></div>`).join('')}`;
-  for (const [k, label] of [['landTaken', 'Land taken'], ['compensation', 'Payment and awards'], ['today', 'Where it stands today']]) if (f?.[k]) h += `<h3>${label}</h3><p>${esc(f[k])}</p>`;
-  if (!f) h += `<p class="empty">The treaty researcher has not reached this one yet. What is known from the government's own record is below.</p>`;
+  if (t.sameEventAs) head += `<p class="note">This row of the government's list records the same taking as <a href="#treaty/${encodeURIComponent(t.sameEventAs.id)}">${esc(t.sameEventAs.name)}</a>. It is counted once, there${t.canSign ? ', and signatures go to that treaty' : ''}.</p>`;
+  if (t.alsoRecordedAs?.length) head += `<p class="note">The same taking is also recorded as ${t.alsoRecordedAs.map((o) => `<a href="#treaty/${encodeURIComponent(o.id)}">${esc(o.name)}</a>`).join(', ')}. It is counted once, here.</p>`;
+  if (f?.unsupported) head += `<p class="note">The research claimed "${esc(f.claimed)}"; the evidence recorded so far supports "${esc(t.statusLabel)}", so that is what is shown.</p>`;
+  const voice = f?.nationVoice?.length ? `<h3>In the nation's words</h3>${f.nationVoice.map((v) => `<div class="card own"><b>${esc(v.nation)}</b><div>${esc(v.summary)}</div>${link(v.url, 'Read it from the nation')}</div>`).join('')}` : '';
+  let rec = '';
+  if (f?.promises?.length) rec += `<h3>What the United States promised</h3><ul class="promises">${f.promises.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
+  if (f?.breaches?.length) rec += `<h3>How it was broken, on the record</h3>${f.breaches.map((x) => `<div class="card breach"><div class="k">${esc(KIND_LABEL[x.kind] || x.kind)}${x.date ? ` · ${esc(x.date)}` : ''}</div><div>${esc(x.what)}</div>${x.whoFoundIt ? `<div class="k">${esc(x.whoFoundIt)}</div>` : ''}${x.quote ? `<blockquote>"${esc(x.quote)}"</blockquote>` : ''}<div class="links">${link(x.source?.url, x.source?.title || 'Source')}</div></div>`).join('')}`;
+  for (const [k, label] of [['landTaken', 'Land taken'], ['compensation', 'Payment and awards'], ['today', 'Where it stands today']]) if (f?.[k]) rec += `<h3>${label}</h3><p>${esc(f[k])}</p>`;
+  if (!f) rec += `<p class="empty">The treaty researcher has not reached this one yet. What is known from the government's own record is below.</p>`;
   const parties = f?.nations?.length ? f.nations : [...new Set(t.scheduleTribes.flatMap((x) => x.split(/;\s*/)).map((x) => x.trim()).filter(Boolean))];
-  h += `<h3>Nations</h3><div class="k">Named in the treaty or Royce's record</div><p>${parties.map(esc).join('; ') || 'Not recorded'}</p>`;
-  if (t.presentDayTribes.length) h += `<details class="more-n"><summary>${t.presentDayTribes.length} nations today with ties to this land (US Forest Service)</summary><p>${t.presentDayTribes.map(esc).join('; ')}</p></details>`;
-  if (t.homelands.length) h += `<h3>Homelands on this map</h3><div class="links">${t.homelands.map((x) => `<a href="#territory/${encodeURIComponent(x.id)}">${esc(x.name)}</a>`).join('')}</div>`;
+  rec += `<h3>Nations</h3><div class="k">Named in the treaty or Royce's record</div><p>${parties.map(esc).join('; ') || 'Not recorded'}</p>`;
+  if (t.presentDayTribes.length) rec += `<details class="more-n"><summary>${t.presentDayTribes.length} nations today with ties to this land (US Forest Service)</summary><p>${t.presentDayTribes.map(esc).join('; ')}</p></details>`;
+  if (t.homelands.length) rec += `<h3>Homelands on this map</h3><div class="links">${t.homelands.map((x) => `<a href="#territory/${encodeURIComponent(x.id)}">${esc(x.name)}</a>`).join('')}</div>`;
   const docs = [link(f?.textUrl, 'Treaty text'), link(t.kappler, "Kappler's Indian Affairs: Laws and Treaties"), ...(t.royce || []).map((u) => link(u, "Royce's schedule (1899)")), ...(t.statute || []).map((u) => link(u, 'Federal statute')), ...(t.executiveOrder || []).map((u) => link(u, 'Executive order'))].filter(Boolean);
-  if (docs.length) h += `<h3>The documents</h3><div class="links">${docs.join('')}</div>`;
-  if (f?.sources?.length) h += `<h3>Sources</h3><div class="links col">${f.sources.map((s) => link(s.url, `${s.title || s.url}${s.publisher ? `, ${s.publisher}` : ''}`)).join('')}</div>`;
-  if (f?.openQuestions?.length) h += `<h3>Still to settle</h3><ul>${f.openQuestions.map((q2) => `<li>${esc(q2)}</li>`).join('')}</ul>`;
+  if (docs.length) rec += `<h3>The documents</h3><div class="links">${docs.join('')}</div>`;
+  if (f?.sources?.length) rec += `<h3>Sources</h3><div class="links col">${f.sources.map((s) => link(s.url, `${s.title || s.url}${s.publisher ? `, ${s.publisher}` : ''}`)).join('')}</div>`;
+  if (f?.openQuestions?.length) rec += `<h3>Still to settle</h3><ul>${f.openQuestions.map((q2) => `<li>${esc(q2)}</li>`).join('')}</ul>`;
   const AUDIT = { confirmed: 'every figure and source confirmed', corrected: 'corrections made', downgraded: 'status lowered to what the evidence supports', 'could-not-verify': 'some sources could not be opened' };
-  h += `<p class="note">${f ? `Researched ${esc(f.researchedAt || '')} by the treaty research agent. ` : ''}${f?.audit ? `Independently checked ${esc(f.audit.auditedAt || '')}: ${esc(AUDIT[f.audit.verdict] || f.audit.verdict || '')}${f.audit.changes.length ? ` (${f.audit.changes.map(esc).join('; ')})` : ''}. ` : ''}If you belong to a nation named here and something is wrong, it will be corrected.</p>`;
-  body.innerHTML = h;
+  rec += `<p class="note">${f ? `Researched ${esc(f.researchedAt || '')} by the treaty research agent. ` : ''}${f?.audit ? `Independently checked ${esc(f.audit.auditedAt || '')}: ${esc(AUDIT[f.audit.verdict] || f.audit.verdict || '')}${f.audit.changes.length ? ` (${f.audit.changes.map(esc).join('; ')})` : ''}. ` : ''}If you belong to a nation named here and something is wrong, it will be corrected.</p>`;
+
+  if (!t.canSign) { body.innerHTML = head + voice + rec; return; }
+
+  // A treaty with a documented wrong: three steps, in the order a person needs them.
+  const p = t.plain || {};
+  const n = t.signatures?.count || 0;
+  body.innerHTML = `${head}
+    <nav class="steps" aria-label="Steps"><a href="#s-wrong" data-go="s-wrong"><i>1</i>What was done wrong</a><a href="#s-right" data-go="s-right"><i>2</i>How to make it right</a><a href="#s-sign" data-go="s-sign" class="go-sign"><i>3</i>Sign<b class="signcount">${n ? n.toLocaleString() : ''}</b></a></nav>
+    <section id="s-wrong" class="step"><h3 class="steph"><i>1</i>What was done wrong</h3>
+      <dl class="plain">${p.promised ? `<dt>Promised</dt><dd>${esc(p.promised)}</dd>` : ''}${p.happened ? `<dt>What happened</dt><dd>${esc(p.happened)}</dd>` : ''}${p.today ? `<dt>Today</dt><dd>${esc(p.today)}</dd>` : ''}</dl>
+      ${voice}
+      <details class="record"><summary>The full record, with every source</summary>${rec}</details>
+    </section>
+    <section id="s-right" class="step"><h3 class="steph"><i>2</i>How to make it right</h3>${makeRightHtml(t)}</section>
+    <section id="s-sign" class="step"><h3 class="steph"><i>3</i>Sign for its restoration</h3><div class="signbox"></div></section>`;
+  body.querySelectorAll('[data-go]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); body.querySelector(`#${a.dataset.go}`)?.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' }); }));
+  drawSignBox(body.querySelector('.signbox'), t);
+  if (location.hash.split('/')[2] === 'sign') setTimeout(() => body.querySelector('#s-sign')?.scrollIntoView({ block: 'start' }), 50);
+}
+
+// Step 2: the nation's own asks first; then the ways treaties have been made right before.
+function makeRightHtml(t) {
+  const m = t.makeRight || { asks: [], alsoAsked: [], remedies: [], nationsSearched: 0, nationsTotal: 0 };
+  const askCard = (a) => `<div class="card ask"><div class="k">${esc(a.nation)}${a.date ? ` · ${esc(String(a.date).slice(0, 4))}` : ''}</div><div class="asktext">${esc(a.ask)}</div>${a.quote ? `<blockquote>"${esc(a.quote)}"</blockquote>` : ''}<div class="k">${esc(a.who)}</div><div class="links">${link(a.source?.url, a.source?.title || 'Source')}</div></div>`;
+  let h = '';
+  if (m.asks.length) h += `<h4>What the nation has asked for</h4>${m.asks.map(askCard).join('')}`;
+  if (m.alsoAsked.length) h += `<h4>${m.asks.length ? 'They have also asked' : 'What these nations have asked for'}</h4>${m.alsoAsked.map(askCard).join('')}`;
+  if (!m.asks.length && !m.alsoAsked.length) {
+    h += `<div class="card waiting"><b>What the nation asks for comes first.</b> ${m.nationsSearched ? `We have looked for the words of ${m.nationsSearched} of the ${m.nationsTotal} nations tied to this land and found no public request yet.` : 'We are still looking for what the nations tied to this land have asked for, in their own words.'} Until we find it, nothing is said on their behalf. If you belong to one of these nations, tell us and it goes here first.</div>`;
+  }
+  if (m.remedies.length) {
+    h += `<h4>Ways treaties have been made right before</h4><div class="remedies">${m.remedies.map((r) => `<details class="remedy${r.askedFor ? ' asked' : ''}"><summary><b>${esc(r.title)}</b>${r.askedFor ? '<span class="tag">asked for</span>' : ''}<span class="rp">${esc(r.plain)}</span></summary>
+      ${r.whoCanAct ? `<p class="k">Who can do it: ${esc(r.whoCanAct)}</p>` : ''}
+      ${r.examples?.length ? `<ul class="examples">${r.examples.map((x) => `<li>${esc(x.what)} ${link(x.source?.url, 'Source')}</li>`).join('')}</ul>` : ''}
+      ${r.youCan ? `<p class="youcan"><b>You can:</b> ${esc(r.youCan)}</p>` : ''}</details>`).join('')}</div>`;
+  }
+  return h;
+}
+
+// Step 3: sign. Names and towns are offered to the nation; emails never leave the server.
+const signedKey = 'rez-signed';
+const mySigs = () => { try { return JSON.parse(localStorage.getItem(signedKey) || '{}'); } catch { return {}; } };
+const saveSigs = (o) => { try { localStorage.setItem(signedKey, JSON.stringify(o)); } catch {} };
+const deviceId = () => { try { let d = localStorage.getItem('rez-device'); if (!d) { d = crypto.randomUUID(); localStorage.setItem('rez-device', d); } return d; } catch { return ''; } };
+const postJSON = (u, data) => fetch(u, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) }).then(async (r) => ({ ok: r.ok, status: r.status, body: await r.json().catch(() => ({})) }));
+function nationWords(t) {
+  const today = t.presentDayTribes || [];
+  return today.length === 1 ? today[0] : today.length ? `the ${today.length} nations tied to this land` : 'the nations tied to this land';
+}
+function signersHtml(sg) {
+  if (!sg?.count) return '<p class="note">Be the first to sign.</p>';
+  return `<p class="signtotal"><b>${sg.count.toLocaleString()}</b> ${sg.count === 1 ? 'person has' : 'people have'} signed</p><ul class="signers">${sg.recent.map((r) => `<li>${esc(r.name)}<small>${esc(r.place)}</small></li>`).join('')}</ul>`;
+}
+function setSignCount(n) { const b = body.querySelector('.signcount'); if (b) b.textContent = n ? n.toLocaleString() : ''; }
+function drawSignBox(box, t) {
+  const key = t.signFor || t.id;
+  const mine = mySigs()[key];
+  if (mine) {
+    box.innerHTML = `<div class="card signed"><b>You signed for this treaty's restoration on ${esc(mine.date)}.</b> Thank you. Your name joins the list offered to ${esc(nationWords(t))}.<div class="links"><button class="linkbtn unsign">Take my signature back</button></div></div>${signersHtml(t.signatures)}`;
+    box.querySelector('.unsign').onclick = async () => {
+      const r = await postJSON('/api/unsign', { id: mine.id, token: mine.token });
+      if (r.ok || r.status === 404) { const all = mySigs(); delete all[key]; saveSigs(all); }
+      try { t.signatures = await getJSON(`/api/signatures/${encodeURIComponent(key)}`); } catch {}
+      setSignCount(t.signatures?.count || 0);
+      drawSignBox(box, t);
+    };
+    return;
+  }
+  const opts = Object.entries(STATE_NAMES).sort((a, b) => a[1].localeCompare(b[1])).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('');
+  box.innerHTML = `<p>Add your name to ask that this treaty be made right. The list for this treaty is offered to ${esc(nationWords(t))}, and they decide whether and how to use it.</p>
+    <form class="signform" novalidate>
+      <label>Your name<input name="name" autocomplete="name" maxlength="80" required></label>
+      <div class="row2"><label>Town<input name="town" autocomplete="address-level2" maxlength="60" required></label>
+      <label>State<select name="state" autocomplete="address-level1"><option value="">Choose</option>${opts}<option value="Outside the US">Outside the US</option></select></label></div>
+      <label>Email <small>(optional, never shown or shared)</small><input name="email" type="email" autocomplete="email" maxlength="120"></label>
+      <label class="check"><input type="checkbox" name="updates" disabled> Email me when this list is offered to the nation, and what comes of it</label>
+      <label class="check"><input type="checkbox" name="consent"> Show my first name, last initial and town here, and offer my full name and town to the nation with this list.</label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="signbtn" type="submit">Sign for restoration</button>
+      <p class="formmsg" role="status" aria-live="polite"></p>
+    </form>${signersHtml(t.signatures)}`;
+  const form = box.querySelector('form');
+  const opened = Date.now();
+  form.email.addEventListener('input', () => { form.updates.disabled = !form.email.value.trim(); if (form.updates.disabled) form.updates.checked = false; });
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const msg = form.querySelector('.formmsg');
+    const say = (m, bad = true) => { msg.textContent = m; msg.classList.toggle('bad', bad); };
+    if (form.name.value.trim().length < 2) { say('Please write your name.'); form.name.focus(); return; }
+    if (!form.town.value.trim()) { say('Please write your town.'); form.town.focus(); return; }
+    if (!form.consent.checked) { say('Please tick the last box to agree how your name is used.'); form.consent.focus(); return; }
+    const btn = form.querySelector('.signbtn');
+    btn.disabled = true; say('Signing…', false);
+    let r;
+    try {
+      r = await postJSON('/api/sign', { treaty: key, name: form.name.value, town: form.town.value, state: form.state.value, email: form.email.value, updates: form.updates.checked, consent: form.consent.checked, website: form.website.value, device: deviceId(), elapsed: Date.now() - opened });
+    } catch { r = { ok: false, body: { error: 'Could not reach the map. Please try again.' } }; }
+    btn.disabled = false;
+    if (!r.ok) { say(r.body.error || 'Something went wrong. Please try again.'); return; }
+    const all = mySigs(); all[key] = { id: r.body.id, token: r.body.token, date: new Date().toISOString().slice(0, 10) }; saveSigs(all);
+    t.signatures = { count: r.body.count, recent: r.body.recent || [] };
+    setSignCount(r.body.count);
+    if (bt.data) { const c = bt.data.cards.find((x) => x.id === key); if (c) c.signatures = r.body.count; }
+    drawSignBox(box, t);
+    box.querySelector('.signed')?.setAttribute('tabindex', '-1');
+    box.querySelector('.signed')?.focus();
+  });
 }
 
 async function openCession(id) {
@@ -1167,6 +1287,7 @@ function brokenCard(c) {
       ${c.plain.today ? `<dt>Today</dt><dd>${esc(c.plain.today)}</dd>` : ''}
     </dl>
     ${c.alsoRecordedAs?.length ? `<p class="bt-also">Also recorded as ${c.alsoRecordedAs.map((o) => `<a href="#treaty/${encodeURIComponent(o.id)}">${esc(o.name)}</a>`).join(', ')}</p>` : ''}
+    <div class="bt-act"><a class="bt-right" href="#treaty/${encodeURIComponent(c.id)}">How to make it right</a><a class="bt-sign" href="#treaty/${encodeURIComponent(c.id)}/sign">Sign${c.signatures ? ` · ${c.signatures.toLocaleString()} signed` : ''}</a></div>
     <a class="bt-more" href="#treaty/${encodeURIComponent(c.id)}">The full record, every source, and the land on the map</a>
   </article>`;
 }

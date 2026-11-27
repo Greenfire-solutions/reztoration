@@ -1,0 +1,39 @@
+{
+  "nation": "Keweenaw Bay Indian Community, Michigan",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "indianz.com copy of President Robert Curtis Jr. testimony on H.R. 411, 2025-06-11",
+    "House Natural Resources file: ethnohistorian letter on the Canal and Swamp Lands claim",
+    "web search on KBIC mining and treaty rights statements",
+    "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)"
+  ],
+  "asks": [
+    {
+      "ask": "The Keweenaw Bay Indian Community asks Congress to pay it for Swamp Lands and Canal Lands inside the L'Anse Reservation, land guaranteed by the 1854 treaty, which the United States let be taken without just compensation.",
+      "remedy": "restitution",
+      "speaker": "testimony",
+      "who": "President Robert \"RD\" Curtis Jr., testimony to the House Subcommittee on Indian and Insular Affairs on H.R. 411",
+      "date": "2025-06-11",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of President Robert \"RD\" Curtis, Jr., Keweenaw Bay Indian Community, on H.R. 411",
+        "url": "https://indianz.com/News/wp-content/uploads/2025/06/12/HHRG-119-II24-Wstate-CurtisR-20250611.pdf",
+        "publisher": "U.S. House of Representatives (copy at Indianz.com)"
+      }
+    },
+    {
+      "ask": "Tribal leaders across Michigan, Minnesota and Wisconsin asked President Biden to back the Bad River Band against Enbridge's Line 5 trespass and uphold tribes' treaty right to remove trespassers from their homelands.",
+      "remedy": "rights-honored",
+      "speaker": "elected-leader",
+      "who": "President Doreen Blaker, Keweenaw Bay Indian Community, one of the signers of the tribal leaders' letter to President Biden",
+      "date": "2024-02-27",
+      "treaties": [],
+      "quote": "We urge your Administration to voice its unequivocal support for the Bad River Band",
+      "source": {
+        "title": "Tribal leaders' letter to President Biden on Bad River Band v. Enbridge (Line 5)",
+        "url": "https://narf.org/wordpress/wp-content/uploads/2024/02/20240227line5-tribal-biden-letter.pdf",
+        "publisher": "Native American Rights Fund (letter signed by tribal leaders)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "nation": "Cheyenne River Sioux Tribe of the Cheyenne River Reservation, South Dakota",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Senate and House testimony of Chairman Ryman LeBeau on the Wounded Knee bill (2023)",
+    "Indianz.Com text of Chairman Harold Frazier letter on Dakota Access (Feb 2022)",
+    "Native News Online on the 2026 He Sapa resolutions",
+    "Standing Rock Sioux Tribe release on the Black Hills National Forest MOU (Aug 2024)",
+    "Dakota News Now on the nine-tribe Pe' Sla drilling lawsuit (May 2026)"
+  ],
+  "asks": [
+    {
+      "ask": "The Cheyenne River Sioux Tribal Council passed a resolution to work with other Oceti Sakowin nations on legislation returning federal land in the Black Hills to the Great Sioux Nation.",
+      "remedy": "land-back",
+      "speaker": "nation-resolution",
+      "who": "Cheyenne River Sioux Tribal Council resolution, 2026",
+      "date": "2026",
+      "treaties": [
+        "kappler-1006",
+        "cession-1876-09-26-arapaho-northern-cheyenne-sioux"
+      ],
+      "source": {
+        "title": "Land Back: All nine South Dakota tribes support Black Hills land return",
+        "url": "https://nativenewsonline.net/sovereignty/land-back-all-nine-south-dakota-tribes-support-black-hills-land-return/",
+        "publisher": "Native News Online"
+      }
+    },
+    {
+      "ask": "The Cheyenne River Sioux Tribe asks Congress to restore the Wounded Knee land it bought with the Oglala Sioux Tribe to Indian country status under the 1868 Treaty, in restricted fee with both tribes on the title.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "Chairman Ryman LeBeau, Senate Committee on Indian Affairs, S. 2088, July 19, 2023",
+      "date": "2023-07-19",
+      "treaties": [
+        "kappler-1006"
+      ],
+      "source": {
+        "title": "Testimony of Chairman Ryman LeBeau, Cheyenne River Sioux Tribe, on S. 2088",
+        "url": "https://www.indian.senate.gov/sites/default/files/2023-07-19-HRG-Testimony-LeBeau.pdf",
+        "publisher": "US Senate Committee on Indian Affairs"
+      }
+    },
+    {
+      "ask": "The Cheyenne River Sioux Tribe asked the President to stop the Dakota Access Pipeline for good and remove it from its territory, citing the 1868 Fort Laramie Treaty.",
+      "remedy": "consent",
+      "speaker": "elected-leader",
+      "who": "Chairman Harold Frazier, letter to President Biden, February 23, 2022",
+      "date": "2022-02-23",
+      "treaties": [
+        "kappler-1006"
+      ],
+      "quote": "I am asking that you permanently stop and remove the Dakota Access Pipeline.",
+      "source": {
+        "title": "Harold Frazier: Remove the Dakota Access Pipeline from treaty territory",
+        "url": "https://indianz.com/News/2022/03/08/harold-frazier-remove-the-dakota-access-pipeline-from-treaty-territory",
+        "publisher": "Indianz.Com"
+      }
+    },
+    {
+      "ask": "The Cheyenne River Sioux Tribe signed an agreement with the US Forest Service to co-steward the Black Hills National Forest, asserting its continuing treaty rights under the 1851 and 1868 Fort Laramie treaties.",
+      "remedy": "co-management",
+      "speaker": "nation-government",
+      "who": "Cheyenne River Sioux Tribe, one of eight Oceti Sakowin tribal governments signing the Black Hills National Forest MOU, August 22, 2024",
+      "date": "2024-08-22",
+      "treaties": [
+        "kappler-602",
+        "kappler-1006"
+      ],
+      "source": {
+        "title": "Eight Oceti Sakowin Leaders Sign Memorandum of Understanding (Black Hills National Forest MOU)",
+        "url": "https://www.standingrock.org/wp-content/uploads/2024/08/Black-Hills-National-Forest-MOU-01-SRST-08.26.24-2.pdf",
+        "publisher": "Standing Rock Sioux Tribe"
+      }
+    },
+    {
+      "ask": "The Cheyenne River Sioux Tribe joined eight other Oceti Sakowin tribes in suing the US Forest Service to stop approved exploratory graphite drilling near Pe' Sla in the Black Hills, land the tribes say they never ceded.",
+      "remedy": "consent",
+      "speaker": "nation-lawsuit",
+      "who": "Cheyenne River Sioux Tribe, one of nine tribal plaintiffs in a federal lawsuit against the US Forest Service, 2026",
+      "date": "2026",
+      "treaties": [
+        "kappler-1006",
+        "cession-1876-09-26-arapaho-northern-cheyenne-sioux"
+      ],
+      "source": {
+        "title": "Nine Native American tribes sue US Forest Service over approval of drilling at sacred site",
+        "url": "https://www.dakotanewsnow.com/2026/05/02/nine-native-american-tribes-sue-us-forest-service-over-approval-drilling-sacred-site/?outputType=amp",
+        "publisher": "Dakota News Now"
+      }
+    }
+  ]
+}

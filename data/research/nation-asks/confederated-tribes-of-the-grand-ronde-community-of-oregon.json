@@ -1,0 +1,26 @@
+{
+  "nation": "Confederated Tribes of the Grand Ronde Community of Oregon",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "grandronde.org Willamette Falls pages (404)",
+    "Chairwoman Kennedy House testimony on S. 559 (April 2022)",
+    "web search: Willamette Falls fishing, reservation, land claims"
+  ],
+  "asks": [
+    {
+      "ask": "The Confederated Tribes of Grand Ronde ask Congress to pass S. 559, so the 1994 law that settled its claim to the 84-acre Thompson Strip no longer wipes out all of its land claims across Oregon.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Chairwoman Cheryle Kennedy, House Subcommittee for Indigenous Peoples hearing on S. 559",
+      "date": "2022-04-27",
+      "treaties": [
+        "cession-1857-06-30-confederated-bands-of-willamette-valley"
+      ],
+      "source": {
+        "title": "Testimony of Chairwoman Cheryle Kennedy on S. 559",
+        "url": "https://docs.house.gov/meetings/II/II24/20220427/114668/HHRG-117-II24-Wstate-KennedyC-20220427.pdf",
+        "publisher": "US House of Representatives"
+      }
+    }
+  ]
+}

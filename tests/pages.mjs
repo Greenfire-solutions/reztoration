@@ -5,6 +5,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import { randomUUID } from 'node:crypto';
 import path from 'node:path';
+import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -24,6 +25,11 @@ const pages = [
   ['broken treaties by state', '#broken/MN', ['--expect', '.bt-card=10', '--expect', '.bt-state option[value="MN"]:checked=1']],
   ['broken treaties on the map', '#broken/MN', ['--click', '.bt-map', '--wait', '2500', '--expect', '#panel:not([hidden]) .backline=1', '--expect', '#panel .trow=10']],
   ['treaty list with show more', '#treaties', ['--expect', '#panel .trow=100', '--expect', '#panel .morebtn=1']],
+  ['a broken treaty in three steps', '#treaty/kappler-1006', ['--ready', '.signform', '--expect', 'nav.steps a=3', '--expect', '#s-wrong dl.plain dd=3', '--expect', '#s-right details.remedy=7', '--expect', '#s-sign .signform=1']],
+  ['signing a treaty', '#treaty/kappler-1006/sign', ['--ready', '.signform', '--run', `const f=document.querySelector('.signform');f.name.value='Page Test';f.town.value='Pierre';f.state.value='SD';f.consent.checked=true;setTimeout(()=>f.requestSubmit(),2700)`, '--wait', '4500', '--expect', '.card.signed=1', '--expect', '.signers li=1', '--expect', 'nav.steps .signcount:not(:empty)=1']],
+  ['signing needs consent', '#treaty/kappler-1006', ['--ready', '.signform', '--run', `const f=document.querySelector('.signform');f.name.value='No Consent';f.town.value='Pierre';f.requestSubmit()`, '--wait', '400', '--expect', '.formmsg.bad=1', '--expect', '.card.signed=0']],
+  ['broken list offers make right and sign', '#broken', ['--ready', '.bt-sign', '--expect', '.bt-card .bt-sign=20', '--expect', '.bt-card .bt-right=20']],
+  ['the More menu', '', ['--ready', '.moremenu', '--run', `document.querySelector('.moremenu').open=true`, '--expect', '.moremenu[open] .menu a=4', '--expect', '.moremenu .mode button=2']],
   ['a treaty', '#treaty/cession-1891-02-13-iowa', ['--expect', '#panel .status=1', '--expect', '#panel .breach=1']],
   ['business list', '#businesses', ['--expect', '.bizlist .trow=50', '--expect', '.bizstate option=30', '--expect', '#panel .morebtn=1']],
   ['business list by state', '#businesses/OK', ['--expect', '.bizlist .trow=10', '--expect', '.bizstate option[value="OK"]:checked=1']],
@@ -66,7 +72,7 @@ pages.push(
   ['Honolulu is found', '#where/Honolulu', ['--expect', '.whereout .links.big a=1']],
   ['typing in search closes the welcome card', '', ['--ready', '#welcome:not([hidden])', '--run', "const q = document.querySelector('#q'); q.focus(); q.value = 'Ho'; q.dispatchEvent(new Event('input'))", '--expect', '#welcome[hidden]=1']],
   // Keyboard and screen readers (11-10 accessibility pass).
-  ['the welcome card takes keyboard focus', '', ['--expect', '#welcome .doors > button:focus=1', '--expect', '#welcome[role="dialog"]=1']],
+  ['the welcome card takes keyboard focus', '', ['--expect', '#welcome .doors > :first-child:focus=1', '--expect', '#welcome[role="dialog"]=1']],
   ['search is announced as a list of options', '#broken', ['--ready', '#q', '--run', "const q = document.querySelector('#q'); q.value = 'Hopi'; q.dispatchEvent(new Event('input')); await new Promise((r) => setTimeout(r, 1500));", '--expect', '#q[aria-expanded="true"]=1', '--expect', '#results li[role="option"]=3']],
   ['views behind the Library are out of the tab order', '#library/art', ['--expect', '#top[inert]=1', '--expect', '#bottom[inert]=1']],
   ['the panel heading takes focus when a page opens', '#treaty/cession-1891-02-13-iowa', ['--expect', '#panel h2:focus=1']],
@@ -98,7 +104,7 @@ async function startServer(port, env = {}) {
   const base = `http://127.0.0.1:${port}`;
   try { const r = await fetch(`${base}/api/whoami`); if (r.ok) { console.error(`Port ${port} is taken. Set TEST_PORT.`); process.exit(2); } } catch {}
   const instance = randomUUID();
-  const srv = spawn(process.execPath, ['server.mjs'], { cwd: root, env: { ...process.env, ...env, PORT: String(port), REZ_INSTANCE: instance }, stdio: 'ignore' });
+  const srv = spawn(process.execPath, ['server.mjs'], { cwd: root, env: { ...process.env, REZ_SIGNATURES_DIR: fs.mkdtempSync(path.join(os.tmpdir(), 'rez-sig-pages-')), ...env, PORT: String(port), REZ_INSTANCE: instance }, stdio: 'ignore' });
   let up = false;
   for (let i = 0; i < 80 && !up; i++) { await new Promise((r) => setTimeout(r, 250)); try { up = (await (await fetch(`${base}/api/whoami`)).json()).instance === instance; } catch {} }
   if (!up) { srv.kill(); console.error('server did not start'); process.exit(1); }

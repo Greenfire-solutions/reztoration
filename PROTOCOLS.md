@@ -26,3 +26,12 @@ Grounding: the CARE Principles for Indigenous Data Governance (Collective benefi
 12. **Native ownership must be stated by someone credible.** A business is listed only when its Native or tribal ownership is stated by the Indian Arts and Crafts Board Source Directory, a tribe's own list of its enterprises, a certifying or member body (Intertribal Agriculture Council, AIHEC, a Native CDFI network, NCAIED and similar), or the business itself naming the nation it belongs to. The basis is recorded on every listing.
 13. **Business places only.** Storefronts, offices and farms open to the public get an address; a person working from home is placed at their town, never their street. No personal phone numbers or emails beyond what the business publishes for customers.
 14. **Closed businesses come off.** Every listing carries the date it was last checked.
+
+## Making it right
+
+16. **The nation's ask comes first, and only in its own voice.** "How to make it right" opens with what the nation has itself asked for: its government, elected leaders, resolutions, official publications, testimony or lawsuits, with a source that was opened. Not activists who do not speak for the nation, not journalists' views, not outside groups, not an AI. An ask is never widened beyond what was asked. Where none has been found, the page says so and says nothing on the nation's behalf (Jordan, 2026-11-27). Checked by lib/asks.mjs; found by the nation-asks-finder agent.
+17. **The remedies are general and real.** Below the nation's asks sits a fixed list of ways treaties have actually been made right (data/research/remedies.json), each with real examples and sources. They describe what has been done before, not what any nation wants.
+
+## Signatures
+
+18. **A signature is a person's own, and stays theirs.** Signing is open only on treaties with a documented wrong. A signer gives a name and a town, and an email only if they choose. The page shows a first name, a last initial and a town. Each treaty's list (names and towns, never emails) is offered to the nations tied to it, and each nation decides whether and how to use it (Jordan, 2026-11-27). Emails are used only for the updates a signer asked for and are never shared. A signer can take their signature back. Signatures live outside the code (data/signatures locally, /var/lib/reztoration on the server) and never go into git.

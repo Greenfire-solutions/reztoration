@@ -1,0 +1,37 @@
+{
+  "nation": "Tule River Indian Tribe of the Tule River Reservation, California",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Senate Indian Affairs testimony of Chairman Neil Peyron on S. 4870 (2022)",
+    "California Governor release on the 2025 land return quoting Chairman Nieto",
+    "web search: water settlement, land return"
+  ],
+  "asks": [
+    {
+      "ask": "The Tule River Indian Tribe asks Congress to pass its reserved water rights settlement, which it says honors treaty rights recognized by presidential executive orders and secures its people clean drinking water.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Chairman Neil Peyron, Senate Committee on Indian Affairs, S. 4870, November 2022",
+      "date": "2022",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of Chairman Neil Peyron, Tule River Indian Tribe, in support of S. 4870",
+        "url": "https://www.indian.senate.gov/sites/default/files/2022-11-11%20Complete%20Written%20Testimony%20Chairman%20Peyron%20S.%204870%20%2800240365x105FE6%29.pdf",
+        "publisher": "US Senate Committee on Indian Affairs"
+      }
+    },
+    {
+      "ask": "The Tule River Indian Tribe sought back 17,030 acres of its ancestral land, returned in 2025, for food and medicine gathering, cultural sites, stewardship and bringing back tule elk.",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "Tribal Council Chairman Leister \"Shine\" R. Nieto Jr., statement on the land return, October 29, 2025",
+      "date": "2025-10-29",
+      "treaties": [],
+      "source": {
+        "title": "Tule River Indian Tribe of California reclaims over 17,000 acres and reintroduces tule elk on ancestral land",
+        "url": "https://www.gov.ca.gov/2025/10/29/tule-river-indian-tribe-of-california-reclaims-over-17000-acres-and-reintroduces-tule-elk-on-ancestral-land/",
+        "publisher": "Office of the Governor of California"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "nation": "Tonawanda Band of Seneca Indians of New York",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Second Circuit opinion in Seneca Nation of Indians v. New York (2004) via Leagle",
+    "Indian Law Resource Center page on the Tonawanda Seneca land claim",
+    "web search: Tonawanda statements on land and treaties"
+  ],
+  "asks": [
+    {
+      "ask": "The Tonawanda Band of Seneca Indians joined the lawsuit challenging New York State's 1815 acquisition of Grand Island and other Niagara River islands, carrying the claim to the federal appeals court.",
+      "remedy": "land-back",
+      "speaker": "nation-lawsuit",
+      "who": "Tonawanda Band of Seneca Indians, plaintiff-intervenor in Seneca Nation of Indians v. New York, Second Circuit, 2004",
+      "date": "2004",
+      "treaties": [],
+      "source": {
+        "title": "Seneca Nation of Indians v. New York, 382 F.3d 245 (2d Cir. 2004)",
+        "url": "https://www.leagle.com/decision/2004627382f3d2451613",
+        "publisher": "Leagle"
+      }
+    }
+  ]
+}

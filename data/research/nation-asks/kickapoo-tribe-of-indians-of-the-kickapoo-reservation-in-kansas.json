@@ -1,0 +1,27 @@
+{
+  "nation": "Kickapoo Tribe of Indians of the Kickapoo Reservation in Kansas",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Chairman Lester Randall testimony on S. 2154 (NARF library copy)",
+    "Kansas Department of Agriculture water agreement pages (via search)",
+    "web search: water rights, Plum Creek"
+  ],
+  "asks": [
+    {
+      "ask": "The Kickapoo Tribe in Kansas asks Congress to approve its water rights settlement with Kansas, confirming a federal reserved right of 4,705 acre-feet a year dating to its 1832 treaty, and to study the Plum Creek reservoir.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Chairman Lester Randall, Senate Committee on Indian Affairs hearing on S. 2154",
+      "date": "2018-07-18",
+      "treaties": [
+        "kappler-373"
+      ],
+      "quote": "It is important that Congress act now to approve the Kickapoo Water Right Settlement Agreement.",
+      "source": {
+        "title": "Testimony of Lester Randall, Chairman, Kickapoo Tribe in Kansas, on S. 2154",
+        "url": "https://www.narf.org/nill/documents/20180711_kickapoo_testimony_s2154.html",
+        "publisher": "NARF National Indian Law Library"
+      }
+    }
+  ]
+}

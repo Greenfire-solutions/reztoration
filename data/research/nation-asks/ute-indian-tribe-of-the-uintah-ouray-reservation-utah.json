@@ -1,0 +1,38 @@
+{
+  "nation": "Ute Indian Tribe of the Uintah & Ouray Reservation, Utah",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "KSL on the Business Committee statement after the 2021 water ruling",
+    "Bears Ears Inter-Tribal Coalition proposal (Oct 2015)",
+    "web search: water lawsuits, Central Utah Project, chairman statements"
+  ],
+  "asks": [
+    {
+      "ask": "The Ute Indian Tribe's Business Committee says the United States does not acknowledge the tribe's reserved water rights, that the tribe has never been paid for the taking of its water, and that it will keep pressing these claims in court.",
+      "remedy": "restitution",
+      "speaker": "nation-government",
+      "who": "Ute Indian Tribe Business Committee, statement after the federal court dismissal, September 2021",
+      "date": "2021-09-22",
+      "treaties": [],
+      "quote": "To date, the tribe has never been compensated for the theft of its water",
+      "source": {
+        "title": "Ute Tribe calls dismissal of water rights claims a miscarriage of justice",
+        "url": "https://www.ksl.com/article/50247748/ute-tribe-calls-dismissal-of-water-rights-claims-a-miscarriage-of-justice",
+        "publisher": "KSL"
+      }
+    },
+    {
+      "ask": "The Ute Indian Tribe of the Uintah and Ouray Reservation, with four other tribal governments, asked the President to create Bears Ears National Monument and have the tribes manage it together with the federal agencies.",
+      "remedy": "co-management",
+      "speaker": "nation-government",
+      "who": "Bears Ears Inter-Tribal Coalition (Hopi, Navajo, Uintah and Ouray Ute, Ute Mountain Ute and Zuni governments), proposal to President Obama, October 15, 2015",
+      "date": "2015-10-15",
+      "treaties": [],
+      "source": {
+        "title": "Proposal to President Barack Obama for the Creation of Bears Ears National Monument",
+        "url": "https://bearsearscoalition.org/wp-content/uploads/2015/10/Bears-Ears-Inter-Tribal-Coalition-Proposal-10-15-15.pdf",
+        "publisher": "Bears Ears Inter-Tribal Coalition"
+      }
+    }
+  ]
+}

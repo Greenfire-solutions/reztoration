@@ -1,0 +1,58 @@
+{
+  "nation": "Rosebud Sioux Tribe of the Rosebud Indian Reservation, South Dakota",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "NARF Keystone XL case page",
+    "NARF Indian Law Bulletin on Rosebud Sioux Tribe v. United States (8th Cir. 2021)",
+    "Standing Rock Sioux Tribe release on the Black Hills National Forest MOU (Aug 2024)",
+    "web search: Black Hills statements (2008 Indianz page timed out)"
+  ],
+  "asks": [
+    {
+      "ask": "The Rosebud Sioux Tribe sued over the Keystone XL pipeline, saying the 1868 Fort Laramie Treaty requires its consent before the pipeline crosses Rosebud territory and that Rosebud law applies on Rosebud land.",
+      "remedy": "consent",
+      "speaker": "nation-lawsuit",
+      "who": "Rosebud Sioux Tribe and Fort Belknap Indian Community v. Trump, amended complaint April 23, 2019",
+      "date": "2019-04-23",
+      "treaties": [
+        "kappler-1006"
+      ],
+      "source": {
+        "title": "Keystone XL Pipeline (case page)",
+        "url": "https://narf.org/cases/keystone/",
+        "publisher": "Native American Rights Fund (counsel for the tribes)"
+      }
+    },
+    {
+      "ask": "The Rosebud Sioux Tribe sued the Indian Health Service to enforce Article XIII of the 1868 Fort Laramie Treaty, and won a ruling that the United States owes its members competent physician-led health care.",
+      "remedy": "rights-honored",
+      "speaker": "nation-lawsuit",
+      "who": "Rosebud Sioux Tribe v. United States, decided by the Eighth Circuit August 25, 2021",
+      "date": "2021-08-25",
+      "treaties": [
+        "kappler-1006"
+      ],
+      "source": {
+        "title": "Rosebud Sioux Tribe v. United States (8th Cir. 2021), Indian Law Bulletin",
+        "url": "https://nill.narf.org/bulletins/federal/documents/rosebud_v_us21.html",
+        "publisher": "National Indian Law Library (NARF)"
+      }
+    },
+    {
+      "ask": "The Rosebud Sioux Tribe signed an agreement with the US Forest Service to co-steward the Black Hills National Forest, asserting its continuing treaty rights under the 1851 and 1868 Fort Laramie treaties.",
+      "remedy": "co-management",
+      "speaker": "nation-government",
+      "who": "Rosebud Sioux Tribe, one of eight Oceti Sakowin tribal governments signing the Black Hills National Forest MOU, August 22, 2024",
+      "date": "2024-08-22",
+      "treaties": [
+        "kappler-602",
+        "kappler-1006"
+      ],
+      "source": {
+        "title": "Eight Oceti Sakowin Leaders Sign Memorandum of Understanding (Black Hills National Forest MOU)",
+        "url": "https://www.standingrock.org/wp-content/uploads/2024/08/Black-Hills-National-Forest-MOU-01-SRST-08.26.24-2.pdf",
+        "publisher": "Standing Rock Sioux Tribe"
+      }
+    }
+  ]
+}

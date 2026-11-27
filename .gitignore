@@ -12,3 +12,6 @@ public/data/territories.json
 
 # Private draft, has Jordan's email
 data/research/nativeland-letter.md
+
+# Signatures: personal data, never in git
+data/signatures/

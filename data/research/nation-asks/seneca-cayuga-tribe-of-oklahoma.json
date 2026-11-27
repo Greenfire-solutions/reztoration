@@ -1,0 +1,23 @@
+{
+  "nation": "Seneca-Cayuga Tribe of Oklahoma",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Chief LeRoy Howard testimony to the House Resources Committee (2005)",
+    "web search: New York Cayuga land claim, Ohio, chief statements"
+  ],
+  "asks": [
+    {
+      "ask": "The Seneca-Cayuga Tribe, a court-recognized successor to the historic Cayuga, sued over Cayuga lands in central New York taken illegally and said it was still willing to settle on its 2004 agreement with New York.",
+      "remedy": "restitution",
+      "speaker": "testimony",
+      "who": "Chief LeRoy Howard, House Committee on Resources hearing on New York land claims",
+      "date": "2005-07-14",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of Chief LeRoy Howard, Seneca-Cayuga Tribe of Oklahoma",
+        "url": "https://naturalresources.house.gov/UploadedFiles/HowardTestimony07.14.05.pdf",
+        "publisher": "House Committee on Natural Resources"
+      }
+    }
+  ]
+}

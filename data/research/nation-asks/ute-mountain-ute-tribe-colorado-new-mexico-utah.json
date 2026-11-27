@@ -1,0 +1,37 @@
+{
+  "nation": "Ute Mountain Ute Tribe, Colorado, New Mexico, & Utah",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Bears Ears Inter-Tribal Coalition proposal (Oct 2015)",
+    "Senate Indian Affairs testimony of Chairman Manuel Heart (Feb 2024)",
+    "web search: water rights, Animas-La Plata, Brunot"
+  ],
+  "asks": [
+    {
+      "ask": "The Ute Mountain Ute Tribe, with four other tribal governments, asked the President to create Bears Ears National Monument and have the tribes manage it together with the federal agencies.",
+      "remedy": "co-management",
+      "speaker": "nation-government",
+      "who": "Bears Ears Inter-Tribal Coalition (Hopi, Navajo, Uintah and Ouray Ute, Ute Mountain Ute and Zuni governments), proposal to President Obama, October 15, 2015",
+      "date": "2015-10-15",
+      "treaties": [],
+      "source": {
+        "title": "Proposal to President Barack Obama for the Creation of Bears Ears National Monument",
+        "url": "https://bearsearscoalition.org/wp-content/uploads/2015/10/Bears-Ears-Inter-Tribal-Coalition-Proposal-10-15-15.pdf",
+        "publisher": "Bears Ears Inter-Tribal Coalition"
+      }
+    },
+    {
+      "ask": "The Ute Mountain Ute Tribe asks Congress to pass the Tribal Access to Clean Water Act and a resolution affirming the federal duty to make sure reservation homes have reliable, clean drinking water.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Chairman Manuel Heart, Senate Committee on Indian Affairs, S. 2385, February 8, 2024",
+      "date": "2024-02-08",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of Manuel Heart, Chairman, Ute Mountain Ute Tribe",
+        "url": "https://www.indian.senate.gov/hearings/legislative-hearing-to-receive-testimony-on-s-2385-s-2868-s-3022-s-2796-s-3230/2024-02-08-hrg-testimony-heart",
+        "publisher": "US Senate Committee on Indian Affairs"
+      }
+    }
+  ]
+}

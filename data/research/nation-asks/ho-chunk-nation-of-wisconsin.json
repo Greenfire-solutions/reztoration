@@ -1,0 +1,25 @@
+{
+  "nation": "Ho-Chunk Nation of Wisconsin",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "ho-chunknation.com legislative reports (via search)",
+    "Legislator Susan Waukon testimony to the Senate Committee on Indian Affairs (2014)",
+    "PBS Wisconsin on the Dane County land transfer (2026, no stated ask)",
+    "WPR and Federal Register on the Badger Army Ammunition Plant land (no nation statement opened)"
+  ],
+  "asks": [
+    {
+      "ask": "The Ho-Chunk Nation asked Interior's Land Buy-Back Program to transfer the Nation's share, about $1.2 million, to the Nation so it can buy back fractionated land interests itself, and to reallocate unspent funds quickly.",
+      "remedy": "support-nation",
+      "speaker": "testimony",
+      "who": "Legislator Susan Waukon for the Ho-Chunk Nation Legislature, Senate Committee on Indian Affairs oversight hearing",
+      "date": "2014-07-16",
+      "treaties": [],
+      "source": {
+        "title": "Prepared Statement of the Honorable Susan Waukon",
+        "url": "https://www.indian.senate.gov/sites/default/files/upload/files/7.16.14%20SCIA%20Testimony%20-%20Susan%20Waukon.pdf",
+        "publisher": "US Senate Committee on Indian Affairs"
+      }
+    }
+  ]
+}

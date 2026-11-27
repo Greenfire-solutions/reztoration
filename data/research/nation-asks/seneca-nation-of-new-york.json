@@ -1,0 +1,37 @@
+{
+  "nation": "Seneca Nation of New York",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "WNY public broadcasting on the 2018 Thruway lawsuit and the 2004 Grand Island ruling",
+    "web search: Kinzua, Thruway, Grand Island, president statements"
+  ],
+  "asks": [
+    {
+      "ask": "The Seneca Nation sued New York over the Thruway built across its Cattaraugus territory in 1954, seeking recognition that it owns the land and then compensation, without closing the road.",
+      "remedy": "restitution",
+      "speaker": "elected-leader",
+      "who": "President Todd Gates, on the Nation's Thruway lawsuit, April 2018",
+      "date": "2018-04-13",
+      "treaties": [],
+      "quote": "This transgression has been going on since 1954 and we're just looking for redress.",
+      "source": {
+        "title": "Seneca Nation lawsuit looking for redress of 60-year-old wrong",
+        "url": "https://www.btpm.org/local/2018-04-13/seneca-nation-lawsuit-looking-for-redress-of-60-year-old-wrong",
+        "publisher": "Western New York Public Broadcasting (WBFO)"
+      }
+    },
+    {
+      "ask": "The Seneca Nation sued to void New York State's 1815 purchase of Grand Island and other Niagara River islands, saying the sale lacked federal approval and that the islands are its land.",
+      "remedy": "land-back",
+      "speaker": "nation-lawsuit",
+      "who": "Seneca Nation of Indians v. New York, Grand Island land claim filed 1993",
+      "date": "1993",
+      "treaties": [],
+      "source": {
+        "title": "Federal court upholds state in two federal land claims",
+        "url": "https://www.btpm.org/2004-09-09/federal-court-upholds-state-in-two-federal-land-claims",
+        "publisher": "Western New York Public Broadcasting (WBFO)"
+      }
+    }
+  ]
+}

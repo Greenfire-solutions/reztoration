@@ -1,0 +1,39 @@
+{
+  "nation": "Fond du Lac Band of the Minnesota Chippewa Tribe, Minnesota",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Fond du Lac Band v. Stepp et al., complaint, 2019 (EPA copy)",
+    "news and court summaries on the Band's PolyMet land exchange suit (via search)",
+    "Minnesota DNR page on the 1854 Treaty litigation (via search)",
+    "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)"
+  ],
+  "asks": [
+    {
+      "ask": "The Fond du Lac Band asked a federal court to set aside the Army Corps permit for the PolyMet copper-nickel mine and make EPA review harm to the Band's waters, to protect rights it reserved in the 1854 treaty.",
+      "remedy": "consent",
+      "speaker": "nation-lawsuit",
+      "who": "Fond du Lac Band v. Stepp et al., No. 19-2489 (D. Minn.), complaint",
+      "date": "2019-09-10",
+      "treaties": [],
+      "source": {
+        "title": "Complaint for Declaratory and Injunctive Relief, Fond du Lac Band of Lake Superior Chippewa v. Stepp",
+        "url": "https://www.epa.gov/sites/production/files/2019-09/documents/complaint_19cv2489_fond_du_lac_band_09.10.2019.pdf",
+        "publisher": "U.S. Environmental Protection Agency (court filing)"
+      }
+    },
+    {
+      "ask": "Tribal leaders across Michigan, Minnesota and Wisconsin asked President Biden to back the Bad River Band against Enbridge's Line 5 trespass and uphold tribes' treaty right to remove trespassers from their homelands.",
+      "remedy": "rights-honored",
+      "speaker": "elected-leader",
+      "who": "Chairperson Kevin DuPuis Sr., Fond du Lac Band of Lake Superior Chippewa, one of the signers of the tribal leaders' letter to President Biden",
+      "date": "2024-02-27",
+      "treaties": [],
+      "quote": "We urge your Administration to voice its unequivocal support for the Bad River Band",
+      "source": {
+        "title": "Tribal leaders' letter to President Biden on Bad River Band v. Enbridge (Line 5)",
+        "url": "https://narf.org/wordpress/wp-content/uploads/2024/02/20240227line5-tribal-biden-letter.pdf",
+        "publisher": "Native American Rights Fund (letter signed by tribal leaders)"
+      }
+    }
+  ]
+}

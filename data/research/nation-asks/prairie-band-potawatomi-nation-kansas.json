@@ -1,0 +1,29 @@
+{
+  "nation": "Prairie Band Potawatomi Nation, Kansas",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "pbpindiantribe.com (blocked by Cloudflare, 403)",
+    "Kansas Legislature: Chairman Rupnick testimony, Joint Committee on State-Tribal Relations, 2024-09-11",
+    "House Natural Resources hearing on H.R. 8380 Shab-eh-nay settlement, 2022 (only the exhibits file loaded; the testimony link returned 404)",
+    "NPR Illinois, KCUR and WTTW (WTTW blocked, 403) on the Shab-eh-nay land",
+    "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list) (Nation not a signer)"
+  ],
+  "asks": [
+    {
+      "ask": "Prairie Band Potawatomi Chairman Joseph Rupnick asked that the Nation be recognized as owner of its lands within its treaty-defined reservation, with federal protection from sale and outside taxation but no federal management of its land decisions.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Chairman Joseph Rupnick, testimony to the Kansas Joint Committee on State-Tribal Relations",
+      "date": "2024-09-11",
+      "treaties": [
+        "kappler-565"
+      ],
+      "quote": "the idea of “trust land” is not normal and should be fixed",
+      "source": {
+        "title": "Testimony of Joseph Rupnick, Chairman, Prairie Band Potawatomi Nation",
+        "url": "https://kslegislature.gov/li/b2023_24/committees/ctte_jt_st_tribal_1/documents/testimony/20240911_11.pdf",
+        "publisher": "Kansas Legislature"
+      }
+    }
+  ]
+}

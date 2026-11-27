@@ -1,0 +1,42 @@
+{
+  "nation": "Red Cliff Band of Lake Superior Chippewa Indians of Wisconsin",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "redcliff-nsn.gov news on land reacquisition (2022)",
+    "redcliff-nsn.gov Bayfield County land return page (redirected, not read)",
+    "WPR on Frog Bay Tribal National Park",
+    "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)"
+  ],
+  "asks": [
+    {
+      "ask": "Red Cliff Chairman Christopher Boyd said getting back tribal land within and beside the reservation, and more access for members to practice treaty rights, is very important to the Tribe.",
+      "remedy": "land-back",
+      "speaker": "nation-government",
+      "who": "Chairman Christopher Boyd, Red Cliff news release on reclaiming land",
+      "date": "2022-02-11",
+      "treaties": [
+        "kappler-656"
+      ],
+      "quote": "Reacquiring Tribal land and providing more access to practice Treaty Rights is incredibly important to our membership",
+      "source": {
+        "title": "Red Cliff reclaims 330 acres, continues land repatriation efforts",
+        "url": "https://www.redcliff-nsn.gov/news_detail_T10_R80.php",
+        "publisher": "Red Cliff Band of Lake Superior Chippewa"
+      }
+    },
+    {
+      "ask": "Tribal leaders across Michigan, Minnesota and Wisconsin asked President Biden to back the Bad River Band against Enbridge's Line 5 trespass and uphold tribes' treaty right to remove trespassers from their homelands.",
+      "remedy": "rights-honored",
+      "speaker": "elected-leader",
+      "who": "Chairwoman Nicole Boyd, Red Cliff Band of Lake Superior Chippewa Indians, one of the signers of the tribal leaders' letter to President Biden",
+      "date": "2024-02-27",
+      "treaties": [],
+      "quote": "We urge your Administration to voice its unequivocal support for the Bad River Band",
+      "source": {
+        "title": "Tribal leaders' letter to President Biden on Bad River Band v. Enbridge (Line 5)",
+        "url": "https://narf.org/wordpress/wp-content/uploads/2024/02/20240227line5-tribal-biden-letter.pdf",
+        "publisher": "Native American Rights Fund (letter signed by tribal leaders)"
+      }
+    }
+  ]
+}

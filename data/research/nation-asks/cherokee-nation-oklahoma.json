@@ -1,0 +1,27 @@
+{
+  "nation": "Cherokee Nation, Oklahoma",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Principal Chief Hoskin testimony to the House Rules Committee (Nov 2022)",
+    "cherokee.org delegate pages (via search)",
+    "web search: Treaty of New Echota delegate"
+  ],
+  "asks": [
+    {
+      "ask": "The Cherokee Nation asks the House of Representatives to honor Article 7 of the Treaty of New Echota and seat its Delegate to Congress.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Principal Chief Chuck Hoskin Jr., House Committee on Rules hearing on seating a Cherokee Nation delegate",
+      "date": "2022-11-16",
+      "treaties": [
+        "kappler-447"
+      ],
+      "quote": "I ask the House of Representatives to honor this treaty right, fulfill its obligation under the treaty, and seat our Delegate.",
+      "source": {
+        "title": "Submitted Testimony of Cherokee Nation Principal Chief Chuck Hoskin, Jr.",
+        "url": "https://docs.house.gov/meetings/RU/RU00/20221116/115188/HHRG-117-RU00-Wstate-HoskinC-20221116.pdf",
+        "publisher": "US House of Representatives"
+      }
+    }
+  ]
+}

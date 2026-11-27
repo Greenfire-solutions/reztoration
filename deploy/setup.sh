@@ -93,9 +93,13 @@ Environment=NODE_ENV=production
 Environment=REZ_NO_HOMELANDS=1
 Environment=REZ_BEHIND_PROXY=1
 Environment=REZ_API_PER_MIN=600
+# Signatures are the one thing the app writes: /var/lib/reztoration, owned by rez, outside the code.
+StateDirectory=reztoration
+StateDirectoryMode=0700
+Environment=REZ_SIGNATURES_DIR=/var/lib/reztoration/signatures
 Restart=always
 RestartSec=3
-# The app only reads its own folder.
+# The app only reads its own folder (and writes signatures to its state directory).
 NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true
