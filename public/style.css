@@ -399,3 +399,11 @@ details.remedy[open] > summary .rp { color: var(--ink); }
   .moremenu .menu { position: fixed; left: 16px; right: 16px; top: auto; }
 }
 @media print { nav.steps, #s-sign, .bt-act { display: none !important; } }
+
+/* tell us */
+#tell { max-width: 520px; width: calc(100vw - 32px); }
+#tell .x { position: absolute; top: 10px; right: 12px; background: none; border: 0; color: var(--ink); font-size: 24px; cursor: pointer; }
+.tellform textarea { padding: 10px 12px; border-radius: 9px; border: 1px solid var(--line); background: rgba(0,0,0,.3); color: var(--ink); font: 15px var(--sans); outline: none; resize: vertical; min-height: 110px; }
+.tellform textarea:focus { border-color: var(--amber); }
+.tellform[hidden] { display: none; }
+#tell .tell-lede { margin: 0 0 6px; }

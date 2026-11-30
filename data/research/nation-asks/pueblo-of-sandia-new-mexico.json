@@ -1,0 +1,27 @@
+{
+  "nation": "Pueblo of Sandia, New Mexico",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "abqjournal.com column by Governor Stuart Paisano, Oct 4, 2026 (opened)",
+    "abqjournal.com news story of July 25, 2026 quoting Governor Paisano and Lt. Governor Alex Lujan (opened)",
+    "web search: Pueblo of Sandia governor statements and testimony on Sandia Mountain"
+  ],
+  "asks": [
+    {
+      "ask": "The Pueblo of Sandia asks Congress to transfer land within the T'uf Shur Bien Preservation Area on Sandia Mountain from the U.S. Forest Service to the Bureau of Indian Affairs, and asks New Mexico's congressional delegation to support it.",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "Governor Stuart Paisano, column in the Albuquerque Journal",
+      "date": "2026-10-04",
+      "treaties": [
+        "cession-1886-10-01-sandia-pueblo"
+      ],
+      "quote": "We are asking Congress to transfer land within the T’uf Shur Bien Preservation Area from the U.S. Forest Service",
+      "source": {
+        "title": "Sandia Pueblo will better care for the mountain we all rely on",
+        "url": "https://www.abqjournal.com/opinion/sandia-pueblo-will-better-care-for-the-mountain-we-all-rely-on/3131303",
+        "publisher": "Albuquerque Journal (column by the Governor of the Pueblo of Sandia)"
+      }
+    }
+  ]
+}

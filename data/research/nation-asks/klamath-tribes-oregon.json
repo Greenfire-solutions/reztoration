@@ -1,0 +1,54 @@
+{
+  "nation": "Klamath Tribes, Oregon",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "klamathtribes.org news: Tribal-State Summit walkout (October 2025); statement on land trust acquisition (December 2025); response on wildlife refuges and water management (August 2026); Oregon court upholds tribal water rights (June 2023)"
+  ],
+  "asks": [
+    {
+      "ask": "The Klamath Tribes call for direct and immediate talks with Oregon Governor Kotek and her Cabinet to address what the Tribes describe as longstanding violations of the 1864 Treaty, through concrete government-to-government action.",
+      "remedy": "rights-honored",
+      "speaker": "nation-government",
+      "who": "Klamath Tribes, statement at the Oregon Tribal-State Government-to-Government Summit, with Chairman William E. Ray, Jr.",
+      "date": "2025-10-07",
+      "treaties": [
+        "kappler-873"
+      ],
+      "quote": "The State has ignored our Treaty, dismissed our sovereignty, and failed to act on the harm it continues to cause.",
+      "source": {
+        "title": "The Klamath Tribes Walk Out of Oregon Tribal-State Government-to-Government Summit",
+        "url": "https://klamathtribes.org/the-klamath-tribes-walk-out-of-oregon-tribal-state/",
+        "publisher": "The Klamath Tribes"
+      }
+    },
+    {
+      "ask": "The Klamath Tribes say Upper Klamath Lake should not be lowered further at the cost of the endangered c'waam and koptu, and that long-term answers for the Basin must respect Tribal Treaty rights, the law and the best science.",
+      "remedy": "rights-honored",
+      "speaker": "nation-government",
+      "who": "Klamath Tribes, statement on wildlife refuges and water management, with Chairman William E. Ray, Jr.",
+      "date": "2026-08-04",
+      "treaties": [
+        "kappler-873"
+      ],
+      "quote": "Long-term solutions must address the Basin’s underlying health while respecting Tribal Treaty rights, applicable law, and the best available science.",
+      "source": {
+        "title": "The Klamath Tribes Respond to Commentary Regarding Wildlife Refuges and Water Management",
+        "url": "https://klamathtribes.org/the-klamath-tribes-respond-to-commentary-regarding-wildlife-refuges-and-water-management/",
+        "publisher": "The Klamath Tribes"
+      }
+    },
+    {
+      "ask": "The Klamath Tribes ask that, if the 10,000 acres bought by a private land trust change ownership in the future, the Tribes be given the chance to acquire them. The Tribes say they support land return to tribal governments.",
+      "remedy": "private-return",
+      "speaker": "nation-government",
+      "who": "Klamath Tribes, statement on the Klamath Indigenous Land Trust acquisition",
+      "date": "2025-12-30",
+      "treaties": [],
+      "source": {
+        "title": "Klamath Tribes Issue Statement on Land Trust Acquisition",
+        "url": "https://klamathtribes.org/klamath-tribes-issue-statement-on-land-trust-acquisition/",
+        "publisher": "The Klamath Tribes"
+      }
+    }
+  ]
+}

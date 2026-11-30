@@ -1,0 +1,39 @@
+{
+  "nation": "Quinault Indian Nation, Washington",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "House Natural Resources Subcommittee on Indian and Insular Affairs: testimony of Councilman Tyson Johnston on H.R. 2389 (April 30, 2025)",
+    "House Appropriations Interior Subcommittee: testimony of President Guy Capoeman (May 8, 2024)",
+    "The Daily World report on the Chehalis River dam (Quinault position only paraphrased, not used)",
+    "treaty findings for the taking of southwestern Washington"
+  ],
+  "asks": [
+    {
+      "ask": "The Quinault Indian Nation asks Congress to pass the Quinault Indian Nation Land Transfer Act, returning Allotment 1157, 72 acres of old-growth forest inside its reservation now held by the Forest Service, to the Nation in trust.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "Councilman Tyson Johnston for the Quinault Indian Nation, House Natural Resources Subcommittee on Indian and Insular Affairs, H.R. 2389, April 30, 2025",
+      "date": "2025-04-30",
+      "treaties": [],
+      "quote": "Enacting this bill will honor the promises made under the Treaty of Olympia and would be an important step in restoring the Quinault Indian Reservation.",
+      "source": {
+        "title": "Testimony of Councilman Tyson Johnston, Quinault Indian Nation, on H.R. 2389",
+        "url": "https://www.congress.gov/119/meeting/house/118152/witnesses/HHRG-119-II24-Wstate-JohnstonT-20250430.pdf",
+        "publisher": "US House of Representatives"
+      }
+    },
+    {
+      "ask": "The Quinault Indian Nation asks Congress for more funding and fewer restrictions in federal relocation programs so it can move its villages of Taholah and Queets to higher ground.",
+      "remedy": "support-nation",
+      "speaker": "testimony",
+      "who": "President Guy Capoeman, House Appropriations Subcommittee on Interior, Environment, and Related Agencies, Public Witness Day, May 8, 2024",
+      "date": "2024-05-08",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of Guy Capoeman, President, Quinault Indian Nation",
+        "url": "https://docs.house.gov/meetings/AP/AP06/20240508/117271/HHRG-118-AP06-Wstate-CapoemanG-20240508.pdf",
+        "publisher": "US House of Representatives"
+      }
+    }
+  ]
+}

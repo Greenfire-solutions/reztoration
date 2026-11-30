@@ -35,3 +35,7 @@ Grounding: the CARE Principles for Indigenous Data Governance (Collective benefi
 ## Signatures
 
 18. **A signature is a person's own, and stays theirs.** Signing is open only on treaties with a documented wrong. A signer gives a name and a town, and an email only if they choose. The page shows a first name, a last initial and a town. Each treaty's list (names and towns, never emails) is offered to the nations tied to it, and each nation decides whether and how to use it (Jordan, 2026-11-27). Emails are used only for the updates a signer asked for and are never shared. A signer can take their signature back. Signatures live outside the code (data/signatures locally, /var/lib/reztoration on the server) and never go into git.
+
+## Telling us
+
+19. **Anyone can say a thing is wrong, and it is read by a person.** Every page has a "Tell us" form: something is wrong, something should not be shown, what my nation asks for, or something else. A name and an email are optional. Messages are never shown on the site and never shared; they sit beside the signatures, outside the code and never in git (lib/messages.mjs, read with scripts/messages.mjs). A "should not be shown" or "wrong" message from someone of that nation is acted on under rule 7: the thing comes out first and is discussed after. What a nation asks for still goes on the page only with a public source in the nation's own voice (rule 16).

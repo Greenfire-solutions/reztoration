@@ -1098,7 +1098,7 @@ function makeRightHtml(t) {
   if (m.asks.length) h += `<h4>What the nation has asked for</h4>${m.asks.map(askCard).join('')}`;
   if (m.alsoAsked.length) h += `<h4>${m.asks.length ? 'They have also asked' : 'What these nations have asked for'}</h4>${m.alsoAsked.map(askCard).join('')}`;
   if (!m.asks.length && !m.alsoAsked.length) {
-    h += `<div class="card waiting"><b>What the nation asks for comes first.</b> ${m.nationsSearched ? `We have looked for the words of ${m.nationsSearched} of the ${m.nationsTotal} nations tied to this land and found no public request yet.` : 'We are still looking for what the nations tied to this land have asked for, in their own words.'} Until we find it, nothing is said on their behalf. If you belong to one of these nations, tell us and it goes here first.</div>`;
+    h += `<div class="card waiting"><b>What the nation asks for comes first.</b> ${m.nationsSearched ? `We have looked for the words of ${m.nationsSearched} of the ${m.nationsTotal} nations tied to this land and found no public request yet.` : 'We are still looking for what the nations tied to this land have asked for, in their own words.'} Until we find it, nothing is said on their behalf. If you belong to one of these nations, <button type="button" class="linkbtn" data-tell="ask">tell us</button> and it goes here first.</div>`;
   }
   if (m.remedies.length) {
     h += `<h4>Ways treaties have been made right before</h4><div class="remedies">${m.remedies.map((r) => `<details class="remedy${r.askedFor ? ' asked' : ''}"><summary><b>${esc(r.title)}</b>${r.askedFor ? '<span class="tag">asked for</span>' : ''}<span class="rp">${esc(r.plain)}</span></summary>
@@ -1178,6 +1178,49 @@ function drawSignBox(box, t) {
     box.querySelector('.signed')?.focus();
   });
 }
+
+// ---------- tell us: wrong, should not be shown, or what a nation asks for (PROTOCOLS 7, 19) ----------
+const tellEl = $('#tell');
+let tellOpened = 0;
+function openTell(kind) {
+  const form = tellEl.querySelector('form');
+  const done = tellEl.querySelector('.tell-done');
+  form.hidden = false; done.hidden = true;
+  form.querySelector('.formmsg').textContent = '';
+  if (kind && [...form.kind.options].some((o) => o.value === kind)) form.kind.value = kind;
+  const about = location.hash.slice(1);
+  form.dataset.about = about;
+  tellEl.querySelector('.tell-about').textContent = about ? `This goes with the page you are on (${decodeURIComponent(about)}).` : '';
+  tellOpened = Date.now();
+  document.querySelector('.moremenu').open = false;
+  if ($('#about').open) $('#about').close();
+  if (!tellEl.open) tellEl.showModal();
+  form.message.focus();
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest?.('[data-tell]');
+  if (b) { e.preventDefault(); openTell(b.dataset.tell); }
+});
+tellEl.querySelector('.x').onclick = () => tellEl.close();
+tellEl.querySelector('form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const msg = form.querySelector('.formmsg');
+  const say = (m, bad = true) => { msg.textContent = m; msg.classList.toggle('bad', bad); };
+  if (form.message.value.trim().length < 10) { say('Please write a few words about it.'); form.message.focus(); return; }
+  const btn = form.querySelector('.signbtn');
+  btn.disabled = true; say('Sending…', false);
+  let r;
+  try {
+    r = await postJSON('/api/tell', { kind: form.kind.value, message: form.message.value, nation: form.nation.value, name: form.name.value, email: form.email.value, about: form.dataset.about || '', website: form.website.value, elapsed: Date.now() - tellOpened });
+  } catch { r = { ok: false, body: { error: 'Could not reach the map. Please try again.' } }; }
+  btn.disabled = false;
+  if (!r.ok) { say(r.body.error || 'Something went wrong. Please try again.'); return; }
+  form.message.value = '';
+  form.hidden = true;
+  const done = tellEl.querySelector('.tell-done');
+  done.hidden = false; done.focus();
+});
 
 async function openCession(id) {
   state.selected = { kind: 'cession', id };

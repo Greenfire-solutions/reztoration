@@ -1,0 +1,24 @@
+{
+  "nation": "Pueblo of Jemez, New Mexico",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "Tenth Circuit opinion in Pueblo of Jemez v. United States, No. 20-2145 (March 22, 2023)",
+    "Interior Department press release on the Banco Bonito settlement (2024; no Pueblo statement quoted)",
+    "web search: Pueblo of Jemez governor statement, Valles Caldera, Pecos Pueblo grant (no ask about the Pecos grant found)"
+  ],
+  "asks": [
+    {
+      "ask": "The Pueblo of Jemez sued the United States in 2012 asking a federal court to recognize its title to all the lands of the Valles Caldera National Preserve. On appeal it sought title to Banco Bonito, which the appeals court upheld in 2023.",
+      "remedy": "land-back",
+      "speaker": "nation-lawsuit",
+      "who": "Pueblo of Jemez, Quiet Title Act suit, Pueblo of Jemez v. United States (D.N.M. 2012; 10th Cir. No. 20-2145)",
+      "date": "2012",
+      "treaties": [],
+      "source": {
+        "title": "Pueblo of Jemez v. United States, No. 20-2145 (10th Cir. March 22, 2023)",
+        "url": "https://www.ca10.uscourts.gov/sites/ca10/files/opinions/010110830843.pdf",
+        "publisher": "US Court of Appeals for the Tenth Circuit"
+      }
+    }
+  ]
+}

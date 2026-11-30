@@ -1,0 +1,28 @@
+{
+  "nation": "Coeur D'Alene Tribe, Idaho",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "cdatribe-nsn.gov Lake Management Department, Hazardous Waste Management page (read)",
+    "gov.idaho.gov press release of March 5, 2026 on the Tribe and State water rights settlement (read; Chairman Chief Allan quoted, no further ask stated)",
+    "web search: Coeur d'Alene Tribe chairman statements on lake cleanup, water rights adjudication",
+    "nwpb.org story on the Tribe and the lake (page would not load the article)"
+  ],
+  "asks": [
+    {
+      "ask": "The Coeur d'Alene Tribe withdrew its support for the Lake Management Plan in 2019 and formally asked the EPA to evaluate how it will use its authorities to address the mining pollution at the bottom of Coeur d'Alene Lake.",
+      "remedy": "restitution",
+      "speaker": "nation-government",
+      "who": "Coeur d'Alene Tribe, Lake Management Department, on the Tribe's 2019 request to the EPA",
+      "date": "2019",
+      "treaties": [
+        "cession-1873-11-08-coeur-d-al-ne"
+      ],
+      "quote": "formally asked the EPA to evaluate how they will use their authorities to address the legacy of mining pollution",
+      "source": {
+        "title": "Hazardous Waste Management",
+        "url": "https://www.cdatribe-nsn.gov/lake/programs-and-projects/hazardous-waste-management/",
+        "publisher": "Coeur d'Alene Tribe"
+      }
+    }
+  ]
+}

@@ -11,6 +11,7 @@ import { Places, STATES } from './lib/places.mjs';
 import { RateLimit, visitorIp } from './lib/ratelimit.mjs';
 import { MakeRight } from './lib/make-right.mjs';
 import { Signatures } from './lib/signatures.mjs';
+import { Messages } from './lib/messages.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 8600);
@@ -26,7 +27,9 @@ const places = new Places(root, lib, treaties, today);
 const makeRight = new MakeRight(root);
 // Signatures live outside the code (deploy keeps them in /var/lib/reztoration); never in git.
 const signatures = new Signatures(process.env.REZ_SIGNATURES_DIR || path.join(root, 'data/signatures'), { perHour: Number(process.env.REZ_SIGNS_PER_HOUR || 20) });
-const MAX_BODY = 4096;
+// What people tell us through the page sits beside the signatures; nothing in it is ever served.
+const messages = new Messages(process.env.REZ_SIGNATURES_DIR || path.join(root, 'data/signatures'), { perHour: Number(process.env.REZ_MESSAGES_PER_HOUR || 5) });
+const MAX_BODY = 8192;
 function readJson(req) {
   return new Promise((resolve) => {
     let size = 0; const chunks = [];
@@ -52,10 +55,14 @@ async function handlePost(req, res, p) {
     const r = signatures.remove(body.id, body.token);
     return r.ok ? send(res, 200, r) : send(res, r.status, { error: r.error });
   }
+  if (p === '/api/tell') {
+    const r = messages.send(body, visitorIp(req, behindProxy));
+    return r.ok ? send(res, 200, { ok: true }) : send(res, r.status, { error: r.error });
+  }
   return send(res, 404, { error: 'unknown api' });
 }
 
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8' };
 const STATIC = [
   ['/vendor/three/', path.join(root, 'node_modules/three/')],
   ['/', path.join(root, 'public/')],

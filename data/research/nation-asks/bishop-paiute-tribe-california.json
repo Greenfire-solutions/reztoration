@@ -1,0 +1,37 @@
+{
+  "nation": "Bishop Paiute Tribe, California",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "House Appropriations Interior subcommittee testimony of Chairman Steven Orihuela (Feb 25, 2025)",
+    "web search: Owens Valley water rights, LADWP, land exchange"
+  ],
+  "asks": [
+    {
+      "ask": "The Bishop Paiute Tribe asks that more than a dozen parcels of excess Forest Service and Interior land near its reservation be transferred to the Tribe, preferably in trust.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "Chairman Steven Orihuela, testimony before the House Appropriations Interior subcommittee",
+      "date": "2025-02-25",
+      "treaties": [],
+      "quote": "Now is the time to move this land out of federal control and put it back in the hands of the original stewards.",
+      "source": {
+        "title": "Testimony of Chairman Steven Orihuela, Bishop Paiute Tribe",
+        "url": "https://indianz.com/News/wp-content/uploads/2025/02/23/HHRG-119-AP06-Wstate-OrihuelaS-20250225.pdf",
+        "publisher": "Bishop Paiute Tribe (House hearing record, hosted by Indianz.com)"
+      }
+    },
+    {
+      "ask": "The Bishop Paiute Tribe asks Congress to keep funding the Owens Valley Paiute tribes' work toward a water settlement with the Los Angeles Department of Water and Power.",
+      "remedy": "support-nation",
+      "speaker": "testimony",
+      "who": "Chairman Steven Orihuela, testimony before the House Appropriations Interior subcommittee",
+      "date": "2025-02-25",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of Chairman Steven Orihuela, Bishop Paiute Tribe",
+        "url": "https://indianz.com/News/wp-content/uploads/2025/02/23/HHRG-119-AP06-Wstate-OrihuelaS-20250225.pdf",
+        "publisher": "Bishop Paiute Tribe (House hearing record, hosted by Indianz.com)"
+      }
+    }
+  ]
+}

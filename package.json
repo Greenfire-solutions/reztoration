@@ -9,6 +9,9 @@
     "build": "node scripts/build-map.mjs",
     "harvest": "for s in ia loc art mia journals smithsonian openalex plants profiles; do node scripts/harvest/$s.mjs > logs/harvest-$s.log 2>&1 & done; wait",
     "test:pages": "node tests/pages.mjs",
+    "messages": "node scripts/messages.mjs",
+    "messages:check": "node scripts/messages-check.mjs",
+    "messages:live": "ssh -i ~/.ssh/oracle_free ubuntu@reztoration.greenfire.earth 'sudo -u rez env REZ_SIGNATURES_DIR=/var/lib/reztoration/signatures node /opt/reztoration/scripts/messages.mjs'",
     "check": "node scripts/research/check-findings.mjs && npm test && npm run test:pages"
   },
   "keywords": [],

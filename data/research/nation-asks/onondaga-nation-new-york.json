@@ -1,0 +1,41 @@
+{
+  "nation": "Onondaga Nation, New York",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "onondaganation.org Land Rights: Goals page (read)",
+    "onondaganation.org Land Rights: Complaint page (read)",
+    "onondaganation.org news 2024, article on the 1794 treaty petition, and news 2025, Onondaga Land Rights and Our Common Future (read)",
+    "web search: Onondaga Nation land rights action"
+  ],
+  "asks": [
+    {
+      "ask": "The Onondaga Nation asks for recognition of its title to its aboriginal territory and to recover portions of it from New York State and willing sellers, without displacing people, as a healing with its neighbors.",
+      "remedy": "land-back",
+      "speaker": "nation-publication",
+      "who": "Onondaga Nation, Specific Goals of the Onondaga Nation Land Rights Action (action filed 2005)",
+      "date": "2005",
+      "treaties": [],
+      "quote": "To recover possession of portions of this territory from New York State and willing sellers for the use of the Onondaga people.",
+      "source": {
+        "title": "Goals",
+        "url": "https://www.onondaganation.org/land-rights/goals/",
+        "publisher": "Onondaga Nation"
+      }
+    },
+    {
+      "ask": "The Onondaga Nation has asked the Inter-American Commission on Human Rights to find that the United States violated the 1794 treaty that guaranteed its land. It says it does not want to displace anyone and is not interested in cash.",
+      "remedy": "rights-honored",
+      "speaker": "nation-lawsuit",
+      "who": "Onondaga Nation, petition to the Inter-American Commission on Human Rights, filed 2014",
+      "date": "2014",
+      "treaties": [
+        "kappler-42"
+      ],
+      "source": {
+        "title": "Why a Native American Nation Is Challenging the U.S. Over a 1794 Treaty",
+        "url": "https://www.onondaganation.org/news/2024/why-a-native-american-nation-is-challenging-the-u-s-over-a-1794-treaty/",
+        "publisher": "The New York Times, republished by the Onondaga Nation"
+      }
+    }
+  ]
+}

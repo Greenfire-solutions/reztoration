@@ -1,0 +1,39 @@
+{
+  "nation": "Las Vegas Tribe of Paiute Indians of the Las Vegas Indian Colony, Nevada",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Rep. Titus release on H.R. 6917 quoting Chairman Benny Tso, December 23, 2025",
+    "House Natural Resources hearing on H.R. 6917, June 9, 2026 (Chairman Tso's written testimony not found online)",
+    "Las Vegas Review-Journal (blocked, 403)",
+    "House Natural Resources Democrats release on the Grand Canyon Tribal Coalition"
+  ],
+  "asks": [
+    {
+      "ask": "The Las Vegas Paiute Tribe asks Congress to return about 3,150 acres of BLM land next to its Snow Mountain Reservation, a portion of its ancestral lands, to be held in trust as part of the reservation (H.R. 6917).",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "Chairman Benny Tso, statement on H.R. 6917, December 2025",
+      "date": "2025-12-23",
+      "treaties": [],
+      "quote": "We have worked for a decade to receive what other tribes in Nevada already have",
+      "source": {
+        "title": "U.S. Rep. Dina Titus Introduces Legislation to Protect Las Vegas Paiute Tribal Lands",
+        "url": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5901",
+        "publisher": "Office of Rep. Dina Titus"
+      }
+    },
+    {
+      "ask": "The Las Vegas Paiute Tribe, as a member of the Grand Canyon Tribal Coalition, asked President Biden to protect about one million acres of tribal homelands around Grand Canyon National Park as the Baaj Nwaavjo I'tah Kukveni National Monument.",
+      "remedy": "rights-honored",
+      "speaker": "nation-government",
+      "who": "Grand Canyon Tribal Coalition (twelve tribes including the Las Vegas Paiute Tribe), request to President Biden, April 11, 2023",
+      "date": "2023-04-11",
+      "treaties": [],
+      "source": {
+        "title": "Grijalva, Sen. Sinema proud to join tribes in calling on President Biden to designate Baaj Nwaavjo I'tah Kukveni Grand Canyon National Monument",
+        "url": "https://democrats-naturalresources.house.gov/media/press-releases/grijalva-sen-sinema-proud-to-join-tribes-in-calling-on-president-biden-to-designate-baaj-nwaavjo-itah-kukveni-grand-canyon-national-monument",
+        "publisher": "House Committee on Natural Resources Democrats"
+      }
+    }
+  ]
+}

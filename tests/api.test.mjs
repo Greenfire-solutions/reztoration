@@ -479,8 +479,36 @@ test('signing: refused without a name, a town, consent, or when too fast or a bo
   }
   assert.equal((await post('/api/sign', 'name=x', 'application/x-www-form-urlencoded')).status, 415);
   assert.equal((await post('/api/sign', '{not json')).status, 400);
-  assert.equal((await post('/api/sign', JSON.stringify({ ...SIGN, name: 'x'.repeat(5000) }))).status, 413);
+  assert.equal((await post('/api/sign', JSON.stringify({ ...SIGN, name: 'x'.repeat(9000) }))).status, 413);
   assert.equal((await fetch(BASE + '/api/sign', { method: 'PUT' })).status, 405);
+});
+
+test('tell us: a message is kept beside the signatures, never served, and bots and floods are refused', async () => {
+  const TELL = { kind: 'remove', message: 'This photograph should not be shown.\nPlease take it down.', nation: 'Test Nation', name: 'A Person', email: 'Tell@Example.org', about: 'treaty/kappler-1006', website: '', elapsed: 3000 };
+  for (const bad of [{ kind: 'spam' }, { message: 'short' }, { elapsed: 300 }, { website: 'http://spam' }, { email: 'not-an-email' }]) {
+    const r = await post('/api/tell', { ...TELL, ...bad });
+    assert.equal(r.status, 400, JSON.stringify(bad));
+    assert.ok(r.body.error);
+  }
+  const r = await post('/api/tell', TELL);
+  assert.equal(r.status, 200, JSON.stringify(r.body));
+  assert.deepEqual(r.body, { ok: true }, 'the answer carries nothing back');
+  const lines = fs.readFileSync(path.join(SIGDIR, 'messages.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+  assert.equal(lines.length, 1);
+  assert.equal(lines[0].kind, 'remove');
+  assert.equal(lines[0].email, 'tell@example.org');
+  assert.equal(lines[0].about, 'treaty/kappler-1006');
+  assert.ok(lines[0].message.includes('\n'), 'line breaks kept');
+  assert.ok(!('ip' in lines[0]) && lines[0].ipHash, 'the address is kept only as a hash');
+  // no way to read a message back through the site
+  for (const u of ['/api/tell', '/api/messages', '/data/signatures/messages.jsonl', '/messages.jsonl']) assert.notEqual((await fetch(BASE + u)).status, 200, u);
+  // a message with markup is stored without it
+  assert.equal((await post('/api/tell', { ...TELL, kind: 'other', message: 'Hello <script>alert(1)</script> there friend' })).status, 200);
+  const last = fs.readFileSync(path.join(SIGDIR, 'messages.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l)).at(-1);
+  assert.ok(!/[<>]/.test(last.message));
+  // five an hour from one connection, then refused
+  for (let i = 0; i < 3; i++) assert.equal((await post('/api/tell', { ...TELL, message: `Another message number ${i}` })).status, 200);
+  assert.equal((await post('/api/tell', TELL)).status, 429);
 });
 
 test('signing: once per person, shown as first name and initial, never an email, and can be taken back', async () => {

@@ -1,0 +1,44 @@
+{
+  "nation": "Seneca Nation of Indians, New York",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "Observer Today 2023-01-28, statement of President Rickey Armstrong Sr. on the Thruway lawsuit (read)",
+    "Associated Press 2026-08-28, statement of President J. Conrad Seneca on the Lake Ontario renaming (read)",
+    "WAMC 2026-11-17 on the Treaty of Canandaigua (read)",
+    "web search: Seneca Nation president statements on Canandaigua, Thruway, Kinzua; sni.org did not come up in search"
+  ],
+  "asks": [
+    {
+      "ask": "The Seneca Nation sued New York over the Thruway that crosses about 300 acres of its Cattaraugus Territory, saying it was built without proper federal approval or compliance with treaty promises, and wants state officials to comply with federal law.",
+      "remedy": "rights-honored",
+      "speaker": "elected-leader",
+      "who": "President Rickey Armstrong Sr., statement on the Second Circuit ruling in the Nation's 2018 Thruway lawsuit",
+      "date": "2023-01",
+      "treaties": [
+        "kappler-42"
+      ],
+      "quote": "We intend to make sure that state officials finally comply with federal law for this invasion of our land.",
+      "source": {
+        "title": "Court sides with Senecas in Thruway dispute",
+        "url": "https://www.observertoday.com/news/local-region/2023/01/court-sides-with-senecas-in-thruway-dispute",
+        "publisher": "Observer Today"
+      }
+    },
+    {
+      "ask": "Seneca Nation President J. Conrad Seneca asks that the order renaming Lake Ontario be rescinded and the lake keep its name, saying the renaming violates the 1794 Treaty of Canandaigua.",
+      "remedy": "rights-honored",
+      "speaker": "elected-leader",
+      "who": "President J. Conrad Seneca, statement on the executive order renaming Lake Ontario",
+      "date": "2026-08-28",
+      "treaties": [
+        "kappler-42"
+      ],
+      "quote": "The President cannot assert ownership over our culture or erase it through irresponsible political action",
+      "source": {
+        "title": "Seneca Nation calls for reversal of Trump's 'Lake America' executive order",
+        "url": "https://www.news4jax.com/news/national/2026/08/28/seneca-nation-calls-for-reversal-of-trumps-lake-america-executive-order/",
+        "publisher": "Associated Press"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "nation": "Bridgeport Indian Colony, California",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "House Natural Resources testimony of Chairman Joseph Art Sam on H.R. 5468 (2010)",
+    "Nevada Independent op-ed by the Walker River Paiute chairman for the four-tribe Bodie Hills coalition (2024)",
+    "Bodie Hills Conservation Partnership newsletter on the Mono County request (outside group, not cited)",
+    "Mono County agenda letter (link dead, 404)",
+    "treaty findings for the four Paiute cessions",
+    "Left out: 2010 ask for two BLM parcels (7.5 acres and about 31.86 acres) to be placed in trust, done by the Bridgeport Indian Colony Land Trust, Health, and Economic Development Act of 2012, Public Law 112-212, approved December 20, 2012 (https://www.govinfo.gov/content/pkg/PLAW-112publ212/html/PLAW-112publ212.htm)"
+  ],
+  "asks": [
+    {
+      "ask": "The Bridgeport Indian Colony, with three neighboring tribes, asks the Forest Service and BLM to stop permitting ground disturbance on the Bodie Hills tableland (Tuvogatudu) and to develop a joint management plan with the tribal governments as partners.",
+      "remedy": "co-management",
+      "speaker": "elected-leader",
+      "who": "Four-tribe coalition (Bridgeport Indian Colony, Mono Lake Kutzadika'a, Yerington Paiute, Walker River Paiute), op-ed by Walker River Paiute Tribe Chairman Andrea Martinez, 2024",
+      "date": "2024",
+      "treaties": [],
+      "quote": "develop a joint management plan that involves our tribal governments as partners",
+      "source": {
+        "title": "Opinion: Tribes seek protection of traditional cultural landscape through better land management",
+        "url": "https://thenevadaindependent.com/article/opinion-tribes-seek-protection-of-traditional-cultural-landscape-through-better-land-management",
+        "publisher": "The Nevada Independent"
+      }
+    }
+  ]
+}

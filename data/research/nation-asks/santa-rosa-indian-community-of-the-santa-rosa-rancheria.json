@@ -1,0 +1,25 @@
+{
+  "nation": "Santa Rosa Indian Community of the Santa Rosa Rancheria",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "Los Angeles Times 2025-07 article on plans to revive Tulare Lake, as republished by FISHBIO (read)",
+    "Al Jazeera 2023-07-19 interview with Chairman Leo Sisco on the return of Tulare Lake (read; no specific ask)",
+    "web search: Tachi Yokut Tribe statements on Tulare Lake, ancestral lands, land back; the 2023 Los Angeles Times article could not be opened (404 on the syndicated copy)"
+  ],
+  "asks": [
+    {
+      "ask": "Robert Jeff, vice chairman of the Santa Rosa Rancheria Tachi Yokut Tribe, says the Tribe wants to work with others in the San Joaquin Valley to permanently bring back some part of Tulare Lake, which the Tribe calls Pa'ashi.",
+      "remedy": "support-nation",
+      "speaker": "elected-leader",
+      "who": "Vice Chairman Robert Jeff, Santa Rosa Rancheria Tachi Yokut Tribe, interview and lake restoration workshop",
+      "date": "2025-07",
+      "treaties": [],
+      "quote": "We need this water to be on the land",
+      "source": {
+        "title": "'Water brings life': Plans to revive Tulare Lake take shape in the San Joaquin Valley",
+        "url": "https://fishbio.com/news/water-brings-life-plans-to-revive-tulare-lake-take-shape-in-the-san-joaquin-valley/",
+        "publisher": "Los Angeles Times, republished by FISHBIO"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "nation": "Stockbridge Munsee Community, Wisconsin",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "mohican-nsn.gov (home page, tribal history timeline; mohican.com redirects there)",
+    "Stockbridge-Munsee Community v. New York, cert petition (NARF Supreme Court project)",
+    "Wisconsin v. Stockbridge-Munsee Community, 366 F.Supp.2d 698 (E.D. Wis. 2004), via Turtle Talk",
+    "web search: land back, reservation boundary, 1856 reservation, New York land claim"
+  ],
+  "asks": [
+    {
+      "ask": "The Stockbridge-Munsee Community sued, from 1986 to the Supreme Court in 2014, for possession of the six-mile-square New Stockbridge tract in New York, which it says the State bought without Congress's approval, and for damages.",
+      "remedy": "land-back",
+      "speaker": "nation-lawsuit",
+      "who": "Stockbridge-Munsee Community and its Legal Department, petition for certiorari in Stockbridge-Munsee Community v. State of New York",
+      "date": "2014",
+      "treaties": [],
+      "quote": "Against the non-state defendants, Stockbridge seeks declaratory, possessory and money-damages relief.",
+      "source": {
+        "title": "Stockbridge-Munsee Community v. State of New York, Petition for a Writ of Certiorari",
+        "url": "https://sct.narf.org/documents/stockbridge-munsee_v_ny/cert_petition.pdf",
+        "publisher": "Native American Rights Fund, Tribal Supreme Court Project (filing by the Stockbridge-Munsee Community)"
+      }
+    },
+    {
+      "ask": "The Stockbridge-Munsee Community asked a federal court to declare that the boundaries of its reservation set by the 1856 treaty remain intact, and to bar Wisconsin from taxing members who live and work within them.",
+      "remedy": "rights-honored",
+      "speaker": "nation-lawsuit",
+      "who": "Stockbridge-Munsee Community, counterclaim filed April 28, 2000 in Wisconsin v. Stockbridge-Munsee Community",
+      "date": "2000-04-28",
+      "treaties": ["kappler-750"],
+      "source": {
+        "title": "Wisconsin v. Stockbridge-Munsee Community, 366 F.Supp.2d 698 (E.D. Wis. 2004)",
+        "url": "https://turtletalk.blog/wp-content/uploads/2008/05/2004-dct-opinion-wisconsin-v-stockbridge-munsee.pdf",
+        "publisher": "U.S. District Court, Eastern District of Wisconsin (hosted by Turtle Talk)"
+      }
+    }
+  ]
+}

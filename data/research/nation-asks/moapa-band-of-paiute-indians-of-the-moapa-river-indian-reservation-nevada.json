@@ -1,0 +1,42 @@
+{
+  "nation": "Moapa Band of Paiute Indians of the Moapa River Indian Reservation, Nevada",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Senate Indian Affairs hearing on S. 1986, October 7, 2015 (Chairman Darren Daboda)",
+    "Interior and BLM testimony on S. 2479 and S. 1986",
+    "House Natural Resources Democrats release on the Grand Canyon Tribal Coalition",
+    "treaty findings cession-1875-03-03-paiute and cession-1875-07-03-paiute"
+  ],
+  "asks": [
+    {
+      "ask": "The Moapa Band of Paiutes asked Congress to restore about 26,000 acres of desert land next to its reservation, land it says was taken when Congress cut the reservation to 1,000 acres in 1875, for housing, jobs and flood control.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "Chairman Darren Daboda, Senate Committee on Indian Affairs, S. 1986 (Moapa Land Conveyance Act), October 7, 2015",
+      "date": "2015-10-07",
+      "treaties": [
+        "cession-1875-03-03-paiute",
+        "cession-1875-07-03-paiute"
+      ],
+      "quote": "S. 1986 would restore 26,000 acres to our reservation.",
+      "source": {
+        "title": "Senate Hearing 114-260, Senate Committee on Indian Affairs legislative hearing, October 7, 2015 (S. 1436, S. 1986 and other bills)",
+        "url": "https://www.govinfo.gov/content/pkg/CHRG-114shrg20036/html/CHRG-114shrg20036.htm",
+        "publisher": "US Government Publishing Office"
+      }
+    },
+    {
+      "ask": "The Moapa Band of Paiutes, as a member of the Grand Canyon Tribal Coalition, asked President Biden to protect about one million acres of tribal homelands around Grand Canyon National Park as the Baaj Nwaavjo I'tah Kukveni National Monument.",
+      "remedy": "rights-honored",
+      "speaker": "nation-government",
+      "who": "Grand Canyon Tribal Coalition (twelve tribes including the Moapa Band of Paiutes), request to President Biden, April 11, 2023",
+      "date": "2023-04-11",
+      "treaties": [],
+      "source": {
+        "title": "Grijalva, Sen. Sinema proud to join tribes in calling on President Biden to designate Baaj Nwaavjo I'tah Kukveni Grand Canyon National Monument",
+        "url": "https://democrats-naturalresources.house.gov/media/press-releases/grijalva-sen-sinema-proud-to-join-tribes-in-calling-on-president-biden-to-designate-baaj-nwaavjo-itah-kukveni-grand-canyon-national-monument",
+        "publisher": "House Committee on Natural Resources Democrats"
+      }
+    }
+  ]
+}

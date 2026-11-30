@@ -1,0 +1,39 @@
+{
+  "nation": "Confederated Tribes and Bands of the Yakama Nation",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "Yakama Nation press release on Snake River dam removal (February 7, 2021; copy hosted by Rep. Simpson's office)",
+    "Yakama Nation press release on the Murray-Inslee salmon report (August 25, 2022, yakama.com)",
+    "OPB report of Chairman JoDe Goudy's statement at Celilo (October 14, 2019)",
+    "treaty findings for the taking of southwestern Washington (no Yakama ask about that land found)"
+  ],
+  "asks": [
+    {
+      "ask": "The Yakama Nation asks Congress to pass legislation to breach the four lower Snake River dams and restore salmon to the fishing places its 1855 treaty reserved.",
+      "remedy": "rights-honored",
+      "speaker": "nation-publication",
+      "who": "Yakama Nation Tribal Council Chairman Delano Saluskin, Yakama Nation press release, February 7, 2021",
+      "date": "2021-02-07",
+      "treaties": [],
+      "quote": "we must choose between our Treaty-protected salmon and the federal dams, and we choose salmon",
+      "source": {
+        "title": "Yakama Nation Applauds Congressman Mike Simpson's Vision for Snake River Dam Removal",
+        "url": "https://simpson.house.gov/UploadedFiles/Press_YN.pdf",
+        "publisher": "Confederated Tribes and Bands of the Yakama Nation (copy hosted by the office of Rep. Mike Simpson)"
+      }
+    },
+    {
+      "ask": "In 2019 the Yakama Nation called for the removal of three dams on the lower Columbia River, saying First Nations never agreed to the damming of the river.",
+      "remedy": "rights-honored",
+      "speaker": "elected-leader",
+      "who": "Chairman JoDe Goudy, statement near Celilo Falls, Indigenous Peoples' Day, October 14, 2019",
+      "date": "2019-10-14",
+      "treaties": [],
+      "source": {
+        "title": "Northwest Tribes Call For Removal Of Lower Columbia River Dams",
+        "url": "https://www.opb.org/news/article/pacific-northwest-tribes-remove-columbia-river-dams/",
+        "publisher": "Oregon Public Broadcasting"
+      }
+    }
+  ]
+}

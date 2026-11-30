@@ -1,0 +1,26 @@
+{
+  "nation": "Eastern Shoshone Tribe of the Wind River Reservation, Wyoming",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "Wind River Inter-Tribal Council letter to Interior Secretary Burgum on the Muddy Ridge excess lands (August 4, 2025; copy hosted by WyoFile)",
+    "WyoFile report quoting the Eastern Shoshone Business Council's July 15, 2025 letter",
+    "Wind River Inter-Tribal Council resolution on bia.gov (land assignment rules, not an ask)",
+    "treaty findings for the 1872 Brunot cession (no ask about that land found)"
+  ],
+  "asks": [
+    {
+      "ask": "The Eastern Shoshone Tribe, with the Northern Arapaho Tribe through the Wind River Inter-Tribal Council, formally asked the Interior Secretary to convey to the Tribes about 69,000 acres of excess Bureau of Reclamation land at Muddy Ridge inside the Wind River Reservation.",
+      "remedy": "land-back",
+      "speaker": "nation-government",
+      "who": "Wind River Inter-Tribal Council (Eastern Shoshone and Northern Arapaho Business Councils), letter to Interior Secretary Doug Burgum, August 4, 2025",
+      "date": "2025-08-04",
+      "treaties": [],
+      "quote": "these lands must be transferred from the United States to the Tribes",
+      "source": {
+        "title": "Request for Conveyance of Muddy Ridge Excess Lands Parcel",
+        "url": "https://wyofile.com/wp-content/uploads/2025/08/8-4-25-ITC-ltr-DOI-Sec-Burgum-Mdy-Rdg-excs-lnds-1.pdf",
+        "publisher": "Wind River Inter-Tribal Council (copy hosted by WyoFile)"
+      }
+    }
+  ]
+}

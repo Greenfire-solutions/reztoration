@@ -1,0 +1,26 @@
+{
+  "nation": "Cayuga Nation of New York",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "cayuganation-nsn.gov History & Culture page (read)",
+    "cayuganation-nsn.gov home page and news list (read)",
+    "cayuganation-nsn.gov press releases of 2020 on the trust application (links found by search are gone, 404)",
+    "web search: Cayuga Nation land claim, land into trust, Clint Halftown statements",
+    "No ask found about the 1838 Buffalo Creek treaty lands"
+  ],
+  "asks": [
+    {
+      "ask": "The Cayuga Nation applied to the Department of the Interior to place 113 acres into federal trust, which it calls a step toward restoring its land rights, and says it still has to buy back its ancestral lands at market prices.",
+      "remedy": "land-back",
+      "speaker": "nation-publication",
+      "who": "Cayuga Nation, History & Culture page of its official website",
+      "treaties": [],
+      "quote": "the Cayuga Nation continues to face the injustice of having to purchase back our ancestral lands at market prices",
+      "source": {
+        "title": "History & Culture",
+        "url": "https://cayuganation-nsn.gov/history-culture/",
+        "publisher": "Cayuga Nation"
+      }
+    }
+  ]
+}

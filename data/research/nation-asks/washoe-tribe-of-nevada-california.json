@@ -1,0 +1,42 @@
+{
+  "nation": "Washoe Tribe of Nevada & California",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "DiCello Levitt release on the amended boarding school accounting complaint, with Chairman Smokey's statement (June 3, 2026)",
+    "Indianz.com report of Chairman Neil Mortimer's Incline Village request (May 8, 2018)",
+    "ICT report on the Welmelti Preserve purchase (2026): the chairman says the tribe is drafting a bill on managing and buying Tahoe Basin land (reporter's paraphrase, not used)",
+    "web search: Washoe Tribe testimony, Lake Tahoe land, co-stewardship"
+  ],
+  "asks": [
+    {
+      "ask": "The Washoe Tribe, with the Wichita and Affiliated Tribes, is suing the United States for a full accounting of the tribal trust funds, land proceeds and treaty education money used to pay for federal Indian boarding schools.",
+      "remedy": "restitution",
+      "speaker": "nation-lawsuit",
+      "who": "Washoe Tribe of Nevada and California, amended class action complaint in Wichita and Affiliated Tribes et al. v. Burgum, No. 1:25-cv-03235 (D.D.C.), with statement of Chairman Serrell Smokey",
+      "date": "2026-06-03",
+      "treaties": [],
+      "quote": "Our people are entitled to know what was taken, how it was used, and what remains.",
+      "source": {
+        "title": "Tribes Amend Indian Boarding School Lawsuit Against U.S.",
+        "url": "https://dicellolevitt.com/wichita-and-washoe-tribes-file-amended-complaint-in-indian-boarding-school-accounting-lawsuit-against-u-s-government/",
+        "publisher": "DiCello Levitt (counsel for the Tribes)"
+      }
+    },
+    {
+      "ask": "In 2018 the Washoe Tribe asked that nearly 375 acres of federal land in Incline Village at Lake Tahoe, managed by the Forest Service, be returned to the Tribe by Congress as part of a Washoe County lands bill.",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "Chairman Neil Mortimer, request to Washoe County for its federal lands bill, May 2018",
+      "date": "2018",
+      "treaties": [
+        "cession-1865-07-10-washo"
+      ],
+      "quote": "We just feel strongly if federal land is going to be transferred, it should be returned to its original owners",
+      "source": {
+        "title": "Washoe Tribe asks Congress for help with restoring homelands",
+        "url": "https://indianz.com/News/2018/05/08/washoe-tribe-asks-congress-for-help-with.asp",
+        "publisher": "Indianz.com"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "nation": "Shoshone-Bannock Tribes of the Fort Hall Reservation, Idaho",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "sbtribes.com: leaders advocate in Washington against NDAA land transfer provision (July 22, 2026)",
+    "House Interior Appropriations testimony of Chairman Lee Juan Tyler (May 7, 2024)",
+    "Statement of Chairman Devon Boyer to the Wyoming Select Committee on Tribal Relations (Sept. 15, 2020)",
+    "web search: Shoshone-Bannock testimony, Fort Bridger Treaty"
+  ],
+  "asks": [
+    {
+      "ask": "The Shoshone-Bannock Tribes asked Congress to strike Section 1091(b) of the Senate defense bill, a land transfer they say would take their vested property rights under the 1868 Fort Bridger Treaty.",
+      "remedy": "rights-honored",
+      "speaker": "nation-publication",
+      "who": "Chairwoman Donna Thompson and Vice Chairman Nathan Small, Washington delegation, July 14 to 16, 2026",
+      "date": "2026-07-22",
+      "treaties": [
+        "kappler-1028"
+      ],
+      "quote": "if this goes through, this will be a violation of our treaty rights",
+      "source": {
+        "title": "Shoshone-Bannock leaders advocate in Washington, D.C., against proposed land transfer provision",
+        "url": "https://www.sbtribes.com/?p=14775",
+        "publisher": "Shoshone-Bannock Tribes"
+      }
+    },
+    {
+      "ask": "The Shoshone-Bannock Tribes are pursuing the return of land lost when the 1873 survey drew their reservation at 1.2 million acres instead of the 1.8 million acres promised.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "Chairman Lee Juan Tyler, House Appropriations Subcommittee on Interior, Environment and Related Agencies, Public Witness Day, May 7, 2024",
+      "date": "2024-05-07",
+      "treaties": [
+        "cession-1867-06-14-bannock-coeur-d-alene-shoshoni",
+        "kappler-1028"
+      ],
+      "quote": "continuing to pursue solutions that will eventually restore lands to the Tribes",
+      "source": {
+        "title": "Testimony of Lee Juan Tyler, Chairman, Fort Hall Business Council",
+        "url": "https://docs.house.gov/meetings/AP/AP06/20240507/117268/HHRG-118-AP06-Wstate-TylerL-20240507.pdf",
+        "publisher": "US House of Representatives"
+      }
+    },
+    {
+      "ask": "The Shoshone-Bannock Tribes ask Congress to direct the BLM and BIA to agree with the Tribes on a study and long-term plan to reclaim the Gay Mine phosphate pits on the reservation.",
+      "remedy": "support-nation",
+      "speaker": "testimony",
+      "who": "Chairman Lee Juan Tyler, House Appropriations Subcommittee on Interior, Environment and Related Agencies, May 7, 2024",
+      "date": "2024-05-07",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of Lee Juan Tyler, Chairman, Fort Hall Business Council",
+        "url": "https://docs.house.gov/meetings/AP/AP06/20240507/117268/HHRG-118-AP06-Wstate-TylerL-20240507.pdf",
+        "publisher": "US House of Representatives"
+      }
+    },
+    {
+      "ask": "The Shoshone-Bannock Tribes ask for more salmon restoration funding and back the Columbia Basin Initiative, which calls for removing the four lower Snake River dams.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Chairman Lee Juan Tyler, House Appropriations Subcommittee on Interior, Environment and Related Agencies, May 7, 2024",
+      "date": "2024-05-07",
+      "treaties": [],
+      "source": {
+        "title": "Testimony of Lee Juan Tyler, Chairman, Fort Hall Business Council",
+        "url": "https://docs.house.gov/meetings/AP/AP06/20240507/117268/HHRG-118-AP06-Wstate-TylerL-20240507.pdf",
+        "publisher": "US House of Representatives"
+      }
+    },
+    {
+      "ask": "The Shoshone-Bannock Tribes ask Wyoming to respect their Article 4 treaty right to hunt off the reservation and to work with them as partners, including on legislation, after Herrera v. Wyoming.",
+      "remedy": "rights-honored",
+      "speaker": "elected-leader",
+      "who": "Chairman Devon Boyer, statement to the Wyoming Select Committee on Tribal Relations, September 15, 2020",
+      "date": "2020-09-15",
+      "treaties": [
+        "kappler-1028"
+      ],
+      "source": {
+        "title": "Statement of Chairman Devon Boyer, Shoshone-Bannock Tribes, on Off-Reservation hunting and Herrera v. Wyoming",
+        "url": "https://wyoleg.gov/InterimCommittee/2020/STR-2020091410-02WY.SelectionCommittee.9.15.20.Shoshone-BannockTribes.ChairmanStatement.pdf",
+        "publisher": "Wyoming Legislature"
+      }
+    }
+  ]
+}

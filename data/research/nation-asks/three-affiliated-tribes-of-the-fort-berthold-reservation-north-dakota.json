@@ -1,0 +1,56 @@
+{
+  "nation": "Three Affiliated Tribes of the Fort Berthold Reservation, North Dakota",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Senate Committee on Indian Affairs testimony of Chairman Tex Hall, July 19, 2012",
+    "BIA release on the 2016 return of Garrison Dam lands (Chairman Mark Fox quoted)",
+    "MHA Nation v. US Department of the Interior, D.D.C. No. 20-1918, opinion of Jan. 6, 2026 (NARF bulletin copy)",
+    "mhanation.com resolutions 23-023, 23-242, 23-358, 24-082 on Garrison lands (all now return 404; not used)",
+    "web search: MHA Nation Garrison Dam, riverbed, land return"
+  ],
+  "asks": [
+    {
+      "ask": "The MHA Nation asks Congress for laws that stop its reservation lands from ever again being used for public purposes, as Garrison Dam flooded them, and that return to the Nation authority over its own lands.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Chairman Tex Hall, Senate Committee on Indian Affairs oversight hearing on environmental changes and treaty rights, July 19, 2012",
+      "date": "2012-07-19",
+      "treaties": [],
+      "quote": "We hope that you will propose legislation that will ensure that tribal lands will never be used again to fulfill public purposes",
+      "source": {
+        "title": "Written Testimony of Tex G. Hall, Chairman, Mandan, Hidatsa and Arikara Nation",
+        "url": "https://www.indian.senate.gov/wp-content/uploads/Tex%20Hall%20testimony.pdf",
+        "publisher": "US Senate Committee on Indian Affairs"
+      }
+    },
+    {
+      "ask": "The MHA Nation has long sought the return of the surplus Garrison Dam lands taken from its reservation, and welcomed the 2016 return of about 25,000 acres.",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "Chairman Mark Fox, on the Army Corps and Interior land restoration, December 20, 2016",
+      "date": "2016-12-20",
+      "treaties": [],
+      "quote": "Our people have been fighting to have the surplus lands returned to the Nation for years.",
+      "source": {
+        "title": "Interior Department and Army Corps Announce Restoration of Tribal Lands for Three Affiliated Tribes",
+        "url": "https://www.bia.gov/as-ia/opa/online-press-release/interior-department-and-army-corps-announce-restoration-tribal-lands",
+        "publisher": "Bureau of Indian Affairs"
+      }
+    },
+    {
+      "ask": "The MHA Nation sued the Interior Department to keep the Missouri riverbed inside the Fort Berthold Reservation held in trust for the Nation, not given to North Dakota, and for an accounting of the oil and gas under it.",
+      "remedy": "rights-honored",
+      "speaker": "nation-lawsuit",
+      "who": "Mandan, Hidatsa and Arikara Nation, plaintiff, MHA Nation v. US Department of the Interior, D.D.C. Civil Action No. 20-1918 (filed 2020)",
+      "date": "2020",
+      "treaties": [
+        "kappler-602"
+      ],
+      "source": {
+        "title": "MHA Nation v. US Department of the Interior, Memorandum Opinion and Order (Jan. 6, 2026)",
+        "url": "https://narf.org/nill/bulletins/federal/documents/2026/mha_v_usdoi.pdf",
+        "publisher": "US District Court for the District of Columbia, via Native American Rights Fund"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "nation": "Makah Indian Tribe of the Makah Indian Reservation, Washington",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "Makah Indian Tribe application for a hunt permit, March 3, 2025, with the Tribal Council's cover letter (opened, pages 1 to 4)",
+    "web search: Makah treaty whaling right and the Marine Mammal Protection Act waiver",
+    "fisheries.noaa.gov Makah Tribal Whale Hunt pages (in search results)"
+  ],
+  "asks": [
+    {
+      "ask": "The Makah Tribal Council asks the National Marine Fisheries Service to approve, in a timely manner, its application for a permit to hunt gray whales, so the Tribe can use the whaling right it secured in the 1855 Treaty of Neah Bay.",
+      "remedy": "rights-honored",
+      "speaker": "nation-government",
+      "who": "Makah Tribal Council, cover letter to its hunt permit application, signed by Chairman Timothy J. Greene, Sr.",
+      "date": "2025-03-03",
+      "treaties": [
+        "kappler-690"
+      ],
+      "quote": "Issuance of the permit is necessary for the United States to fulfill its fiduciary obligations to the Tribe under the Treaty of Neah Bay.",
+      "source": {
+        "title": "Application for a Hunt Permit under the Marine Mammal Protection Act and Regulations Governing the Taking of Eastern North Pacific Gray Whales by the Makah Indian Tribe",
+        "url": "https://www.fisheries.noaa.gov/s3//2025-03/makah-tribe-hunt-permit-application.pdf",
+        "publisher": "Makah Indian Tribe (hosted by NOAA Fisheries)"
+      }
+    }
+  ]
+}

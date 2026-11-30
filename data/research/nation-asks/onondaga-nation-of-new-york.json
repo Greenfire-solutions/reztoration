@@ -1,0 +1,39 @@
+{
+  "nation": "Onondaga Nation of New York",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "onondaganation.org news release of April 15, 2014 on the petition to the Inter-American Commission on Human Rights (read)",
+    "onondaganation.org Land Rights page (read)",
+    "web search: Onondaga Nation land rights action, Inter-American Commission petition, Onondaga Lake",
+    "No ask found about the 1838 Buffalo Creek treaty lands"
+  ],
+  "asks": [
+    {
+      "ask": "The Onondaga Nation asks the international community to help it reach a healing process, with greater access to its surrounding lands and the cleansing of the industrial pollution in Onondaga Lake.",
+      "remedy": "restitution",
+      "speaker": "elected-leader",
+      "who": "Tadodaho Sid Hill, on the Nation filing its petition against the United States with the Inter-American Commission on Human Rights",
+      "date": "2014-04-15",
+      "treaties": [],
+      "quote": "That means greater access to our surrounding lands and to cleansing the industrial pollution in Onondaga Lake",
+      "source": {
+        "title": "The Onondaga Nation Files Petition Against United States with Inter-American Commission on Human Rights",
+        "url": "https://www.onondaganation.org/news/2014/the-onondaga-nation-files-petition-against-united-states-with-inter-american-commission-on-human-rights-41514/",
+        "publisher": "Onondaga Nation"
+      }
+    },
+    {
+      "ask": "The Onondaga Nation's Land Rights Action asks the federal court to declare that New York violated federal law when it took Onondaga land.",
+      "remedy": "rights-honored",
+      "speaker": "nation-lawsuit",
+      "who": "Onondaga Nation, Land Rights Action filed in US District Court on March 11, 2005",
+      "date": "2005-03-11",
+      "treaties": [],
+      "source": {
+        "title": "Land Rights",
+        "url": "https://www.onondaganation.org/land-rights/",
+        "publisher": "Onondaga Nation"
+      }
+    }
+  ]
+}

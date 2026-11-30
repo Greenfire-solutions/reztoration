@@ -1,0 +1,27 @@
+{
+  "nation": "Quinault Tribe of the Quinault Reservation, Washington",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "House Natural Resources Subcommittee on Indian and Insular Affairs, testimony of Councilman Tyson Johnston on H.R. 2389, 2025-04-30 (read)",
+    "web search: Quinault Indian Nation testimony on treaty rights, the north boundary, Taholah relocation",
+    "treaty findings: quinaultindiannation.com page on buying back reservation land"
+  ],
+  "asks": [
+    {
+      "ask": "The Quinault Indian Nation asks Congress to pass the Quinault Indian Nation Land Transfer Act, returning the 72 acres of Allotment 1157, old-growth forest inside its reservation now held by the US Forest Service, to the Nation in trust.",
+      "remedy": "land-back",
+      "speaker": "testimony",
+      "who": "Councilman Tyson Johnston for the Quinault Indian Nation Business Committee, testimony on H.R. 2389",
+      "date": "2025-04-30",
+      "treaties": [
+        "kappler-727"
+      ],
+      "quote": "Enacting this bill will honor the promises made under the Treaty of Olympia and would be an important step in restoring the Quinault Indian Reservation.",
+      "source": {
+        "title": "Testimony of Councilman Tyson Johnston, Quinault Indian Nation, on H.R. 2389, Quinault Indian Nation Land Transfer Act",
+        "url": "https://www.congress.gov/119/meeting/house/118152/witnesses/HHRG-119-II24-Wstate-JohnstonT-20250430.pdf",
+        "publisher": "US House Committee on Natural Resources"
+      }
+    }
+  ]
+}

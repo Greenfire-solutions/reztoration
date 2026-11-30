@@ -1,0 +1,27 @@
+{
+  "nation": "Confederated Tribes of the Warm Springs Reservation of Oregon",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Senate Indian Affairs testimony of Tribal Council member Ron Suppah (May 1, 2019)",
+    "web search: treaty fishing rights, Columbia River dams, tribal council statements",
+    "Columbia River Treaty Tribes statements to the Pacific Fishery Management Council (joint, not used)"
+  ],
+  "asks": [
+    {
+      "ask": "The Confederated Tribes of Warm Springs asked Congress to nullify the fraudulent 1865 Huntington treaty, so they can keep exercising the off-reservation fishing, hunting, gathering and grazing rights reserved in their 1855 treaty.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Ron Suppah, Tribal Council, testimony before the Senate Committee on Indian Affairs",
+      "date": "2019-05-01",
+      "treaties": [
+        "kappler-722"
+      ],
+      "quote": "asking you to correct a historic wrong perpetrated against the Warm Springs people",
+      "source": {
+        "title": "Written Testimony of Ron Suppah, Confederated Tribes of Warm Springs",
+        "url": "https://www.indian.senate.gov/sites/default/files/2019-05-01%20Ron%20Suppah%20Warm%20Springs%20statement.pdf",
+        "publisher": "U.S. Senate Committee on Indian Affairs"
+      }
+    }
+  ]
+}

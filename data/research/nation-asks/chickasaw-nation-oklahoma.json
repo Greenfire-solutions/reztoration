@@ -1,0 +1,40 @@
+{
+  "nation": "Chickasaw Nation, Oklahoma",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Chickasaw Times, 2016 article on the water settlement",
+    "Chickasaw Nation senior counsel testimony to Senate Committee on Indian Affairs, July 2022 (on the 1866 treaty and Freedmen; no remedy asked)",
+    "KGOU report on the 2025 hunting and fishing lawsuit",
+    "chickasaw.net homeland pages (search results)",
+    "web search: Anoatubby testimony, treaty rights, water, homeland land return"
+  ],
+  "asks": [
+    {
+      "ask": "The Chickasaw Nation, with the Choctaw Nation, sued in 2011 to stop Oklahoma City exporting Sardis Lake water under state law alone and to protect their federal rights over the waters of their treaty homelands. The case ended in a 2016 settlement.",
+      "remedy": "rights-honored",
+      "speaker": "nation-lawsuit",
+      "who": "Chickasaw Nation and Choctaw Nation, Chickasaw Nation v. Fallin (W.D. Okla., 2011), as reported by the Chickasaw Times",
+      "date": "2011",
+      "treaties": [],
+      "source": {
+        "title": "Tribal sovereignty at forefront; Water settlement secures tribes' historic standing",
+        "url": "https://chickasawtimes.net/Web-Exclusives/Tribal-sovereignty-at-forefront;-Water-settlement.aspx",
+        "publisher": "Chickasaw Times (Chickasaw Nation)"
+      }
+    },
+    {
+      "ask": "The Chickasaw Nation, with the Cherokee and Choctaw Nations, sued Governor Stitt in 2025 asking the court to stop the state citing its citizens for hunting and fishing on their reservations without state licenses, a right it says treaties and federal law protect.",
+      "remedy": "rights-honored",
+      "speaker": "nation-lawsuit",
+      "who": "Chickasaw, Cherokee and Choctaw Nations, federal suit against Gov. Kevin Stitt and state wildlife officials; Governor Bill Anoatubby",
+      "date": "2025-11",
+      "treaties": [],
+      "quote": "Our primary aim is to protect the rights of our people to fish and hunt, as protected by treaty and federal law",
+      "source": {
+        "title": "3 tribes sue Gov. Kevin Stitt, Oklahoma wildlife officials in hunting license fight",
+        "url": "https://www.kgou.org/indigenous-news/2025-11-20/3-tribes-sue-gov-kevin-stitt-oklahoma-wildlife-officials-in-hunting-license-fight",
+        "publisher": "KGOU"
+      }
+    }
+  ]
+}

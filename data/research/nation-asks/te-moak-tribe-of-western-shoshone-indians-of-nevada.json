@@ -1,0 +1,26 @@
+{
+  "nation": "Te-Moak Tribe of Western Shoshone Indians of Nevada",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "temoaktribe.com: History and Culture page (read)",
+    "web search: Te-Moak Tribal Council resolutions on the Treaty of Ruby Valley, Mount Tenabo lawsuit, chairman statements"
+  ],
+  "asks": [
+    {
+      "ask": "The Te-Moak Tribe of Western Shoshone says that when the government agreed to pay $26 million in compensation, nearly a century after the 1863 Treaty of Ruby Valley, the tribe rejected the offer and insisted on the return of the land.",
+      "remedy": "land-back",
+      "speaker": "nation-publication",
+      "who": "Te-Moak Tribe of Western Shoshone, History and Culture page on the Tribe's website (undated, read November 2026)",
+      "date": "2026",
+      "treaties": [
+        "kappler-859"
+      ],
+      "quote": "the tribe rejected the offer, insisting on a return of the land instead.",
+      "source": {
+        "title": "History and Culture",
+        "url": "https://temoaktribe.com/history.shtml",
+        "publisher": "Te-Moak Tribe of Western Shoshone"
+      }
+    }
+  ]
+}

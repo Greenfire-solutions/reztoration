@@ -1,0 +1,42 @@
+{
+  "nation": "San Pasqual Band of Diegueno Mission Indians of California",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "Times of San Diego op-ed by the authors of AB 2770, quoting Chairman Stephen W. Cope (September 17, 2026)",
+    "Native News Online report of the Band's lawsuit against the City of Poway, quoting Chairman Cope (April 21, 2026)",
+    "The Coast News report on Escondido's letter backing the park transfer",
+    "treaty findings for the 1870 San Pasqual and Pala Valley order"
+  ],
+  "asks": [
+    {
+      "ask": "The San Pasqual Band asks California to return its ancestral land in the San Pasqual Valley that lies inside the closed San Pasqual Battlefield State Historic Park, and urged the governor to sign AB 2770, which transfers 3.68 state acres to the Band.",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "Chairman Stephen W. Cope, statement on Assembly Bill 2770, quoted by the bill's authors, September 2026",
+      "date": "2026-09-17",
+      "treaties": [
+        "cession-1870-01-31-mission-indians-san-pasqual-and-pala-val"
+      ],
+      "quote": "we are hopeful that Gov. Newsom will sign AB 2770 into law",
+      "source": {
+        "title": "Opinion: After 190 Years, it's long past time to return San Pasqual to the tribe",
+        "url": "https://timesofsandiego.com/opinion/2026/09/17/after-190-years-past-time-return-san-pasqual-tribe/",
+        "publisher": "Times of San Diego"
+      }
+    },
+    {
+      "ask": "The San Pasqual Band sued the City of Poway asking a court to order a full review of a housing project's harm to a village and burial site, meaningful consultation with the Tribe, and lasting protection for ancestral remains.",
+      "remedy": "consent",
+      "speaker": "nation-lawsuit",
+      "who": "San Pasqual Band of Mission Indians v. City of Poway (San Diego County Superior Court), statement of Chairman Steve Cope, April 2026",
+      "date": "2026-04-21",
+      "treaties": [],
+      "quote": "These suits do not seek to stop the project, but to ensure full consideration and redress of its adverse impacts",
+      "source": {
+        "title": "San Pasqual Band of Mission Indians Files Lawsuit Against City of Poway Over Hidden Valley Ranch Development",
+        "url": "https://nativenewsonline.net/sovereignty/san-pasqual-band-of-mission-indians-files-lawsuit-against-city-of-poway-over-hidden-valley-ranch-development/",
+        "publisher": "Native News Online"
+      }
+    }
+  ]
+}

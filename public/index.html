@@ -6,6 +6,18 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-LISC2v1R94i6G5TO2ZfX7kL9O6LzktVbLzzZapzId28='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; media-src https:; frame-src https://archive.org; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Reztoration: broken treaties, and how to make them right</title>
+<meta name="description" content="A map of the treaties the United States broke with Native nations. See what was done wrong, what each nation has asked for to make it right, and sign for its restoration.">
+<link rel="canonical" href="https://reztoration.greenfire.earth/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reztoration">
+<meta property="og:title" content="Reztoration: broken treaties, and how to make them right">
+<meta property="og:description" content="A map of the treaties the United States broke with Native nations. See what was done wrong, what each nation has asked for to make it right, and sign for its restoration.">
+<meta property="og:url" content="https://reztoration.greenfire.earth/">
+<meta property="og:image" content="https://reztoration.greenfire.earth/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A map of the United States with the land taken by broken treaties shown in red">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.svg">
@@ -40,6 +52,7 @@
       <a href="#businesses">Native businesses</a>
       <a href="#library/art">Library: art, films, stories</a>
       <button type="button" class="about-open">How this works</button>
+      <button type="button" data-tell>Tell us something is wrong</button>
     </div>
   </details>
 </header>
@@ -90,7 +103,7 @@
   <p><b>What is not here, on purpose.</b> Sacred, ceremonial and community-only knowledge is left out, even where an archive has made it public. Collections marked with Traditional Knowledge labels are respected as labelled. Plant medicine is shown as a historical cultural record, not medical advice.</p>
   <p><b>Treaties.</b> Shaded areas are land ceded to the United States, from Charles Royce's <i>Indian Land Cessions in the United States</i> (1899), digitised by the US Forest Service: the government's own record. A treaty is called broken only where a court, the Indian Claims Commission, an Act of Congress or the government itself documents the breach; the nation's own account is shown first wherever it has published one.</p>
   <p><b>Today.</b> Each ring is the seat of a nation's government. Each coloured dot is a Native-owned business or organisation, listed only with a source that shows who owns it. Artists who work from home are shown at their town, never their street.</p>
-  <p>If you belong to a nation and something here is wrong, or should not be shown, it will be corrected or removed.</p>
+  <p>If you belong to a nation and something here is wrong, or should not be shown, it will be corrected or removed. <button type="button" class="linkbtn" data-tell>Tell us</button></p>
   <form method="dialog"><button>Close</button></form>
 </dialog>
 
@@ -125,8 +138,31 @@
   <div class="bt-count note"></div>
   <div class="bt-cards"></div>
   <div class="more"></div>
-  <p class="note bt-foot">These are records, not legal advice, and the research is still going. If you belong to a nation named here and something is wrong, or should not be shown, it will be corrected or removed.</p>
+  <p class="note bt-foot">These are records, not legal advice, and the research is still going. If you belong to a nation named here and something is wrong, or should not be shown, it will be corrected or removed. <button type="button" class="linkbtn" data-tell>Tell us</button></p>
 </section>
+
+<dialog id="tell" aria-labelledby="tell-title">
+  <button class="x" type="button" aria-label="Close">×</button>
+  <h2 id="tell-title">Tell us</h2>
+  <p class="tell-lede">If something here is wrong, or should not be shown, say so and it comes out first and gets talked about after. If you speak for a nation, what your nation asks for goes at the top of its treaties.</p>
+  <form class="signform tellform" novalidate>
+    <label>What is this about?<select name="kind">
+      <option value="wrong">Something here is wrong</option>
+      <option value="remove">Something should not be shown</option>
+      <option value="ask">What my nation asks for</option>
+      <option value="other">Something else</option>
+    </select></label>
+    <label>Your message<textarea name="message" rows="6" maxlength="2000" required></textarea></label>
+    <label>Your nation <small>(if you belong to or speak for one)</small><input name="nation" maxlength="120"></label>
+    <div class="row2"><label>Your name <small>(optional)</small><input name="name" autocomplete="name" maxlength="80"></label>
+    <label>Email <small>(only if you want an answer)</small><input name="email" type="email" autocomplete="email" maxlength="120"></label></div>
+    <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <p class="note tell-about"></p>
+    <button class="signbtn" type="submit">Send</button>
+    <p class="formmsg" role="status" aria-live="polite"></p>
+  </form>
+  <div class="card signed tell-done" hidden tabindex="-1"><b>Thank you. Your message was received.</b> A person reads every one. If you left an email, you will hear back there.</div>
+</dialog>
 
 <dialog id="viewer" aria-label="Viewer">
   <button class="x" aria-label="Close">×</button>

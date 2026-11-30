@@ -1,0 +1,44 @@
+{
+  "nation": "Mescalero Apache Tribe of the Mescalero Reservation, New Mexico",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "mescaleroapachetribe.com (Feb 2026 land exchange meeting notice; no stated ask beyond the meeting)",
+    "House Natural Resources testimony of President Mark Chino on H.R. 1461 (Sept 22, 2011)",
+    "indianz.com, 2013, quoting President Frederick Chino on 868 acres",
+    "web search: White Sands, Sierra Blanca, land return, Senate Indian Affairs testimony"
+  ],
+  "asks": [
+    {
+      "ask": "The Mescalero Apache Tribe asked Congress to let it lease its adjudicated water rights, which it says the 1852 Treaty with the Apaches reserved, so it can serve neighbors and fund its government.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "President Mark R. Chino, testimony on H.R. 1461 before the House Natural Resources Committee",
+      "date": "2011-09-22",
+      "treaties": [
+        "extra-apache-1852"
+      ],
+      "quote": "impliedly reserved sufficient water to meet the Tribe’s historic, current and future water requirements",
+      "source": {
+        "title": "Testimony on Mescalero Apache Tribe Leasing Authorization Act, H.R. 1461",
+        "url": "https://naturalresources.house.gov/UploadedFiles/ChinoTestimony09.22.11.pdf",
+        "publisher": "U.S. House Committee on Natural Resources"
+      }
+    },
+    {
+      "ask": "The Mescalero Apache Tribe sought to regain about 868 acres of ancestral land now managed by the U.S. Forest Service, which its president said the 1852 treaty reserved before an 1893 survey shrank the boundaries.",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "President Frederick Chino, quoted in the Ruidoso News",
+      "date": "2013-04-26",
+      "treaties": [
+        "extra-apache-1852"
+      ],
+      "quote": "It was never measured until 1893 and the boundaries shrunk",
+      "source": {
+        "title": "Mescalero Apache Nation looking to reacquire ancestral lands",
+        "url": "https://indianz.com/News/2013/009488.asp",
+        "publisher": "Indianz.com"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "nation": "Cayuga Nation, New York",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "cayuganation-nsn.gov History and Culture page (read)",
+    "cayuganation-nsn.gov Government page, Treaty Day 2026 post, Lake Ontario post of 2026-09-02 (read)",
+    "web search: Cayuga Nation land claim, land into trust application, Treaty of Canandaigua"
+  ],
+  "asks": [
+    {
+      "ask": "The Cayuga Nation says it still fights for the return of its rightful territory, and calls it an injustice that it has to buy back its ancestral lands at market prices.",
+      "remedy": "land-back",
+      "speaker": "nation-publication",
+      "who": "Cayuga Nation, History and Culture page of its official website",
+      "date": "2026",
+      "treaties": [
+        "kappler-42"
+      ],
+      "quote": "our fight for the return of our rightful territory",
+      "source": {
+        "title": "History and Culture",
+        "url": "https://cayuganation-nsn.gov/history-culture/",
+        "publisher": "Cayuga Nation"
+      }
+    }
+  ]
+}

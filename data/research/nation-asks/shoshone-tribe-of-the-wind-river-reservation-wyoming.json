@@ -1,0 +1,28 @@
+{
+  "nation": "Shoshone Tribe of the Wind River Reservation, Wyoming",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "WyoFile 2025-08-27, quoting the Eastern Shoshone Business Council letter of 2025-07-15 to the Interior Secretary (read)",
+    "Wind River Inter-Tribal Council letter of 2025-08-04 to the Interior Secretary, Request for Conveyance of Muddy Ridge Excess Lands Parcel (read)",
+    "web search: Eastern Shoshone Business Council statements on Wind River land restoration",
+    "easternshoshone.org letter from the Business Council to the community (seen in search only)"
+  ],
+  "asks": [
+    {
+      "ask": "The Eastern Shoshone Business Council asks the Interior Department to return roughly 69,000 acres of unused Bureau of Reclamation land at Muddy Ridge, inside the Wind River Reservation, to the Eastern Shoshone and Northern Arapaho Tribes.",
+      "remedy": "land-back",
+      "speaker": "nation-government",
+      "who": "Eastern Shoshone Business Council, letter to Interior Secretary Doug Burgum; also the Wind River Inter-Tribal Council letter of 2025-08-04",
+      "date": "2025-07-15",
+      "treaties": [
+        "kappler-1028"
+      ],
+      "quote": "these lands, which were part of the 1868 Treaty, should be returned to the Eastern Shoshone and Northern Arapaho Tribes",
+      "source": {
+        "title": "Tribes call on Trump to 'do right for Indian country,' return federal land within Wind River Reservation's bounds",
+        "url": "https://wyofile.com/tribes-call-on-trump-to-do-right-for-indian-country-return-federal-land-within-wind-river-reservations-bounds/",
+        "publisher": "WyoFile"
+      }
+    }
+  ]
+}

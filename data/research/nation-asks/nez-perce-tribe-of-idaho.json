@@ -1,0 +1,59 @@
+{
+  "nation": "Nez Perce Tribe of Idaho",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "nezperce.org news: Chairman Wheeler testimony against H.R. 2073 (Sept. 3, 2025)",
+    "nezperce.org: Tribe calls for leadership on lower Snake River restoration (Sept. 29, 2020)",
+    "nezperce.org: land return in Joseph, Oregon (June 26, 2024)",
+    "web search: Nez Perce testimony, dam removal, Wallowa land return"
+  ],
+  "asks": [
+    {
+      "ask": "The Nez Perce Tribe asks for the lower Snake River to be restored to a natural river by removing the four lower Snake River dams, and called the federal dam decision unacceptable.",
+      "remedy": "rights-honored",
+      "speaker": "nation-government",
+      "who": "Nez Perce Tribe, statement of Chairman Shannon F. Wheeler on the Columbia River System Operations decision, September 29, 2020",
+      "date": "2020-09-29",
+      "treaties": [],
+      "quote": "We view restoring the lower Snake River as urgent and overdue.",
+      "source": {
+        "title": "Nez Perce Tribe Calls for Leadership on Lower Snake River Restoration",
+        "url": "https://nezperce.org/wildlife-environment/nez-perce-tribe-calls-for-leadership-on-lower-snake-river-restoration/",
+        "publisher": "Nez Perce Tribe"
+      }
+    },
+    {
+      "ask": "The Nez Perce Tribe asks Congress to reject the Defending Our Dams Act, which it says would abrogate its treaty right to fish at all its usual and accustomed places, and to back a basin plan that restores salmon.",
+      "remedy": "rights-honored",
+      "speaker": "testimony",
+      "who": "Chairman Shannon F. Wheeler, House Natural Resources Subcommittee on Water, Wildlife, and Fisheries, H.R. 2073, September 3, 2025",
+      "date": "2025-09-03",
+      "treaties": [
+        "kappler-710"
+      ],
+      "quote": "abrogate our Treaty-reserved rights to fish in all our usual and accustomed fishing areas",
+      "source": {
+        "title": "Nez Perce Chairman Testifies before Congress in opposition to HR2073, the Defending Our Dams Act",
+        "url": "https://nezperce.org/uncategorized/nez-perce-chairman-testifies-before-congress-in-opposition-to-hr2073-the-defending-our-dams-act/",
+        "publisher": "Nez Perce Tribe"
+      }
+    },
+    {
+      "ask": "The Nez Perce Tribe is taking back land in its Wallowa homeland in Oregon by buying parcels and accepting them from private owners, which its chairman calls a step to right historical injustices.",
+      "remedy": "private-return",
+      "speaker": "nation-government",
+      "who": "Nez Perce Tribe, Chairman Shannon Wheeler, celebration of the 17-acre land return in Joseph, Oregon, June 26, 2024",
+      "date": "2024-06-26",
+      "treaties": [
+        "kappler-851",
+        "cession-1875-06-10-nez-perc"
+      ],
+      "quote": "taking steps to heal our people and right historical injustices",
+      "source": {
+        "title": "Nez Perce Tribe Celebrates Land Return in Joseph Oregon",
+        "url": "https://nezperce.org/uncategorized/nez-perce-tribe-celebrates-land-return-in-joseph-oregon/",
+        "publisher": "Nez Perce Tribe"
+      }
+    }
+  ]
+}

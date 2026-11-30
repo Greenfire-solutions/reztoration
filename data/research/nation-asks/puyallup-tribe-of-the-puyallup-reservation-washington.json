@@ -1,0 +1,27 @@
+{
+  "nation": "Puyallup Tribe of the Puyallup Reservation, Washington",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "puyalluptribe-nsn.gov release of 2018-10-18 on the Tacoma LNG plant (read)",
+    "puyalluptribe-nsn.gov Tribal Council statement on executive orders (read; no specific ask)",
+    "web search: Puyallup Tribal Council statements on treaty rights, Medicine Creek, land"
+  ],
+  "asks": [
+    {
+      "ask": "Puyallup Tribe Chairman Bill Sterud called on the City of Tacoma to halt construction of the Tacoma LNG plant and to consult the Tribe government to government, which the Tribe says the 1854 Medicine Creek Treaty requires.",
+      "remedy": "consent",
+      "speaker": "nation-government",
+      "who": "Puyallup Tribe release; Chairman Bill Sterud and the Tribal Council",
+      "date": "2018-10-18",
+      "treaties": [
+        "kappler-669"
+      ],
+      "quote": "This project has been constructed without required permits or government-to-government consultation",
+      "source": {
+        "title": "Tribe Calls on City of Tacoma to Conduct Government-to-Government Consultation on LNG Plant",
+        "url": "https://puyalluptribe-nsn.gov/?p=4617",
+        "publisher": "Puyallup Tribe of Indians"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "nation": "Northern Cheyenne Tribe of the Northern Cheyenne Indian Reservation, Montana",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Montana Public Radio, April 3, 2017, Northern Cheyenne Tribe sues Trump administration",
+    "Earthjustice case and press pages on the coal leasing suits (counsel for the Tribe)",
+    "Steve Brady testimony to House Resources Committee, April 27, 2005 (Sand Creek; no clear ask by the tribal government)",
+    "House Natural Resources testimony of William Walksalong, October 2021 (410 Gone)",
+    "web search: Fort Laramie treaty rights, coal, tribal council resolutions"
+  ],
+  "asks": [
+    {
+      "ask": "The Northern Cheyenne Tribe sued in 2017 asking the court to set aside Interior's lifting of the federal coal leasing moratorium, done without answering the Tribe's request to meet, and to block leasing until the harm to the Tribe is reviewed.",
+      "remedy": "consent",
+      "speaker": "nation-lawsuit",
+      "who": "Northern Cheyenne Tribe, suit in U.S. District Court in Great Falls (No. 4:17-cv-00030); Chairman Jace Killsback",
+      "date": "2017-03-29",
+      "treaties": [],
+      "quote": "there is some consideration, some respect to look at the impacts it would have on our community",
+      "source": {
+        "title": "Northern Cheyenne Tribe Sues Trump Administration",
+        "url": "https://www.mtpr.org/montana-news/2017-04-03/northern-cheyenne-tribe-sues-trump-administration",
+        "publisher": "Montana Public Radio"
+      }
+    }
+  ]
+}

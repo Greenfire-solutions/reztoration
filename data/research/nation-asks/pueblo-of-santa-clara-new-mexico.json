@@ -1,0 +1,25 @@
+{
+  "nation": "Pueblo of Santa Clara, New Mexico",
+  "searchedAt": "2026-11-30",
+  "searched": [
+    "House Appropriations Interior Subcommittee: testimony of Governor James Naranjo, February 25, 2025 (names the loss of more than 6,800 acres through the Pueblo Lands Board but asks no remedy for it)",
+    "House Appropriations Interior Subcommittee: testimony of Governor James Naranjo, March 17, 2026",
+    "web search: Santa Clara Pueblo governor testimony, land return, co-stewardship, Santa Clara Canyon, Espanola townsite"
+  ],
+  "asks": [
+    {
+      "ask": "Santa Clara Pueblo asks Congress to keep the moratorium on oil and gas leasing on federal land around Chaco Culture National Historical Park, a landscape it calls sacred to Pueblos and Tribal Nations.",
+      "remedy": "support-nation",
+      "speaker": "testimony",
+      "who": "Governor James Naranjo, House Appropriations Subcommittee on Interior, Environment, and Related Agencies, Public Witness Hearing, March 17, 2026",
+      "date": "2026-03-17",
+      "treaties": [],
+      "quote": "We request that Congress maintain the moratorium on oil and gas leasing on federal land in the withdrawal area of the Great Chaco Region.",
+      "source": {
+        "title": "Testimony of James Naranjo, Governor of the Santa Clara Pueblo, New Mexico",
+        "url": "https://docs.house.gov/meetings/AP/AP06/20260317/119059/HHRG-119-AP06-Wstate-NaranjoJ-20260317.pdf",
+        "publisher": "US House of Representatives"
+      }
+    }
+  ]
+}

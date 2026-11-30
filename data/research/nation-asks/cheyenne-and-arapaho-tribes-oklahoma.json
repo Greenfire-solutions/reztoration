@@ -1,0 +1,39 @@
+{
+  "nation": "Cheyenne and Arapaho Tribes, Oklahoma",
+  "searchedAt": "2026-11-27",
+  "searched": [
+    "Cheyenne and Arapaho Tribes' formal request to the Commission on Indian Trust Administration and Reform for the return of Fort Reno lands, June 2012 (doi.gov)",
+    "KGOU, May 20, 2025, on Governor Reggie Wassana and Fort Reno",
+    "web search: Fort Reno return, Sand Creek reparations (descendants' groups only, not recorded)"
+  ],
+  "asks": [
+    {
+      "ask": "The Cheyenne and Arapaho Tribes formally asked the United States to return the Fort Reno lands, about 9,500 acres carved from their 1869 reservation in 1883 for military use, which they understood would come back to them.",
+      "remedy": "land-back",
+      "speaker": "nation-government",
+      "who": "Governor Janice Prairie Chief-Boswell, formal request to the Secretarial Commission on Indian Trust Administration and Reform, and letters to the Assistant Secretary and the President",
+      "date": "2012-06-04",
+      "treaties": ["cession-1869-08-10-arapaho-cheyenne"],
+      "quote": "our formal request for the return of the Fort Reno Lands",
+      "source": {
+        "title": "Cheyenne and Arapaho Tribes of Oklahoma: Return of Fort Reno Lands",
+        "url": "https://www.doi.gov/sites/default/files/migrated/cobell/commission/upload/1-Cheyenne-Arapaho-Tribes-of-OK_Return-of-Ft-Reno-Lands.pdf",
+        "publisher": "U.S. Department of the Interior (submission by the Cheyenne and Arapaho Tribes)"
+      }
+    },
+    {
+      "ask": "Governor Reggie Wassana asked Interior Secretary Burgum in 2025 for the federal government to return part of the nearly 10,000-acre Fort Reno tract near El Reno to the Cheyenne and Arapaho Tribes.",
+      "remedy": "land-back",
+      "speaker": "elected-leader",
+      "who": "Governor Reggie Wassana, meeting with Interior Secretary Doug Burgum, May 2025",
+      "date": "2025-05",
+      "treaties": ["cession-1869-08-10-arapaho-cheyenne"],
+      "quote": "the best situation to be in for both the tribes and federal government is to return some of the property",
+      "source": {
+        "title": "These tribes want a key piece of Oklahoma land returned",
+        "url": "https://www.kgou.org/indigenous-news/2025-05-20/these-tribes-want-a-key-piece-of-oklahoma-land-returned",
+        "publisher": "KGOU"
+      }
+    }
+  ]
+}
