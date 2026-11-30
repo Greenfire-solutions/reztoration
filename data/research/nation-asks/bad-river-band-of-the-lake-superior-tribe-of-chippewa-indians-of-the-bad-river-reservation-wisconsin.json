@@ -1,56 +1,43 @@
 {
-  "nation": "Bad River Band of the Lake Superior Tribe of Chippewa Indians of the Bad River Reservation, Wisconsin",
-  "searchedAt": "2026-11-27",
-  "searched": [
-    "badriver-nsn.gov: the Band's Line 5 lawsuit handout signed by Chairman Robert Blanchard",
-    "Earthjustice releases on the Band's Line 5 reroute cases (via search)",
-    "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)"
-  ],
-  "asks": [
-    {
-      "ask": "The Bad River Band asks that Enbridge's Line 5 leave its reservation: it did not renew the easements in 2013, its Tribal Council resolved in 2017 that Enbridge must leave, and it asked an appeals court to end the trespass within six months.",
-      "remedy": "consent",
-      "speaker": "nation-publication",
-      "who": "Chairman Robert Blanchard, the Band's handout on its lawsuit against Enbridge",
-      "date": "2024",
-      "treaties": [
-        "kappler-656"
-      ],
-      "quote": "Our homeland, our treaty rights, and our way of life are not for sale.",
-      "source": {
-        "title": "What to know about the Bad River Band's lawsuit against Enbridge",
-        "url": "https://www.badriver-nsn.gov/wp-content/uploads/2024/03/Handout-about-Line-5-3-pages.pdf",
-        "publisher": "Bad River Band of Lake Superior Chippewa"
-      }
-    },
-    {
-      "ask": "The Bad River Band asked an appeals court to make Enbridge pay a larger share of the more than $1 billion it earned while running Line 5 across the reservation without easements since 2013.",
-      "remedy": "restitution",
-      "speaker": "nation-publication",
-      "who": "Chairman Robert Blanchard, the Band's handout on its lawsuit against Enbridge",
-      "date": "2024",
-      "treaties": [
-        "kappler-656"
-      ],
-      "source": {
-        "title": "What to know about the Bad River Band's lawsuit against Enbridge",
-        "url": "https://www.badriver-nsn.gov/wp-content/uploads/2024/03/Handout-about-Line-5-3-pages.pdf",
-        "publisher": "Bad River Band of Lake Superior Chippewa"
-      }
-    },
-    {
-      "ask": "Tribal leaders across Michigan, Minnesota and Wisconsin asked President Biden to back the Bad River Band against Enbridge's Line 5 trespass and uphold tribes' treaty right to remove trespassers from their homelands.",
-      "remedy": "rights-honored",
-      "speaker": "elected-leader",
-      "who": "Chairman Robert Blanchard, Bad River Band of Lake Superior Chippewa, one of the signers of the tribal leaders' letter to President Biden",
-      "date": "2024-02-27",
-      "treaties": [],
-      "quote": "We urge your Administration to voice its unequivocal support for the Bad River Band",
-      "source": {
-        "title": "Tribal leaders' letter to President Biden on Bad River Band v. Enbridge (Line 5)",
-        "url": "https://narf.org/wordpress/wp-content/uploads/2024/02/20240227line5-tribal-biden-letter.pdf",
-        "publisher": "Native American Rights Fund (letter signed by tribal leaders)"
-      }
-    }
-  ]
+ "nation": "Bad River Band of the Lake Superior Tribe of Chippewa Indians of the Bad River Reservation, Wisconsin",
+ "searchedAt": "2026-11-27",
+ "searched": [
+  "badriver-nsn.gov: the Band's Line 5 lawsuit handout signed by Chairman Robert Blanchard",
+  "Earthjustice releases on the Band's Line 5 reroute cases (via search)",
+  "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)",
+  "Left out: the tribal leaders' letter of 2024-02-27 asking President Biden to weigh in for the Bad River Band in the Seventh Circuit Line 5 appeal. Moot, rechecked 2026-11-30: the United States filed its brief on 2024-04-10 and the court ruled on 2026-07-30, upholding the trespass finding (https://earthjustice.org/press/2024/line-5-pipeline-tribal-groups-respond-to-dojs-amicus-brief ; https://www.wpr.org/news/federal-appeals-court-finds-enbridge-trespassing-tribal-lands-must-remove-line-5)"
+ ],
+ "asks": [
+  {
+   "ask": "The Bad River Band asks that Enbridge's Line 5 leave its reservation: it did not renew the easements in 2013, its Tribal Council resolved in 2017 that Enbridge must leave, and it asked an appeals court to end the trespass within six months.",
+   "remedy": "consent",
+   "speaker": "nation-publication",
+   "who": "Chairman Robert Blanchard, the Band's handout on its lawsuit against Enbridge",
+   "date": "2024",
+   "treaties": [
+    "kappler-656"
+   ],
+   "quote": "Our homeland, our treaty rights, and our way of life are not for sale.",
+   "source": {
+    "title": "What to know about the Bad River Band's lawsuit against Enbridge",
+    "url": "https://www.badriver-nsn.gov/wp-content/uploads/2024/03/Handout-about-Line-5-3-pages.pdf",
+    "publisher": "Bad River Band of Lake Superior Chippewa"
+   }
+  },
+  {
+   "ask": "The Bad River Band asked an appeals court to make Enbridge pay a larger share of the more than $1 billion it earned while running Line 5 across the reservation without easements since 2013.",
+   "remedy": "restitution",
+   "speaker": "nation-publication",
+   "who": "Chairman Robert Blanchard, the Band's handout on its lawsuit against Enbridge",
+   "date": "2024",
+   "treaties": [
+    "kappler-656"
+   ],
+   "source": {
+    "title": "What to know about the Bad River Band's lawsuit against Enbridge",
+    "url": "https://www.badriver-nsn.gov/wp-content/uploads/2024/03/Handout-about-Line-5-3-pages.pdf",
+    "publisher": "Bad River Band of Lake Superior Chippewa"
+   }
+  }
+ ]
 }

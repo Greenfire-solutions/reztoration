@@ -1,26 +1,10 @@
 {
-  "nation": "Winnebago Tribe of Nebraska",
-  "searchedAt": "2026-11-27",
-  "searched": [
-    "winnebagotribe.com (Chairwoman Kitcheyan testimony on H.R. 1240)",
-    "web search: Army Corps condemnation, Winnebago Land Transfer Act"
-  ],
-  "asks": [
-    {
-      "ask": "The Winnebago Tribe of Nebraska asks Congress to return the nearly 2,000 acres of its treaty reservation the Army Corps of Engineers illegally condemned in 1970, to be held in trust for the Tribe.",
-      "remedy": "land-back",
-      "speaker": "testimony",
-      "who": "Chairwoman Victoria Kitcheyan, House Subcommittee on Indian and Insular Affairs hearing on H.R. 1240, the Winnebago Land Transfer Act",
-      "date": "2023-06-07",
-      "treaties": [
-        "kappler-882"
-      ],
-      "quote": "It is time for Congress to act and pass this bill to restore the promises our country made to us in a treaty",
-      "source": {
-        "title": "Written Statement of Victoria Kitcheyan on H.R. 1240",
-        "url": "https://winnebagotribe.com/wp-content/uploads/2024/01/2023-06-05-HR-1240-House-Subcommittee-on-Indian-Affairs-Hearing-Chairwoman-Kitcheyan-Testimony.pdf",
-        "publisher": "Winnebago Tribe of Nebraska"
-      }
-    }
-  ]
+ "nation": "Winnebago Tribe of Nebraska",
+ "searchedAt": "2026-11-27",
+ "searched": [
+  "winnebagotribe.com (Chairwoman Kitcheyan testimony on H.R. 1240)",
+  "web search: Army Corps condemnation, Winnebago Land Transfer Act",
+  "Left out: the request that Congress return the land the Army Corps of Engineers condemned in 1970. Granted, rechecked 2026-11-30: the Winnebago Land Transfer Act of 2023 became Public Law 118-68 on 2024-07-12 (https://www.govinfo.gov/content/pkg/PLAW-118publ68/html/PLAW-118publ68.htm)"
+ ],
+ "asks": []
 }

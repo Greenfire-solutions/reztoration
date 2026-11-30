@@ -1,42 +1,29 @@
 {
-  "nation": "Red Lake Band of Chippewa Indians, Minnesota",
-  "searchedAt": "2026-11-27",
-  "searched": [
-    "redlakenation.org history page",
-    "Bemidji Pioneer report (via Yahoo) on the 2023 State of the Band address",
-    "web search on Red Lake land restoration requests",
-    "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)"
-  ],
-  "asks": [
-    {
-      "ask": "The Red Lake Band asks the United States to restore its east boundary so all of Upper Red Lake is inside the reservation, saying a false map took part of the lake after the 1889 agreement; it may sue if refused.",
-      "remedy": "land-back",
-      "speaker": "elected-leader",
-      "who": "Chairman Darrell Seki Sr., State of the Band address; documentation sent to the Interior Secretary",
-      "date": "2023-03-10",
-      "treaties": [
-        "cession-1889-07-08-chippewa-of-minnesota"
-      ],
-      "quote": "The unlawful taking of a portion of Upper Red Lake stems from the fraud and deception on the part of the United States",
-      "source": {
-        "title": "Red Lake Nation takes steps (report on the 2023 State of the Band address)",
-        "url": "https://www.yahoo.com/news/red-lake-nation-takes-steps-023800758.html",
-        "publisher": "Bemidji Pioneer (via Yahoo News)"
-      }
-    },
-    {
-      "ask": "Tribal leaders across Michigan, Minnesota and Wisconsin asked President Biden to back the Bad River Band against Enbridge's Line 5 trespass and uphold tribes' treaty right to remove trespassers from their homelands.",
-      "remedy": "rights-honored",
-      "speaker": "elected-leader",
-      "who": "Chairman Darrell G. Seki Sr., Red Lake Band of Chippewa Indians, one of the signers of the tribal leaders' letter to President Biden",
-      "date": "2024-02-27",
-      "treaties": [],
-      "quote": "We urge your Administration to voice its unequivocal support for the Bad River Band",
-      "source": {
-        "title": "Tribal leaders' letter to President Biden on Bad River Band v. Enbridge (Line 5)",
-        "url": "https://narf.org/wordpress/wp-content/uploads/2024/02/20240227line5-tribal-biden-letter.pdf",
-        "publisher": "Native American Rights Fund (letter signed by tribal leaders)"
-      }
-    }
-  ]
+ "nation": "Red Lake Band of Chippewa Indians, Minnesota",
+ "searchedAt": "2026-11-27",
+ "searched": [
+  "redlakenation.org history page",
+  "Bemidji Pioneer report (via Yahoo) on the 2023 State of the Band address",
+  "web search on Red Lake land restoration requests",
+  "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)",
+  "Left out: the tribal leaders' letter of 2024-02-27 asking President Biden to weigh in for the Bad River Band in the Seventh Circuit Line 5 appeal. Moot, rechecked 2026-11-30: the United States filed its brief on 2024-04-10 and the court ruled on 2026-07-30, upholding the trespass finding (https://earthjustice.org/press/2024/line-5-pipeline-tribal-groups-respond-to-dojs-amicus-brief ; https://www.wpr.org/news/federal-appeals-court-finds-enbridge-trespassing-tribal-lands-must-remove-line-5)"
+ ],
+ "asks": [
+  {
+   "ask": "The Red Lake Band asks the United States to restore its east boundary so all of Upper Red Lake is inside the reservation, saying a false map took part of the lake after the 1889 agreement; it may sue if refused.",
+   "remedy": "land-back",
+   "speaker": "elected-leader",
+   "who": "Chairman Darrell Seki Sr., State of the Band address; documentation sent to the Interior Secretary",
+   "date": "2023-03-10",
+   "treaties": [
+    "cession-1889-07-08-chippewa-of-minnesota"
+   ],
+   "quote": "The unlawful taking of a portion of Upper Red Lake stems from the fraud and deception on the part of the United States",
+   "source": {
+    "title": "Red Lake Nation takes steps (report on the 2023 State of the Band address)",
+    "url": "https://www.yahoo.com/news/red-lake-nation-takes-steps-023800758.html",
+    "publisher": "Bemidji Pioneer (via Yahoo News)"
+   }
+  }
+ ]
 }

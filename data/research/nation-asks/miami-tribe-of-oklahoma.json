@@ -1,40 +1,12 @@
 {
-  "nation": "Miami Tribe of Oklahoma",
-  "searchedAt": "2026-11-27",
-  "searched": [
-    "miamination.com news (Indiana trust land, 2024)",
-    "House Natural Resources: Chief Lankford supplemental testimony (May 2022) and joint statement with Illinois Farm Bureau (Oct 2023)",
-    "web search: Illinois land claim, Grouseland treaty"
-  ],
-  "asks": [
-    {
-      "ask": "The Miami Tribe of Oklahoma asks Congress to let it bring its Treaty of Grouseland claim to 2.6 million acres of Illinois land against the United States in the Court of Federal Claims, while holding private landowners harmless.",
-      "remedy": "restitution",
-      "speaker": "elected-leader",
-      "who": "Chief Douglas Lankford, joint statement with the Illinois Farm Bureau on H.R. 5831 and S. 2796",
-      "date": "2023-10-04",
-      "treaties": [
-        "kappler-88"
-      ],
-      "quote": "The Tribe is focused on a solution to the Grouseland Treaty claim that is fair to Illinois farmers.",
-      "source": {
-        "title": "Joint statement of the Miami Tribe of Oklahoma and Illinois Farm Bureau on H.R. 5831 and S. 2796",
-        "url": "https://naturalresources.house.gov/UploadedFiles/Joint_statement_of_the_Miami_Tribe_of_Oklahoma_and_IFB_10.04.2023.pdf",
-        "publisher": "House Committee on Natural Resources"
-      }
-    },
-    {
-      "ask": "The Miami Tribe of Oklahoma sought and won federal trust status for 45 acres it bought in Fort Wayne, Indiana, in its homeland, as a gathering and education site.",
-      "remedy": "land-back",
-      "speaker": "nation-publication",
-      "who": "Miami Tribe of Oklahoma, press release",
-      "date": "2024-06-11",
-      "treaties": [],
-      "source": {
-        "title": "Trust Land Status in Indiana Homeland",
-        "url": "https://miamination.com/8760-2",
-        "publisher": "Miami Tribe of Oklahoma"
-      }
-    }
-  ]
+ "nation": "Miami Tribe of Oklahoma",
+ "searchedAt": "2026-11-27",
+ "searched": [
+  "miamination.com news (Indiana trust land, 2024)",
+  "House Natural Resources: Chief Lankford supplemental testimony (May 2022) and joint statement with Illinois Farm Bureau (Oct 2023)",
+  "web search: Illinois land claim, Grouseland treaty",
+  "Left out: the request that Congress let the Tribe bring its Treaty of Grouseland claim in the Court of Federal Claims. Granted, rechecked 2026-11-30: S. 550 became Public Law 119-114 on 2026-09-25, giving that court jurisdiction if the Tribe files within one year (https://www.govinfo.gov/content/pkg/PLAW-119publ114/html/PLAW-119publ114.htm)",
+  "Left out: trust status for the Tribe's 45 acres in Fort Wayne, Indiana. Granted, rechecked 2026-11-30: the Tribe announced on 2024-06-11 that trust status was approved (https://miamination.com/8760-2)"
+ ],
+ "asks": []
 }

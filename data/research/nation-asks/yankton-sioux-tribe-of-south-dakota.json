@@ -1,43 +1,28 @@
 {
-  "nation": "Yankton Sioux Tribe of South Dakota",
-  "searchedAt": "2026-11-27",
-  "searched": [
-    "Yankton Sioux Tribe press release on its Dakota Access lawsuit (Sept 2016, via Turtle Talk)",
-    "web search: Business and Claims Committee statements, 1858 treaty, Missouri River land",
-    "Dakota News Now on the nine-tribe Pe' Sla drilling lawsuit (May 2026)",
-    "NDN Collective, Native News Online and Dakota News Now on the 2026 He Sapa land return resolutions (only Cheyenne River named)"
-  ],
-  "asks": [
-    {
-      "ask": "The Yankton Sioux Tribe sued over the Dakota Access Pipeline, saying the United States had to get its free, prior and informed consent first because the route crosses land set aside for it by the 1851 Fort Laramie Treaty.",
-      "remedy": "consent",
-      "speaker": "nation-lawsuit",
-      "who": "Yankton Sioux Tribe and Business and Claims Committee Chairman Robert Flying Hawk, complaint against the Army Corps and Fish and Wildlife Service, September 8, 2016",
-      "date": "2016-09-08",
-      "treaties": [
-        "kappler-602"
-      ],
-      "source": {
-        "title": "Yankton Sioux Tribe press release on its Dakota Access Pipeline complaint",
-        "url": "https://turtletalk.blog/wp-content/uploads/2016/09/16-09-08-press-release-re-complaint.pdf",
-        "publisher": "Yankton Sioux Tribe (hosted by Turtle Talk)"
-      }
-    },
-    {
-      "ask": "The Yankton Sioux Tribe joined eight other Oceti Sakowin tribes in suing the US Forest Service to stop approved exploratory graphite drilling near Pe' Sla in the Black Hills, land the tribes say they never ceded.",
-      "remedy": "consent",
-      "speaker": "nation-lawsuit",
-      "who": "Yankton Sioux Tribe, one of nine tribal plaintiffs in a federal lawsuit against the US Forest Service, 2026",
-      "date": "2026",
-      "treaties": [
-        "kappler-1006",
-        "cession-1876-09-26-arapaho-northern-cheyenne-sioux"
-      ],
-      "source": {
-        "title": "Nine Native American tribes sue US Forest Service over approval of drilling at sacred site",
-        "url": "https://www.dakotanewsnow.com/2026/05/02/nine-native-american-tribes-sue-us-forest-service-over-approval-drilling-sacred-site/?outputType=amp",
-        "publisher": "Dakota News Now"
-      }
-    }
-  ]
+ "nation": "Yankton Sioux Tribe of South Dakota",
+ "searchedAt": "2026-11-27",
+ "searched": [
+  "Yankton Sioux Tribe press release on its Dakota Access lawsuit (Sept 2016, via Turtle Talk)",
+  "web search: Business and Claims Committee statements, 1858 treaty, Missouri River land",
+  "Dakota News Now on the nine-tribe Pe' Sla drilling lawsuit (May 2026)",
+  "NDN Collective, Native News Online and Dakota News Now on the 2026 He Sapa land return resolutions (only Cheyenne River named)",
+  "Left out: the 2026 suit by nine Oceti Sakowin tribes to stop exploratory graphite drilling near Pe' Sla. Moot, rechecked 2026-11-30: after a federal judge paused the drilling in May 2026, Pete Lien and Sons withdrew the permit and removed its equipment (https://ictnews.org/news/mining-company-pulls-out-of-controversial-pe-sla-drilling-project/)"
+ ],
+ "asks": [
+  {
+   "ask": "The Yankton Sioux Tribe sued over the Dakota Access Pipeline, saying the United States had to get its free, prior and informed consent first because the route crosses land set aside for it by the 1851 Fort Laramie Treaty.",
+   "remedy": "consent",
+   "speaker": "nation-lawsuit",
+   "who": "Yankton Sioux Tribe and Business and Claims Committee Chairman Robert Flying Hawk, complaint against the Army Corps and Fish and Wildlife Service, September 8, 2016",
+   "date": "2016-09-08",
+   "treaties": [
+    "kappler-602"
+   ],
+   "source": {
+    "title": "Yankton Sioux Tribe press release on its Dakota Access Pipeline complaint",
+    "url": "https://turtletalk.blog/wp-content/uploads/2016/09/16-09-08-press-release-re-complaint.pdf",
+    "publisher": "Yankton Sioux Tribe (hosted by Turtle Talk)"
+   }
+  }
+ ]
 }

@@ -1,39 +1,26 @@
 {
-  "nation": "Shawnee Tribe, Oklahoma",
-  "searchedAt": "2026-11-27",
-  "searched": [
-    "shawnee-nsn.gov news and press releases",
-    "Save the Shawnee Indian Mission restoration plan (Jan 2023)",
-    "web search: Shawnee Indian Mission, cemetery"
-  ],
-  "asks": [
-    {
-      "ask": "The Shawnee Tribe asked Kansas to convey the Shawnee Indian Cemetery in Johnson County to the Tribe, to protect the graves of its ancestors; Kansas did so in 2022.",
-      "remedy": "land-back",
-      "speaker": "nation-publication",
-      "who": "Shawnee Tribe press release on Kansas Senate Bill 405; Chief Ben Barnes",
-      "date": "2022-04-15",
-      "treaties": [],
-      "quote": "We are committed to protecting the gravesites of our ancestors",
-      "source": {
-        "title": "Shawnee Indian Cemetery in Johnson County, KS Returns to Shawnee Tribe",
-        "url": "https://shawnee-nsn.gov/wp-content/uploads/2022/05/2_22.04.15_PR_Kansas_SB_405.pdf",
-        "publisher": "Shawnee Tribe"
-      }
-    },
-    {
-      "ask": "The Shawnee Tribe asks for ownership of the Shawnee Indian Mission in Kansas, built on Shawnee land, and commits to pay for restoring it and keep it open to the public as a historic site.",
-      "remedy": "land-back",
-      "speaker": "nation-publication",
-      "who": "Shawnee Tribe, Save the Shawnee Indian Mission restoration plan; Shawnee Business Council funding commitment",
-      "date": "2023-01-18",
-      "treaties": [],
-      "quote": "committed to funding the total costs of restoration and management of this site upon conveyance of ownership to the Tribe",
-      "source": {
-        "title": "Save the Shawnee Indian Mission: Restoration Plan",
-        "url": "https://shawnee-nsn.gov/wp-content/uploads/2023/07/Save_SIM_-_ST_Restoration_Plan_01182023.pdf",
-        "publisher": "Shawnee Tribe"
-      }
-    }
-  ]
+ "nation": "Shawnee Tribe, Oklahoma",
+ "searchedAt": "2026-11-27",
+ "searched": [
+  "shawnee-nsn.gov news and press releases",
+  "Save the Shawnee Indian Mission restoration plan (Jan 2023)",
+  "web search: Shawnee Indian Mission, cemetery",
+  "Left out: the request that Kansas convey the Shawnee Indian Cemetery to the Tribe. Granted, rechecked 2026-11-30: Kansas Senate Bill 405 was approved by the Governor on 2022-04-11 and took effect 2022-07-01 (https://kslegislature.gov/li_2022/b2021_22/measures/sb405/)"
+ ],
+ "asks": [
+  {
+   "ask": "The Shawnee Tribe asks for ownership of the Shawnee Indian Mission in Kansas, built on Shawnee land, and commits to pay for restoring it and keep it open to the public as a historic site.",
+   "remedy": "land-back",
+   "speaker": "nation-publication",
+   "who": "Shawnee Tribe, Save the Shawnee Indian Mission restoration plan; Shawnee Business Council funding commitment",
+   "date": "2023-01-18",
+   "treaties": [],
+   "quote": "committed to funding the total costs of restoration and management of this site upon conveyance of ownership to the Tribe",
+   "source": {
+    "title": "Save the Shawnee Indian Mission: Restoration Plan",
+    "url": "https://shawnee-nsn.gov/wp-content/uploads/2023/07/Save_SIM_-_ST_Restoration_Plan_01182023.pdf",
+    "publisher": "Shawnee Tribe"
+   }
+  }
+ ]
 }

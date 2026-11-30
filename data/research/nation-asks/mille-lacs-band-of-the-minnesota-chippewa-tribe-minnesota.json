@@ -1,41 +1,13 @@
 {
-  "nation": "Mille Lacs Band of the Minnesota Chippewa Tribe, Minnesota",
-  "searchedAt": "2026-11-27",
-  "searched": [
-    "inaajimowin.com (the Band's newspaper) on the 2022 boundary ruling",
-    "court records in Mille Lacs Band v. County of Mille Lacs (via search)",
-    "millelacsband.com (via search)",
-    "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)"
-  ],
-  "asks": [
-    {
-      "ask": "The Mille Lacs Band asked a federal court to rule that its reservation set apart by the Treaty of 1855 remains intact, and to stop Mille Lacs County from interfering with the Band's police authority.",
-      "remedy": "rights-honored",
-      "speaker": "nation-lawsuit",
-      "who": "Mille Lacs Band v. County of Mille Lacs, the Band's motion on the reservation boundary",
-      "date": "2021-02-01",
-      "treaties": [
-        "kappler-693"
-      ],
-      "source": {
-        "title": "District Court Judge: Non-removable Mille Lacs Band's Reservation Intact Since 1855",
-        "url": "https://www.inaajimowin.com/news-blog/district-court-judge-non-removable-mille-lacs-bands-reservation-intact-since-1855",
-        "publisher": "Ojibwe Inaajimowin (Mille Lacs Band of Ojibwe)"
-      }
-    },
-    {
-      "ask": "Tribal leaders across Michigan, Minnesota and Wisconsin asked President Biden to back the Bad River Band against Enbridge's Line 5 trespass and uphold tribes' treaty right to remove trespassers from their homelands.",
-      "remedy": "rights-honored",
-      "speaker": "elected-leader",
-      "who": "Chairwoman Melanie Benjamin, Mille Lacs Band of Ojibwe, one of the signers of the tribal leaders' letter to President Biden",
-      "date": "2024-02-27",
-      "treaties": [],
-      "quote": "We urge your Administration to voice its unequivocal support for the Bad River Band",
-      "source": {
-        "title": "Tribal leaders' letter to President Biden on Bad River Band v. Enbridge (Line 5)",
-        "url": "https://narf.org/wordpress/wp-content/uploads/2024/02/20240227line5-tribal-biden-letter.pdf",
-        "publisher": "Native American Rights Fund (letter signed by tribal leaders)"
-      }
-    }
-  ]
+ "nation": "Mille Lacs Band of the Minnesota Chippewa Tribe, Minnesota",
+ "searchedAt": "2026-11-27",
+ "searched": [
+  "inaajimowin.com (the Band's newspaper) on the 2022 boundary ruling",
+  "court records in Mille Lacs Band v. County of Mille Lacs (via search)",
+  "millelacsband.com (via search)",
+  "NARF copy of the Feb 27, 2024 tribal leaders' Line 5 letter to President Biden (signers list)",
+  "Left out: the Band's lawsuit asking a federal court to rule its 1855 reservation intact and stop county interference with its police. Moot, rechecked 2026-11-30: on 2025-02-12 the Eighth Circuit found the appeals moot after Minnesota changed its law in 2023, vacated the district court orders and left the boundary question undecided (https://ecf.ca8.uscourts.gov/opndir/25/02/231257P.pdf)",
+  "Left out: the tribal leaders' letter of 2024-02-27 asking President Biden to weigh in for the Bad River Band in the Seventh Circuit Line 5 appeal. Moot, rechecked 2026-11-30: the United States filed its brief on 2024-04-10 and the court ruled on 2026-07-30, upholding the trespass finding (https://earthjustice.org/press/2024/line-5-pipeline-tribal-groups-respond-to-dojs-amicus-brief ; https://www.wpr.org/news/federal-appeals-court-finds-enbridge-trespassing-tribal-lands-must-remove-line-5)"
+ ],
+ "asks": []
 }

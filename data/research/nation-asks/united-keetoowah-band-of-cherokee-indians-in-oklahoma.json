@@ -1,23 +1,10 @@
 {
-  "nation": "United Keetoowah Band of Cherokee Indians in Oklahoma",
-  "searchedAt": "2026-11-27",
-  "searched": [
-    "ukb-nsn.gov news on the 76-acre land-in-trust deed (Dec 2019)",
-    "web search: land into trust litigation, treaty rights claims"
-  ],
-  "asks": [
-    {
-      "ask": "The United Keetoowah Band sought for 15 years to have about 76 acres it owns in Tahlequah, Oklahoma, with its cultural grounds, museum and elder center, taken into federal trust as a tribal land base.",
-      "remedy": "land-back",
-      "speaker": "nation-publication",
-      "who": "United Keetoowah Band, news post on signing the land-in-trust deed, Chief Joe Bunch, December 5, 2019",
-      "date": "2019-12-05",
-      "treaties": [],
-      "source": {
-        "title": "After 15 years UKB signs deed to land in trust",
-        "url": "https://ukb-nsn.gov/post/after-15-years-ukb-signs-deed-to-land-in-trust",
-        "publisher": "United Keetoowah Band of Cherokee Indians"
-      }
-    }
-  ]
+ "nation": "United Keetoowah Band of Cherokee Indians in Oklahoma",
+ "searchedAt": "2026-11-27",
+ "searched": [
+  "ukb-nsn.gov news on the 76-acre land-in-trust deed (Dec 2019)",
+  "web search: land into trust litigation, treaty rights claims",
+  "Left out: the 15-year effort to have about 76 acres in Tahlequah taken into trust. Granted, rechecked 2026-11-30: the deed to the land in trust was signed on 2019-12-05 (https://ukb-nsn.gov/post/after-15-years-ukb-signs-deed-to-land-in-trust)"
+ ],
+ "asks": []
 }
