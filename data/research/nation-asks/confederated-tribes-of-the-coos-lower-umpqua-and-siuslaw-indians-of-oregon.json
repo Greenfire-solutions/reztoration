@@ -4,24 +4,8 @@
   "searched": [
     "Senate Energy and Natural Resources testimony of Chairman Robert Garcia on S. 1414 (Nov 20, 2013)",
     "Senate Indian Affairs hearing 108-522 on S. 868 (2004, not opened)",
-    "web search: land restoration, Siuslaw National Forest, 1855 treaty"
+    "web search: land restoration, Siuslaw National Forest, 1855 treaty",
+    "Left out: the 2013 ask that Congress put about 14,408 acres of BLM land into trust. Granted, rechecked 2026-11-30: Title II of the Western Oregon Tribal Fairness Act, Public Law 115-103, January 8, 2018, about 14,742 acres (https://www.govinfo.gov/content/pkg/PLAW-115publ103/html/PLAW-115publ103.htm)"
   ],
-  "asks": [
-    {
-      "ask": "The Confederated Tribes of Coos, Lower Umpqua and Siuslaw asked Congress to put about 14,408 acres of BLM land in their ancestral watersheds into trust as part of their reservation, as a step toward justice for land taken under an unratified treaty.",
-      "remedy": "land-back",
-      "speaker": "testimony",
-      "who": "Chairman Robert Garcia, testimony on S. 1414 before the Senate Energy and Natural Resources subcommittee",
-      "date": "2013-11-20",
-      "treaties": [
-        "cession-1855-08-11-coast-tribes-of-oregon"
-      ],
-      "quote": "The United States failed to ratify a treaty (which we signed in good faith)",
-      "source": {
-        "title": "Testimony of Chairman Robert Garcia, S. 1414 (113th Congress)",
-        "url": "https://www.energy.senate.gov/services/files/EA7C7195-975A-4FA5-A6FC-3293AEF2FB95",
-        "publisher": "U.S. Senate Committee on Energy and Natural Resources"
-      }
-    }
-  ]
+  "asks": []
 }

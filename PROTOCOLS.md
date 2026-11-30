@@ -39,3 +39,8 @@ Grounding: the CARE Principles for Indigenous Data Governance (Collective benefi
 ## Telling us
 
 19. **Anyone can say a thing is wrong, and it is read by a person.** Every page has a "Tell us" form: something is wrong, something should not be shown, what my nation asks for, or something else. A name and an email are optional. Messages are never shown on the site and never shared; they sit beside the signatures, outside the code and never in git (lib/messages.mjs, read with scripts/messages.mjs). A "should not be shown" or "wrong" message from someone of that nation is acted on under rule 7: the thing comes out first and is discussed after. What a nation asks for still goes on the page only with a public source in the nation's own voice (rule 16).
+
+## Relevance
+
+20. **A name match is not proof.** Everything in the Library was first found by a nation's name, and names are shared: a neo-Nazi group took the name of the Blood Tribe, towns and rivers carry nations' names, "Dave" and "Sovereign" were searched as if they were nations. So every item is read by a reviewer before it is shown. Items from open piles anyone can upload to (the Internet Archive, OpenAlex, open journals) are hidden unless listed as approved; items from museums and libraries are shown unless struck out (data/research/media-review.json, lib/review.mjs). Left out: hate, name-only matches, things not about Native people, the wrong nation, conspiracy and pseudo-history, preaching, stereotype fiction, ceremony and remains, slurs in a title. When in doubt it is left out. Wikipedia intros that describe a town, a person or another people are struck in data/research/profiles-rejected.json. New harvests show nothing until reviewed.
+

@@ -4,24 +4,8 @@
   "searched": [
     "Senate Energy and Natural Resources testimony of CEO Michael Rondeau on S. 1415 (Nov 20, 2013)",
     "cowcreek-nsn.gov public announcements",
-    "web search: 1853 treaty, reservation, land restoration testimony"
+    "web search: 1853 treaty, reservation, land restoration testimony",
+    "Left out: the 2013 ask that Congress restore forest parcels to the Tribe as a reservation. Granted, rechecked 2026-11-30: Title I of the Western Oregon Tribal Fairness Act, Public Law 115-103, January 8, 2018, about 17,519 acres (https://www.govinfo.gov/content/pkg/PLAW-115publ103/html/PLAW-115publ103.htm)"
   ],
-  "asks": [
-    {
-      "ask": "The Cow Creek Umpqua Tribe asked Congress to honor the reservation promised in its 1853 treaty, never provided, by restoring forest parcels in its South Umpqua homeland to the Tribe as a reservation.",
-      "remedy": "land-back",
-      "speaker": "testimony",
-      "who": "Michael Rondeau, CEO, testimony on S. 1415, Canyon Mountain Land Conveyance Act",
-      "date": "2013-11-20",
-      "treaties": [
-        "kappler-614"
-      ],
-      "quote": "The Cow Creek Treaty contained a reservation lands provision, but this obligation was never fulfilled by the federal government.",
-      "source": {
-        "title": "Written Testimony of Michael Rondeau, Cow Creek Band of Umpqua Tribe of Indians, S. 1415",
-        "url": "https://www.energy.senate.gov/services/files/84DAB555-0E74-4020-9EB2-49E30D9D53F1",
-        "publisher": "U.S. Senate Committee on Energy and Natural Resources"
-      }
-    }
-  ]
+  "asks": []
 }

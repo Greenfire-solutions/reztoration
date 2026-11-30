@@ -5,7 +5,9 @@
     "House Appropriations Interior subcommittee written testimony of Chairwoman Laurel Ann Yellowhorse, March 18, 2026",
     "Indian Peaks Band notice of appeal to the Interior Board of Land Appeals, April 1, 2026",
     "Senate testimony of the Shivwits Band on S. 1508 (jurisdiction bill, not a remedy ask; not cited)",
-    "House Natural Resources Democrats release on the Grand Canyon Tribal Coalition"
+    "House Natural Resources Democrats release on the Grand Canyon Tribal Coalition",
+    "Left out: the Grand Canyon Tribal Coalition's 2023 ask that the President designate the Baaj Nwaavjo I'tah Kukveni Grand Canyon National Monument. Granted, rechecked 2026-11-30: Proclamation 10606 of August 8, 2023 established the monument on about 917,618 acres (https://www.govinfo.gov/content/pkg/FR-2023-08-15/html/2023-17628.htm)",
+    "Left out: the Indian Peaks Band's April 2026 appeal to the Interior Board of Land Appeals against the Pine Valley groundwater pipeline. Withdrawn, rechecked 2026-11-30: the Board closed the case (IBLA 2026-0125) on June 1, 2026 after the appeals were withdrawn, as reported by the project's developer (https://www.doi.gov/oha/organization/ibla/IBLA-Dispositive-Orders/Chronological-Index-of-Dispositive-Orders/dispositive-order-2026 ; https://cedarvalleywaterutah.gov/2026/08/12/all-administrative-appeals-of-pine-valley-water-supply-project-dismissed-clearing-path-forward/)"
   ],
   "asks": [
     {
@@ -20,32 +22,6 @@
         "title": "Written Testimony of Chairwoman Laurel Ann Yellowhorse, Paiute Indian Tribe of Utah",
         "url": "https://docs.house.gov/meetings/AP/AP06/20260318/119060/HHRG-119-AP06-Wstate-YellowhorseL-20260318.pdf",
         "publisher": "US House of Representatives"
-      }
-    },
-    {
-      "ask": "The Indian Peaks Band of the Paiute Indian Tribe of Utah asks the Interior Board of Land Appeals to review and halt BLM's approval of the Pine Valley groundwater pipeline, which it says threatens the Band's federally reserved water rights.",
-      "remedy": "rights-honored",
-      "speaker": "nation-lawsuit",
-      "who": "Indian Peaks Band of the Paiute Indian Tribe of Utah, notice of appeal and petition for stay, April 1, 2026",
-      "date": "2026-04-01",
-      "treaties": [],
-      "source": {
-        "title": "Indian Peaks Band v. Bureau of Land Management, Notice of Appeal and Petition for Stay (IBLA)",
-        "url": "https://narf.org/nill/documents/20260401indian-peaks-water-appeal.pdf",
-        "publisher": "Native American Rights Fund, National Indian Law Library"
-      }
-    },
-    {
-      "ask": "The Paiute Indian Tribe of Utah, as a member of the Grand Canyon Tribal Coalition, asked President Biden to protect about one million acres of tribal homelands around Grand Canyon National Park as the Baaj Nwaavjo I'tah Kukveni National Monument.",
-      "remedy": "rights-honored",
-      "speaker": "nation-government",
-      "who": "Grand Canyon Tribal Coalition (twelve tribes including the Paiute Indian Tribe of Utah), request to President Biden, April 11, 2023",
-      "date": "2023-04-11",
-      "treaties": [],
-      "source": {
-        "title": "Grijalva, Sen. Sinema proud to join tribes in calling on President Biden to designate Baaj Nwaavjo I'tah Kukveni Grand Canyon National Monument",
-        "url": "https://democrats-naturalresources.house.gov/media/press-releases/grijalva-sen-sinema-proud-to-join-tribes-in-calling-on-president-biden-to-designate-baaj-nwaavjo-itah-kukveni-grand-canyon-national-monument",
-        "publisher": "House Committee on Natural Resources Democrats"
       }
     }
   ]

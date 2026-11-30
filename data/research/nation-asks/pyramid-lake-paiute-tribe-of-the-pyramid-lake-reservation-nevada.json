@@ -6,7 +6,9 @@
     "Senate Indian Affairs testimony of Chairman Elwood Lowery on S. 1818, May 7, 2014",
     "Nevada Current story on the Tribe's 2023 lawsuit (republished by Western Water)",
     "California water board Truckee River hearing documents",
-    "treaty finding cession-1874-03-23-paiute"
+    "treaty finding cession-1874-03-23-paiute",
+    "Left out: the 2015 ask that Congress place ancestral BLM lands next to the reservation into trust (S. 1436). Granted, rechecked 2026-11-30: Nevada Native Nations Land Act, Public Law 114-232, October 7, 2016, about 6,357 acres (https://www.govinfo.gov/content/pkg/PLAW-114publ232/html/PLAW-114publ232.htm)",
+    "Left out: the 2014 ask that Congress ratify the Fish Springs Ranch settlement. Granted, rechecked 2026-11-30: Public Law 113-169, approved September 26, 2014 (https://www.govinfo.gov/content/pkg/PLAW-113publ169/html/PLAW-113publ169.htm)"
   ],
   "asks": [
     {
@@ -23,35 +25,6 @@
         "title": "NV tribe sues feds over water rights, failure to protect endangered fish (Nevada Current, republished)",
         "url": "https://www.western-water.com/2023/07/28/nv-tribe-sues-feds-over-water-rights-failure-to-protect-endangered-fish/",
         "publisher": "Western Water / Nevada Current"
-      }
-    },
-    {
-      "ask": "The Pyramid Lake Paiute Tribe asks Congress to place ancestral BLM lands next to its reservation, including Pah Rah Range lands in the Pyramid Lake watershed, into trust within the reservation to protect the watershed and fishery.",
-      "remedy": "land-back",
-      "speaker": "testimony",
-      "who": "Chairman Vinton Hawley, under Tribal Council resolution of May 21, 2014, Senate Committee on Indian Affairs, S. 1436, October 2015",
-      "date": "2015-10-07",
-      "treaties": [
-        "cession-1874-03-23-paiute"
-      ],
-      "quote": "The Tribe has long sought the ancestral lands set forth in S. 1436",
-      "source": {
-        "title": "Senate Hearing 114-260, Senate Committee on Indian Affairs legislative hearing, October 7, 2015 (S. 1436, S. 1986 and other bills)",
-        "url": "https://www.govinfo.gov/content/pkg/CHRG-114shrg20036/html/CHRG-114shrg20036.htm",
-        "publisher": "US Government Publishing Office"
-      }
-    },
-    {
-      "ask": "The Pyramid Lake Paiute Tribe asked Congress to ratify its settlement with Fish Springs Ranch, under which the ranch pays the Tribe $3.6 million plus interest for possible harm to tribal water rights from groundwater pumping.",
-      "remedy": "restitution",
-      "speaker": "testimony",
-      "who": "Chairman Elwood Lowery, Senate Committee on Indian Affairs, S. 1818, May 7, 2014",
-      "date": "2014-05-07",
-      "treaties": [],
-      "source": {
-        "title": "Joint statement of Elwood Lowery, Chairman, Pyramid Lake Paiute Tribe, on S. 1818, Pyramid Lake Paiute Tribe - Fish Springs Ranch Settlement Act",
-        "url": "https://www.indian.senate.gov/sites/default/files/upload/files/5.7.14%20Chairman%20Elwood%20Lowery%20Testimony.pdf",
-        "publisher": "US Senate Committee on Indian Affairs"
       }
     }
   ]

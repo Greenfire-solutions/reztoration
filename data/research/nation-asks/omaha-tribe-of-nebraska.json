@@ -3,24 +3,8 @@
   "searchedAt": "2026-11-27",
   "searched": [
     "Omaha Tribal Council merits brief in Nebraska v. Parker (Dec 2015)",
-    "web search: chairman statements, land return"
+    "web search: chairman statements, land return",
+    "Left out: the Omaha Tribal Council's 2015 ask that the Supreme Court rule the reservation was never shrunk by the 1882 Act. Granted, rechecked 2026-11-30: Nebraska v. Parker, decided unanimously for the Tribe on March 22, 2016 (https://www.law.cornell.edu/supremecourt/text/14-1406)"
   ],
-  "asks": [
-    {
-      "ask": "The Omaha Tribal Council asked the Supreme Court to rule that the reservation set by its 1854 and 1865 treaties was never shrunk by the 1882 Act, keeping its boundaries and its authority inside them.",
-      "remedy": "rights-honored",
-      "speaker": "nation-lawsuit",
-      "who": "Omaha Tribal Council, respondents' brief in Nebraska v. Parker, US Supreme Court, December 16, 2015",
-      "date": "2015-12-16",
-      "treaties": [
-        "kappler-619",
-        "kappler-880"
-      ],
-      "source": {
-        "title": "Brief for Omaha Tribal Council Respondents, Nebraska v. Parker, No. 14-1406",
-        "url": "https://sct.narf.org/documents/nebraska_v_parker/brief_respondents_omaha.pdf",
-        "publisher": "NARF Tribal Supreme Court Project"
-      }
-    }
-  ]
+  "asks": []
 }

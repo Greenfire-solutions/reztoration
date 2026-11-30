@@ -4,22 +4,8 @@
   "searched": [
     "Seminole Nation written testimony to the Senate Committee on Indian Affairs, July 27, 2022 (Freedmen history; no remedy asked)",
     "Seminole Nation amicus brief, Stroble v. Oklahoma Tax Commission, No. 25-382 (2025)",
-    "web search: McGirt, 1866 treaty reservation, Seminole Nation lawsuits, Chief Lewis Johnson statements"
+    "web search: McGirt, 1866 treaty reservation, Seminole Nation lawsuits, Chief Lewis Johnson statements",
+    "Left out: the Seminole Nation's 2025 amicus brief asking the Supreme Court to rule that Oklahoma may not tax tribal members who live and work on their reservations (Stroble v. Oklahoma Tax Commission). Lost, rechecked 2026-11-30: the Court denied the petition on April 6, 2026 (https://www.supremecourt.gov/docket/docketfiles/html/public/25-382.html)"
   ],
-  "asks": [
-    {
-      "ask": "The Seminole Nation of Oklahoma asks the Supreme Court to rule that Oklahoma may not tax the income of tribal members who live and work on their reservations, lands it says the 1856 and 1866 treaties promised as a permanent homeland.",
-      "remedy": "rights-honored",
-      "speaker": "nation-lawsuit",
-      "who": "Seminole Nation of Oklahoma, amicus brief by its Attorney General in Stroble v. Oklahoma Tax Commission, No. 25-382",
-      "date": "2025-10-31",
-      "treaties": ["kappler-764", "kappler-918"],
-      "quote": "Treaties of 1856 and 1866 promised these lands as a permanent homeland under federal protection.",
-      "source": {
-        "title": "Brief of the Seminole Nation of Oklahoma as Amicus Curiae in Support of the Petitioner, No. 25-382",
-        "url": "https://www.supremecourt.gov/DocketPDF/25/25-382/383280/20251031170119024_AmicusBriefCerts.pdf",
-        "publisher": "Supreme Court of the United States (filing by the Seminole Nation of Oklahoma)"
-      }
-    }
-  ]
+  "asks": []
 }

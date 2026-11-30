@@ -5,7 +5,10 @@
     "standingrock.org news and the Black Hills National Forest MOU release (Aug 2024)",
     "standingrock.org release on the October 2024 Dakota Access lawsuit",
     "ICT on the draft He Sapa Restoration Act (Dec 2024)",
-    "Dakota News Now on the nine-tribe Pe' Sla drilling lawsuit (May 2026)"
+    "Dakota News Now on the nine-tribe Pe' Sla drilling lawsuit (May 2026)",
+    "Left out: the 2026 lawsuit by nine Oceti Sakowin tribes to stop exploratory graphite drilling near Pe' Sla. Moot, rechecked 2026-11-30: Pete Lien & Sons withdrew its plan of operations in May 2026 and said it does not intend to file another (https://wtop.com/news/2026/05/black-hills-drilling-project-canceled-after-backlash-from-tribes/)",
+    "Rechecked 2026-11-30, left in place: the October 2024 Dakota Access lawsuit was dismissed on March 28, 2025 (https://www.yahoo.com/news/federal-judge-dismisses-standing-rock-000309725.html); the Tribe filed a new lawsuit over the pipeline on October 9, 2026 (https://www.dakotanewsnow.com/2026/10/09/standing-rock-sioux-tribe-sues-over-dakota-access-pipeline-approval/)",
+    "Left out 2026-11-30: the 2024 agreement with the Black Hills National Forest; it describes an agreement already signed, not a request (https://www.standingrock.org/wp-content/uploads/2024/08/)"
   ],
   "asks": [
     {
@@ -22,22 +25,6 @@
         "title": "Leaders draft bill to regain some of sacred Black Hills",
         "url": "https://ictnews.org/news/leaders-draft-bill-to-regain-some-of-sacred-black-hills/",
         "publisher": "ICT"
-      }
-    },
-    {
-      "ask": "The Standing Rock Sioux Tribe signed an agreement with the US Forest Service to co-steward the Black Hills National Forest, asserting its continuing treaty rights under the 1851 and 1868 Fort Laramie treaties.",
-      "remedy": "co-management",
-      "speaker": "nation-government",
-      "who": "Standing Rock Sioux Tribe (Chairwoman Janet Alkire), one of eight Oceti Sakowin tribal governments signing the Black Hills National Forest MOU, August 22, 2024",
-      "date": "2024-08-22",
-      "treaties": [
-        "kappler-602",
-        "kappler-1006"
-      ],
-      "source": {
-        "title": "Eight Oceti Sakowin Leaders Sign Memorandum of Understanding (Black Hills National Forest MOU)",
-        "url": "https://www.standingrock.org/wp-content/uploads/2024/08/Black-Hills-National-Forest-MOU-01-SRST-08.26.24-2.pdf",
-        "publisher": "Standing Rock Sioux Tribe"
       }
     },
     {
@@ -67,22 +54,6 @@
         "title": "SRST files #NoDAPL federal lawsuit seeking immediate shutdown of Dakota Access Pipeline",
         "url": "https://standingrock.org/?p=8349",
         "publisher": "Standing Rock Sioux Tribe"
-      }
-    },
-    {
-      "ask": "The Standing Rock Sioux Tribe joined eight other Oceti Sakowin tribes in suing the US Forest Service to stop approved exploratory graphite drilling near Pe' Sla in the Black Hills, land the tribes say they never ceded.",
-      "remedy": "consent",
-      "speaker": "nation-lawsuit",
-      "who": "Standing Rock Sioux Tribe, one of nine tribal plaintiffs in a federal lawsuit against the US Forest Service, 2026",
-      "date": "2026",
-      "treaties": [
-        "kappler-1006",
-        "cession-1876-09-26-arapaho-northern-cheyenne-sioux"
-      ],
-      "source": {
-        "title": "Nine Native American tribes sue US Forest Service over approval of drilling at sacred site",
-        "url": "https://www.dakotanewsnow.com/2026/05/02/nine-native-american-tribes-sue-us-forest-service-over-approval-drilling-sacred-site/?outputType=amp",
-        "publisher": "Dakota News Now"
       }
     }
   ]

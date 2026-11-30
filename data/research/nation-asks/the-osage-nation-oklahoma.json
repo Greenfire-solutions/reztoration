@@ -4,37 +4,9 @@
   "searched": [
     "osagenation-nsn.gov: Osage Nation Ranch fee-to-trust approval (Aug. 30, 2024)",
     "osagenation-nsn.gov: NARF donates Osage ancestral lands back (Sept. 17, 2021)",
-    "web search: Osage Nation land back, trust, Missouri ancestral land"
+    "web search: Osage Nation land back, trust, Missouri ancestral land",
+    "Left out: the fee-to-trust application for the 41,521-acre Osage Nation Ranch. Granted, rechecked 2026-11-30: approved August 30, 2024 (https://osagenation-nsn.gov/node/11779)",
+    "Left out: the 20 acres in Lafayette County, Missouri, accepted from the Native American Rights Fund in 2021. Already done and not a request, rechecked 2026-11-30 (https://www.osagenation-nsn.gov/node/9203)"
   ],
-  "asks": [
-    {
-      "ask": "The Osage Nation sought and won trust status for its 41,521-acre ranch inside the Osage Reservation, which its Principal Chief calls getting its land back.",
-      "remedy": "land-back",
-      "speaker": "elected-leader",
-      "who": "Principal Chief Geoffrey Standing Bear, on the BIA approval of the Osage Nation Ranch fee-to-trust application, August 30, 2024",
-      "date": "2024-08-30",
-      "treaties": [],
-      "source": {
-        "title": "Osage Nation Ranch 41,521-Acre Fee-to-Trust Application Approved, further Strengthening the Osage Nation Reservation",
-        "url": "https://osagenation-nsn.gov/node/11779",
-        "publisher": "Osage Nation"
-      }
-    },
-    {
-      "ask": "The Osage Nation accepts the return of ancestral land in Missouri from private owners, taking 20 acres in Lafayette County from the Native American Rights Fund in 2021 to protect it.",
-      "remedy": "private-return",
-      "speaker": "nation-government",
-      "who": "Osage Nation Historic Preservation Office, deed signing for the Nelvada Dean Trust Property, September 15, 2021",
-      "date": "2021-09-15",
-      "treaties": [
-        "kappler-103"
-      ],
-      "quote": "We are here to protect our people and protect our ancestors.",
-      "source": {
-        "title": "Native American Rights Fund Donates Osage Ancestral Lands Back",
-        "url": "https://www.osagenation-nsn.gov/node/9203",
-        "publisher": "Osage Nation"
-      }
-    }
-  ]
+  "asks": []
 }

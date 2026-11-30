@@ -4,7 +4,8 @@
   "searched": [
     "Senate Indian Affairs testimony of Presidents Andrew Werk Jr. (2021) and Jeffrey Stiffarm (2023)",
     "NARF Keystone XL case page",
-    "web search: Little Rockies, land return"
+    "web search: Little Rockies, land return",
+    "Left out: the lawsuit with the Rosebud Sioux Tribe to cancel the Keystone XL permit. Moot, rechecked 2026-11-30: the permit was revoked on January 20, 2021 and TC Energy ended the project on June 9, 2021 (https://narf.org/cases/keystone/)"
   ],
   "asks": [
     {
@@ -34,22 +35,6 @@
         "title": "Testimony of the Fort Belknap Indian Community on S. 1987",
         "url": "https://www.indian.senate.gov/sites/default/files/2023-07-12-HRG-Testimony-Stiffarm.pdf",
         "publisher": "US Senate Committee on Indian Affairs"
-      }
-    },
-    {
-      "ask": "The Fort Belknap Indian Community, with the Rosebud Sioux Tribe, sued to cancel the Keystone XL permit, saying it broke the 1851 Fort Laramie and 1855 Lame Bull treaties and threatened their water and resources.",
-      "remedy": "rights-honored",
-      "speaker": "nation-lawsuit",
-      "who": "Rosebud Sioux Tribe and Fort Belknap Indian Community v. Trump, filed 2018, amended complaint April 23, 2019",
-      "date": "2019-04-23",
-      "treaties": [
-        "kappler-602",
-        "kappler-744"
-      ],
-      "source": {
-        "title": "Keystone XL Pipeline (case page)",
-        "url": "https://narf.org/cases/keystone/",
-        "publisher": "Native American Rights Fund (counsel for the tribes)"
       }
     }
   ]

@@ -4,21 +4,8 @@
   "searched": [
     "Northern Arapaho Tribe v. Wyoming, No. 17-1159 (SCOTUSblog case file; cert petition on supremecourt.gov)",
     "web search: Northern Arapaho Business Council statements on Fort Laramie treaty land, Sand Creek, homelands",
-    "web search: Sand Creek reparations under the 1865 treaty (only descendants' groups, not the tribe's government)"
+    "web search: Sand Creek reparations under the 1865 treaty (only descendants' groups, not the tribe's government)",
+    "Left out: the Northern Arapaho Tribe's 2018 petition asking the Supreme Court to hold that the 1905 Act did not shrink the Wind River Reservation. Finally lost, rechecked 2026-11-30: the Court denied the petition on June 25, 2018 (https://www.scotusblog.com/cases/case-files/northern-arapaho-tribe-v-wyoming)"
   ],
-  "asks": [
-    {
-      "ask": "The Northern Arapaho Tribe asked the Supreme Court to hold that Congress's 1905 Act did not shrink the Wind River Reservation, so its boundaries, including Riverton, would stand. The Court declined to hear it in 2018.",
-      "remedy": "rights-honored",
-      "speaker": "nation-lawsuit",
-      "who": "Northern Arapaho Tribe, petition for certiorari in Northern Arapaho Tribe v. Wyoming, No. 17-1159",
-      "date": "2018-02-16",
-      "treaties": [],
-      "source": {
-        "title": "Northern Arapaho Tribe v. Wyoming (case file)",
-        "url": "https://www.scotusblog.com/cases/case-files/northern-arapaho-tribe-v-wyoming",
-        "publisher": "SCOTUSblog"
-      }
-    }
-  ]
+  "asks": []
 }
