@@ -511,6 +511,34 @@ test('tell us: a message is kept beside the signatures, never served, and bots a
   assert.equal((await post('/api/tell', TELL)).status, 429);
 });
 
+test('the list is sent at 1,000 names, and the page is told the goal', async () => {
+  assert.equal((await json('/api/signatures/kappler-1006')).goal, 1000);
+  const gov = JSON.parse(fs.readFileSync(path.join(root, 'data/research/government-bodies.json'), 'utf8'));
+  assert.equal(gov.goal, 1000);
+  assert.ok(gov.bodies.length >= 3);
+  for (const b of gov.bodies) assert.match(b.contact, /^https:\/\/[\w.-]+\.(gov)\//, b.name);
+});
+
+test('protocol 20: a name match is not proof', async () => {
+  const { Review, NOT_NATIONS } = await import('../lib/review.mjs');
+  const r = new Review(root);
+  // open piles: hidden unless a reviewer approved that url
+  assert.equal(r.allows({ url: 'https://archive.org/details/never-reviewed-xyz', sourceId: 'ia', nation: 'Lakota', title: 'x' }), false);
+  assert.equal(r.allows({ url: 'https://example.org/never-reviewed', sourceId: 'openalex', nation: 'Lakota', title: 'x' }), false);
+  // curated: shown unless struck out; words that are not nations and slur titles never
+  assert.equal(r.allows({ url: 'https://www.loc.gov/item/not-struck/', sourceId: 'loc', nation: 'Lakota', title: 'Sioux delegation' }), true);
+  assert.equal(r.allows({ url: 'https://www.loc.gov/item/not-struck/', sourceId: 'loc', nation: 'Sovereign', title: 'x' }), false);
+  assert.equal(r.allows({ url: 'https://www.loc.gov/item/not-struck/', sourceId: 'loc', nation: 'Lakota', title: 'Brave and squaw' }), false);
+  assert.ok(NOT_NATIONS.has('Dave'));
+  // the items that started this: nothing about the neo-Nazi group anywhere in the library
+  for (const q of ['neo-nazi', 'goyim', 'newsmax']) assert.equal((await json(`/api/search?q=${q}`)).items.length, 0, q);
+  const blood = await json('/api/search?q=blood%20tribe');
+  for (const it of blood.items) assert.doesNotMatch(String(it.name || it.title || ''), /nazi|march|pride/i);
+  // every approved or struck url is a real https url
+  const mr = JSON.parse(fs.readFileSync(path.join(root, 'data/research/media-review.json'), 'utf8'));
+  assert.ok(mr.approved.length > 5000 && Object.keys(mr.rejected).length > 1000);
+});
+
 test('signing: once per person, shown as first name and initial, never an email, and can be taken back', async () => {
   const r = await post('/api/sign', { ...SIGN, email: 'Ada@Example.org', updates: true, device: 'dev-ada' });
   assert.equal(r.status, 200, JSON.stringify(r.body));

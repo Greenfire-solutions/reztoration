@@ -1,0 +1,24 @@
+{
+ "note": "Who a treaty's signature list is sent to at 1,000 names (PROTOCOLS 18). Treaties are made and broken by the United States, so the bodies that can make one right are Congress and the Interior Department. Contact routes are the bodies' own public pages; check them on the day of sending.",
+ "goal": 1000,
+ "bodies": [
+  {
+   "id": "senate-indian-affairs",
+   "name": "United States Senate Committee on Indian Affairs",
+   "why": "Writes and hears the laws that return land, pay restitution and settle treaty claims.",
+   "contact": "https://www.indian.senate.gov/"
+  },
+  {
+   "id": "house-natural-resources",
+   "name": "United States House Committee on Natural Resources, Subcommittee on Indian and Insular Affairs",
+   "why": "The House side of the same work.",
+   "contact": "https://naturalresources.house.gov/"
+  },
+  {
+   "id": "interior",
+   "name": "Secretary of the Interior and the Assistant Secretary for Indian Affairs",
+   "why": "Carries the trust responsibility: takes land into trust, manages federal land a nation asks to co-manage or have returned.",
+   "contact": "https://www.bia.gov/as-ia"
+  }
+ ]
+}

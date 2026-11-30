@@ -407,3 +407,6 @@ details.remedy[open] > summary .rp { color: var(--ink); }
 .tellform textarea:focus { border-color: var(--amber); }
 .tellform[hidden] { display: none; }
 #tell .tell-lede { margin: 0 0 6px; }
+
+.signbar { height: 8px; border-radius: 999px; background: rgba(255,255,255,.08); overflow: hidden; margin: 2px 0 6px; }
+.signbar i { display: block; height: 100%; background: #d9462f; border-radius: 999px; }

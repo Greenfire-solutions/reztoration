@@ -1,0 +1,248 @@
+{
+ "note": "PROTOCOLS 20. Homelands a nation label must NOT be filed under (cut) or must also be filed under (add). The harvest linked labels to homelands by name, which put Tlingit items on the Navajo page. From the 2026-11-30 audit of all 689 labels.",
+ "cut": {
+  "Achomawi": [
+   "atsugewi"
+  ],
+  "Ak Chin": [
+   "maricopa-pima"
+  ],
+  "Ak-Chin": [
+   "maricopa-pima"
+  ],
+  "Arapaho": [
+   "cheyenne"
+  ],
+  "Assiniboine": [
+   "oceti-sakowin-sioux",
+   "yanktonai-2"
+  ],
+  "Atakapa": [
+   "isle-de-jean-charles-biloxi-chitimacha-choctaw"
+  ],
+  "Athabascan": [
+   "tlingit",
+   "x̱aayda"
+  ],
+  "Cheroenhaka": [
+   "powhatan-2",
+   "pamunkey"
+  ],
+  "Cheyenne": [
+   "arapaho"
+  ],
+  "Cheyenne River": [
+   "cheyenne",
+   "arapaho",
+   "cheyenne-arapaho-oklahoma"
+  ],
+  "Cheyenne River Sioux": [
+   "hunkpapa"
+  ],
+  "Chiricahua": [
+   "western-apache"
+  ],
+  "Coahuiltecan": [
+   "cahuilla"
+  ],
+  "Comanche": [
+   "chiricahua-apache"
+  ],
+  "Coos": [
+   "siuslaw",
+   "quuiich-lower-umpqua"
+  ],
+  "Coushatta": [
+   "alabama-2"
+  ],
+  "Crow Creek": [
+   "muscogee",
+   "muscogee-oklahoma"
+  ],
+  "Duck Valley": [
+   "southern-paiute"
+  ],
+  "Fox": [
+   "oθaakiiwaki‧hina‧ki-sauk"
+  ],
+  "Goshute": [
+   "cahuilla"
+  ],
+  "Gros Ventre": [
+   "assiniboine"
+  ],
+  "Haida": [
+   "tlingit"
+  ],
+  "Ho-Chunk": [
+   "luiseno"
+  ],
+  "Hunkpapa": [
+   "yanktonai-2"
+  ],
+  "Jicarilla Apache": [
+   "western-apache",
+   "kiowa-comanche-apache-oklahoma"
+  ],
+  "Kawaiisu": [
+   "tubatulabal"
+  ],
+  "Keechi": [
+   "tawakoni",
+   "waco"
+  ],
+  "Klamath": [
+   "modoc",
+   "yahooskin"
+  ],
+  "Klickitat": [
+   "chinook",
+   "puyallup"
+  ],
+  "Kootenai": [
+   "salish-kootenai-flathead"
+  ],
+  "Kutenai": [
+   "salish-kootenai-flathead"
+  ],
+  "Laguna": [
+   "hopi"
+  ],
+  "Lakota": [
+   "cheyenne",
+   "arapaho",
+   "cheyenne-arapaho-oklahoma"
+  ],
+  "Little Shell": [
+   "quileute"
+  ],
+  "Little Traverse Bay": [
+   "suquamish"
+  ],
+  "Mescalero": [
+   "western-apache",
+   "kiowa-comanche-apache-oklahoma"
+  ],
+  "Mescalero Apache": [
+   "chiricahua-apache",
+   "western-apache",
+   "kiowa-comanche-apache-oklahoma"
+  ],
+  "Meskwaki": [
+   "oθaakiiwaki‧hina‧ki-sauk"
+  ],
+  "Modoc": [
+   "klamath",
+   "yahooskin"
+  ],
+  "Mohawk": [
+   "mohawk-4"
+  ],
+  "Mountain Maidu": [
+   "konkow-maidu"
+  ],
+  "Northern Paiute": [
+   "southern-paiute"
+  ],
+  "Nottawaseppi Huron": [
+   "yanktonai-2",
+   "hunkpapa"
+  ],
+  "Ofo": [
+   "biloxi-2"
+  ],
+  "Ojibwa": [
+   "navajo",
+   "tohono-oodham",
+   "akimel-oodham"
+  ],
+  "Osage": [
+   "navajo"
+  ],
+  "S'Klallam": [
+   "quinault",
+   "queets"
+  ],
+  "Sac": [
+   "meskwahki·asa·hina-fox"
+  ],
+  "Saint Regis Mohawk": [
+   "mohawk-4"
+  ],
+  "Salish": [
+   "ktunaxa"
+  ],
+  "Santee": [
+   "santee-2"
+  ],
+  "Shoshone": [
+   "northern-paiute"
+  ],
+  "Sioux": [
+   "assiniboine"
+  ],
+  "Skitswish": [
+   "spokane"
+  ],
+  "Southern Cheyenne": [
+   "arapaho"
+  ],
+  "Stockbridge Munsee": [
+   "mohegan-2"
+  ],
+  "Tlingit": [
+   "x̱aayda",
+   "navajo"
+  ],
+  "Waco": [
+   "tawakoni"
+  ],
+  "Walla Walla": [
+   "yakama",
+   "qwulh-hwai-pum-klickitat",
+   "wasco-and-wishram"
+  ],
+  "Western Apache": [
+   "kiowa-comanche-apache-oklahoma"
+  ],
+  "Western Mono": [
+   "eastern-mono-monache"
+  ],
+  "Western Shoshone": [
+   "northern-paiute",
+   "eastern-shoshone",
+   "southern-paiute"
+  ],
+  "Yankton": [
+   "anishinabek-ᐊᓂᔑᓈᐯᒃ",
+   "cahuilla"
+  ],
+  "Yanktonai": [
+   "mandan-hidatsa-and-arikara"
+  ],
+  "Yavapai Apache": [
+   "kiowa-comanche-apache-oklahoma"
+  ],
+  "Yurok": [
+   "hoopa-3",
+   "hoopa"
+  ]
+ },
+ "add": {
+  "Cheyenne River": [
+   "oceti-sakowin-sioux"
+  ],
+  "Arikara": [
+   "mandan-hidatsa-and-arikara"
+  ],
+  "Yaqui": [
+   "pascua-yaqui"
+  ],
+  "Tolowa": [
+   "coquille-umpqua-chetco-tolowa-tututni"
+  ],
+  "Bannock": [
+   "shoshone-bannock"
+  ]
+ }
+}

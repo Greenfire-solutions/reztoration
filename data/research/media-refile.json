@@ -1,0 +1,2676 @@
+{
+ "note": "PROTOCOLS 20. Good items that were filed under the wrong nation, and the nation a reviewer found they belong to. Written by scripts/research/apply-second-look.mjs.",
+ "items": {
+  "http://dx.doi.org/10.17077/0031-0360.23774": {
+   "nation": "Sac and Fox",
+   "territories": [
+    "sac-and-fox-oklahoma"
+   ]
+  },
+  "http://dx.doi.org/10.17077/0031-0360.25073": {
+   "nation": "Meskwaki",
+   "territories": [
+    "sauk-and-meskwaki",
+    "oθaakiiwaki‧hina‧ki-sauk",
+    "meskwahki·asa·hina-fox"
+   ]
+  },
+  "http://dx.doi.org/10.32873/unl.dc.zea.1342": {
+   "nation": "Omaha",
+   "territories": [
+    "omaha"
+   ]
+  },
+  "http://hdl.handle.net/10125/24695": {
+   "nation": "Tlingit",
+   "territories": [
+    "tlingit",
+    "x̱aayda",
+    "navajo"
+   ]
+  },
+  "http://hdl.handle.net/10125/50695": {
+   "nation": "Tanacross",
+   "territories": [
+    "tanacross"
+   ]
+  },
+  "http://hdl.handle.net/2286/R.I.14490": {
+   "nation": "Yavapai",
+   "territories": []
+  },
+  "http://www.escholarship.org/uc/item/39n346qs": {
+   "nation": "Native Hawaiian",
+   "territories": [
+    "kanaka-maoli"
+   ]
+  },
+  "http://www.escholarship.org/uc/item/3m97877z": {
+   "nation": "Coos",
+   "territories": [
+    "coos-lower-umpqua-siuslaw",
+    "siuslaw",
+    "quuiich-lower-umpqua",
+    "hanis-coos",
+    "miluk-coos"
+   ]
+  },
+  "https://archive.library.nau.edu/digital/collection/cpa/id/1499": {
+   "nation": "Zuni",
+   "territories": [
+    "zuni"
+   ]
+  },
+  "https://archive.org/details/2021.84.10": {
+   "nation": "Suquamish",
+   "territories": [
+    "suquamish"
+   ]
+  },
+  "https://archive.org/details/392-janet-marie-rogers-taped-july-4-2020-2020-07-05-10.05-am": {
+   "nation": "Mohawk",
+   "territories": [
+    "mohawk",
+    "mohawk-4"
+   ]
+  },
+  "https://archive.org/details/allbeautifulsinn0000jone": {
+   "nation": "Blackfeet",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://archive.org/details/amerindianslucy00thomrich": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://archive.org/details/bankerblackfootm0000cham": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://archive.org/details/bibliographyoftr0000oand": {
+   "nation": "Round Valley",
+   "territories": [
+    "northern-yukian",
+    "coast-yuki"
+   ]
+  },
+  "https://archive.org/details/bp_617934": {
+   "nation": "Sioux",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "assiniboine",
+    "yanktonai-2"
+   ]
+  },
+  "https://archive.org/details/bp_961188": {
+   "nation": "Wampanoag",
+   "territories": [
+    "wampanoag"
+   ]
+  },
+  "https://archive.org/details/bp_992570": {
+   "nation": "Mohican",
+   "territories": [
+    "mohican"
+   ]
+  },
+  "https://archive.org/details/bp_996407": {
+   "nation": "Modoc",
+   "territories": [
+    "modoc",
+    "modoc-oklahoma",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://archive.org/details/cihm_47086": {
+   "nation": "Mohican",
+   "territories": [
+    "mohican"
+   ]
+  },
+  "https://archive.org/details/cosdaz-Native_American_Recognition_Days_2014": {
+   "nation": "San Carlos Apache",
+   "territories": [
+    "western-apache",
+    "san-carlos-apache"
+   ]
+  },
+  "https://archive.org/details/cu31924026469993": {
+   "nation": "Arikara",
+   "territories": []
+  },
+  "https://archive.org/details/cu31924079583575": {
+   "nation": "Anishinaabe",
+   "territories": [
+    "anishinabek-ᐊᓂᔑᓈᐯᒃ"
+   ]
+  },
+  "https://archive.org/details/cu31924097632685": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://archive.org/details/DeerCreekSiteInOklahomaSometimesCalledFerdinandinaByWedel1981": {
+   "nation": "Wichita",
+   "territories": [
+    "wichita",
+    "tawakoni",
+    "waco",
+    "wichita-caddo-delaware-oklahoma"
+   ]
+  },
+  "https://archive.org/details/defensivesitesof00powe": {
+   "nation": "Navajo",
+   "territories": [
+    "navajo"
+   ]
+  },
+  "https://archive.org/details/discoveringmissi0000stev": {
+   "nation": "Amah Mutsun",
+   "territories": [
+    "mutsun"
+   ]
+  },
+  "https://archive.org/details/Dr.OfeliaZepedaOurLanguageAndOurWayOfLifeIsOurStrength": {
+   "nation": "Tohono O'odham",
+   "territories": [
+    "tohono-oodham",
+    "papago-tohono-oodham"
+   ]
+  },
+  "https://archive.org/details/essiesstorylifel0000horn": {
+   "nation": "Eastern Shoshone",
+   "territories": [
+    "eastern-shoshone"
+   ]
+  },
+  "https://archive.org/details/ethnobotanyofcoa00barr": {
+   "nation": "Cahuilla",
+   "territories": [
+    "cahuilla"
+   ]
+  },
+  "https://archive.org/details/ethnologyofgrosv0001kroe": {
+   "nation": "Gros Ventre",
+   "territories": [
+    "assiniboine"
+   ]
+  },
+  "https://archive.org/details/historicalsketc00ronagoog": {
+   "nation": "Salish",
+   "territories": [
+    "ktunaxa",
+    "salish-kootenai-flathead",
+    "salish-kootenai-tribes"
+   ]
+  },
+  "https://archive.org/details/historicalsketch00ronarich": {
+   "nation": "Confederated Salish and Kootenai Tribes",
+   "territories": [
+    "salish-kootenai-tribes"
+   ]
+  },
+  "https://archive.org/details/historyofflathea00rona": {
+   "nation": "Salish",
+   "territories": [
+    "ktunaxa",
+    "salish-kootenai-flathead",
+    "salish-kootenai-tribes"
+   ]
+  },
+  "https://archive.org/details/historyofwarsofn00penh": {
+   "nation": "Wabanaki",
+   "territories": [
+    "wabanaki-confederacy"
+   ]
+  },
+  "https://archive.org/details/indiansofnorthca00mcph": {
+   "nation": "Lumbee",
+   "territories": [
+    "lumbee"
+   ]
+  },
+  "https://archive.org/details/killingforlandin0000baum": {
+   "nation": "Round Valley",
+   "territories": [
+    "northern-yukian",
+    "coast-yuki"
+   ]
+  },
+  "https://archive.org/details/lamisiondesanjua0000stev": {
+   "nation": "Amah Mutsun",
+   "territories": [
+    "mutsun"
+   ]
+  },
+  "https://archive.org/details/muscogeedaughter0000supe": {
+   "nation": "Muscogee",
+   "territories": [
+    "muscogee",
+    "muscogee-oklahoma"
+   ]
+  },
+  "https://archive.org/details/observationsonla00edwa": {
+   "nation": "Mohican",
+   "territories": [
+    "mohican"
+   ]
+  },
+  "https://archive.org/details/observationsonla00edwa_0": {
+   "nation": "Mohican",
+   "territories": [
+    "mohican"
+   ]
+  },
+  "https://archive.org/details/observationsonla01edwa": {
+   "nation": "Mohican",
+   "territories": [
+    "mohican"
+   ]
+  },
+  "https://archive.org/details/oh-010-011-anthony-hayes-20230918": {
+   "nation": "Occaneechi",
+   "territories": [
+    "occaneechi",
+    "saponi"
+   ]
+  },
+  "https://archive.org/details/oh-010-018-lena-epps-brooker-20240602-a": {
+   "nation": "Lumbee",
+   "territories": [
+    "lumbee"
+   ]
+  },
+  "https://archive.org/details/oh-010-026-herman-oxendine-20241108": {
+   "nation": "Lumbee",
+   "territories": [
+    "lumbee"
+   ]
+  },
+  "https://archive.org/details/pa-onah-ep-39-knowing-our-cow-creek-neighbors-010626": {
+   "nation": "Cow Creek",
+   "territories": [
+    "cow-creek-umpqua"
+   ]
+  },
+  "https://archive.org/details/pa-rue-ep-129-knowing-our-cow-creek-neighbors-041526": {
+   "nation": "Cow Creek",
+   "territories": [
+    "cow-creek-umpqua"
+   ]
+  },
+  "https://archive.org/details/penhallowsindian00penh": {
+   "nation": "Wabanaki",
+   "territories": [
+    "wabanaki-confederacy"
+   ]
+  },
+  "https://archive.org/details/PollinatorProtector-ZaagkiiWingsSeedsProjectNorthernMichiganTeensAndKBICTr260": {
+   "nation": "Ojibwe",
+   "territories": [
+    "anishinabek-ᐊᓂᔑᓈᐯᒃ"
+   ]
+  },
+  "https://archive.org/details/sermonatexecutio01occo": {
+   "nation": "Mohegan",
+   "territories": [
+    "mohegan-2"
+   ]
+  },
+  "https://archive.org/details/sermonatexecutio02occo": {
+   "nation": "Mohegan",
+   "territories": [
+    "mohegan-2"
+   ]
+  },
+  "https://archive.org/details/sharedsymbolscon00fowl": {
+   "nation": "Gros Ventre",
+   "territories": [
+    "assiniboine"
+   ]
+  },
+  "https://archive.org/details/toamericanindian0000thom": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://archive.org/details/toamericanindian00thomrich": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://archive.org/details/toamericanindian01thom": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://archive.org/details/toamericanindian02thom": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://archive.org/details/Track01_20171213_2159": {
+   "nation": "Blackfeet",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://archive.org/details/traditionsarika00dorsgoog": {
+   "nation": "Arikara",
+   "territories": []
+  },
+  "https://archive.org/details/traditionsarika00unkngoog": {
+   "nation": "Arikara",
+   "territories": []
+  },
+  "https://archive.org/details/traditionsarika01dorsgoog": {
+   "nation": "Arikara",
+   "territories": []
+  },
+  "https://archive.org/details/traditionsofarik00dors": {
+   "nation": "Arikara",
+   "territories": []
+  },
+  "https://archive.org/details/traditionsofarik00dorsrich": {
+   "nation": "Arikara",
+   "territories": []
+  },
+  "https://archive.org/details/traditionsofarik17dors": {
+   "nation": "Arikara",
+   "territories": []
+  },
+  "https://archive.org/details/unconqueredpeopl0000weis": {
+   "nation": "Seminole",
+   "territories": [
+    "seminole",
+    "seminole-oklahoma",
+    "seminole-tribe-of-florida-big-cypress-reservation",
+    "seminole-tribe-of-florida-brighton-reservation",
+    "seminole-tribe-of-florida-hollywood-reservation",
+    "seminole-tribe-of-florida-immokalee-reservation"
+   ]
+  },
+  "https://archive.org/details/vocabularypodaw00bour": {
+   "nation": "Potawatomi",
+   "territories": [
+    "bodwewadmi-potawatomi"
+   ]
+  },
+  "https://archive.org/details/warpathbivouacco00fine": {
+   "nation": "Sioux",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "assiniboine",
+    "yanktonai-2"
+   ]
+  },
+  "https://collections.artsmia.org/art/60672": {
+   "nation": "Arikara",
+   "territories": []
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_112974": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_150947": {
+   "nation": "Dakota",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "yanktonai-2",
+    "yankton-2",
+    "wahpeton",
+    "sisseton",
+    "wahpekute"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_164763": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_164781": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165085": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165088": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165089": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165090": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165105": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165109": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165110": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165112": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165121": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165122": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165128": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165129": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165130": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165138": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165139": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165141": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165142": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165143": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165152": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165153": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165154": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165160": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165162": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165163": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165164": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_165165": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_177717": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_177723": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_177726": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_177728": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_177731": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_177732": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_177733": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_177738": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_178990": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_178993": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_198771": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_20185": {
+   "nation": "Dakota",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "yanktonai-2",
+    "yankton-2",
+    "wahpeton",
+    "sisseton",
+    "wahpekute"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_207742": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_217874": {
+   "nation": "Dakota",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "yanktonai-2",
+    "yankton-2",
+    "wahpeton",
+    "sisseton",
+    "wahpekute"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_222246": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_225933": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_226351": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_227118": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_227133": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_227664": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_227665": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_227666": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_227667": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_229842": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_229843": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_232281": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_234976": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_239567": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_243286": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_243288": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_243298": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_244620": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_244621": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_247241": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_248469": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_248470": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_248864": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_250933": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_250934": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_250935": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_251794": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_251795": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_251796": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_251797": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_251798": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_259119": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_263278": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_263279": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_264800": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_267360": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_271707": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_271716": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_271721": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_271856": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_272891": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_274768": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_274829": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_275168": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_275199": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_275858": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_275876": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_275991": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_276008": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_277105": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_277191": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_278355": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_278471": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_278477": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_280025": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_280262": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_282003": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_391830": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_392222": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_394291": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_410922": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_54608": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_55098": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_55168": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_56541": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_57756": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_57773": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_64876": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_64908": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_76104": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_76108": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_76138": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_76630": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_76631": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_7885": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_87441": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_91633": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_91634": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:NMAI_94235": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:nmnhanthropology_8425257": {
+   "nation": "Seminole",
+   "territories": [
+    "seminole",
+    "seminole-oklahoma",
+    "seminole-tribe-of-florida-big-cypress-reservation",
+    "seminole-tribe-of-florida-brighton-reservation",
+    "seminole-tribe-of-florida-hollywood-reservation",
+    "seminole-tribe-of-florida-immokalee-reservation"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:nmnhanthropology_8433257": {
+   "nation": "Seminole",
+   "territories": [
+    "seminole",
+    "seminole-oklahoma",
+    "seminole-tribe-of-florida-big-cypress-reservation",
+    "seminole-tribe-of-florida-brighton-reservation",
+    "seminole-tribe-of-florida-hollywood-reservation",
+    "seminole-tribe-of-florida-immokalee-reservation"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:nmnhanthropology_8440018": {
+   "nation": "Seminole",
+   "territories": [
+    "seminole",
+    "seminole-oklahoma",
+    "seminole-tribe-of-florida-big-cypress-reservation",
+    "seminole-tribe-of-florida-brighton-reservation",
+    "seminole-tribe-of-florida-hollywood-reservation",
+    "seminole-tribe-of-florida-immokalee-reservation"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339694": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339701": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339702": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339703": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339704": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339705": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339706": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339707": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339708": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339709": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339710": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339711": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339712": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://collections.si.edu/search/detail/edanmdm:siris_arc_339713": {
+   "nation": "Blackfoot",
+   "territories": [
+    "niitsitapi-ᖹᐟᒧᐧᒣᑯ-blackfoot"
+   ]
+  },
+  "https://digital.usfsp.edu/fac_publications/2375": {
+   "nation": "Eastern Shoshone",
+   "territories": [
+    "eastern-shoshone"
+   ]
+  },
+  "https://digitalcollections.lib.washington.edu/digital/collection/lctext/id/985": {
+   "nation": "Colville",
+   "territories": [
+    "confederated-tribes-of-the-colville-reservation",
+    "okanagan",
+    "palouse",
+    "moses-columbia",
+    "palus",
+    "columbia-wenatchi",
+    "colville",
+    "san-poil",
+    "methow",
+    "chelan",
+    "nespelem",
+    "entiat"
+   ]
+  },
+  "https://digitalcollections.lib.washington.edu/digital/collection/loc/id/1573": {
+   "nation": "Nez Perce",
+   "territories": [
+    "nimiipuu-nez-perce"
+   ]
+  },
+  "https://digitalcollections.lib.washington.edu/digital/collection/loc/id/1625": {
+   "nation": "Chehalis",
+   "territories": [
+    "chehalis"
+   ]
+  },
+  "https://digitalcollections.lib.washington.edu/digital/collection/loc/id/1626": {
+   "nation": "Squaxin Island",
+   "territories": [
+    "squaxin"
+   ]
+  },
+  "https://digitalcollections.lib.washington.edu/digital/collection/loc/id/1715": {
+   "nation": "Tlingit",
+   "territories": [
+    "tlingit",
+    "x̱aayda",
+    "navajo"
+   ]
+  },
+  "https://digitalcollections.lib.washington.edu/digital/collection/loc/id/433": {
+   "nation": "Sinkiuse-Columbia",
+   "territories": [
+    "moses-columbia"
+   ]
+  },
+  "https://digitalcollections.lib.washington.edu/digital/collection/loc/id/434": {
+   "nation": "Sinkiuse-Columbia",
+   "territories": [
+    "moses-columbia"
+   ]
+  },
+  "https://digitalcommons.calpoly.edu/cmsp/961": {
+   "nation": "Navajo",
+   "territories": [
+    "navajo"
+   ]
+  },
+  "https://digitalcommons.calpoly.edu/cmsp/965": {
+   "nation": "Navajo",
+   "territories": [
+    "navajo"
+   ]
+  },
+  "https://digitalcommons.law.utulsa.edu/tlr/vol38/iss1/26": {
+   "nation": "Cherokee",
+   "territories": [
+    "cherokee",
+    "cherokee-oklahoma"
+   ]
+  },
+  "https://digitalcommons.unl.edu/tnas/469": {
+   "nation": "Standing Rock",
+   "territories": [
+    "yanktonai-2",
+    "hunkpapa"
+   ]
+  },
+  "https://dlg.usg.edu/record/dlg_zlgb_gb0105": {
+   "nation": "Creek",
+   "territories": [
+    "muscogee",
+    "muscogee-oklahoma"
+   ]
+  },
+  "https://dlg.usg.edu/record/dlg_zlna_krc025": {
+   "nation": "Creek",
+   "territories": [
+    "muscogee",
+    "muscogee-oklahoma"
+   ]
+  },
+  "https://doi.org/10.1525/9780520319264-002": {
+   "nation": "Karuk",
+   "territories": [
+    "karuk"
+   ]
+  },
+  "https://doi.org/10.3133/ofr54249": {
+   "nation": "Ute Mountain Ute",
+   "territories": [
+    "ute"
+   ]
+  },
+  "https://doi.org/10.4324/9781003176497-25": {
+   "nation": "Puyallup",
+   "territories": [
+    "puyallup"
+   ]
+  },
+  "https://doi.org/10.65925/naa-v3-2024-tonat": {
+   "nation": "Potawatomi",
+   "territories": [
+    "bodwewadmi-potawatomi"
+   ]
+  },
+  "https://doi.org/10.7297/x2v987jh": {
+   "nation": "Yana",
+   "territories": [
+    "yana"
+   ]
+  },
+  "https://doi.org/10.7939/r3-2d9n-q475": {
+   "nation": "Haudenosaunee",
+   "territories": [
+    "haudenosauneega-confederacy",
+    "mohawk"
+   ]
+  },
+  "https://escholarship.org/uc/item/0rq0w0dc": {
+   "nation": "Cahuilla",
+   "territories": [
+    "cahuilla"
+   ]
+  },
+  "https://escholarship.org/uc/item/5j04s1nh": {
+   "nation": "Karuk",
+   "territories": [
+    "karuk"
+   ]
+  },
+  "https://escholarship.org/uc/item/9b23j0pt": {
+   "nation": "Fernandeno Tataviam",
+   "territories": [
+    "fernandeno-tataviam"
+   ]
+  },
+  "https://hdl.handle.net/2346/104049": {
+   "nation": "Ysleta Del Sur",
+   "territories": [
+    "tigua",
+    "piro-manso-tiwa-tribe"
+   ]
+  },
+  "https://repository.upenn.edu/cgi/viewcontent.cgi?article=1003&context=uhf_2009": {
+   "nation": "Ojibwe",
+   "territories": [
+    "anishinabek-ᐊᓂᔑᓈᐯᒃ"
+   ]
+  },
+  "https://scholarworks.iu.edu/journals/index.php/imh/article/view/6248": {
+   "nation": "Potawatomi",
+   "territories": [
+    "bodwewadmi-potawatomi"
+   ]
+  },
+  "https://scholarworks.montana.edu/handle/1/6012": {
+   "nation": "Crow",
+   "territories": [
+    "apsaalooke-crow"
+   ]
+  },
+  "https://www.artic.edu/artworks/260833": {
+   "nation": "Arapaho",
+   "territories": [
+    "cheyenne",
+    "arapaho",
+    "cheyenne-arapaho-oklahoma"
+   ]
+  },
+  "https://www.artic.edu/artworks/260834": {
+   "nation": "Arapaho",
+   "territories": [
+    "cheyenne",
+    "arapaho",
+    "cheyenne-arapaho-oklahoma"
+   ]
+  },
+  "https://www.artic.edu/artworks/274235": {
+   "nation": "Hopi",
+   "territories": [
+    "hopi"
+   ]
+  },
+  "https://www.artic.edu/artworks/274252": {
+   "nation": "Dakota",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "yanktonai-2",
+    "yankton-2",
+    "wahpeton",
+    "sisseton",
+    "wahpekute"
+   ]
+  },
+  "https://www.artic.edu/artworks/279980": {
+   "nation": "Pueblo",
+   "territories": [
+    "pueblos",
+    "zuni",
+    "taos-pueblo"
+   ]
+  },
+  "https://www.artic.edu/artworks/279990": {
+   "nation": "Navajo",
+   "territories": [
+    "navajo"
+   ]
+  },
+  "https://www.artic.edu/artworks/279991": {
+   "nation": "Navajo",
+   "territories": [
+    "navajo"
+   ]
+  },
+  "https://www.artic.edu/artworks/279992": {
+   "nation": "Navajo",
+   "territories": [
+    "navajo"
+   ]
+  },
+  "https://www.artic.edu/artworks/279993": {
+   "nation": "Navajo",
+   "territories": [
+    "navajo"
+   ]
+  },
+  "https://www.artic.edu/artworks/279994": {
+   "nation": "Navajo",
+   "territories": [
+    "navajo"
+   ]
+  },
+  "https://www.artic.edu/artworks/282264": {
+   "nation": "Ojibwe",
+   "territories": [
+    "anishinabek-ᐊᓂᔑᓈᐯᒃ"
+   ]
+  },
+  "https://www.artic.edu/artworks/283235": {
+   "nation": "Santa Clara",
+   "territories": [
+    "pueblos"
+   ]
+  },
+  "https://www.artic.edu/artworks/283236": {
+   "nation": "Santa Clara",
+   "territories": [
+    "pueblos"
+   ]
+  },
+  "https://www.artic.edu/artworks/283237": {
+   "nation": "Santa Clara",
+   "territories": [
+    "pueblos"
+   ]
+  },
+  "https://www.congress.gov/bill/101st-congress/house-bill/3353": {
+   "nation": "Creek",
+   "territories": [
+    "muscogee",
+    "muscogee-oklahoma"
+   ]
+  },
+  "https://www.congress.gov/bill/101st-congress/house-bill/4117": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.congress.gov/bill/102nd-congress/house-bill/1476": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.congress.gov/bill/102nd-congress/senate-bill/1869": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.congress.gov/bill/97th-congress/house-bill/6588": {
+   "nation": "Cow Creek",
+   "territories": [
+    "cow-creek-umpqua"
+   ]
+  },
+  "https://www.congress.gov/bill/97th-congress/senate-bill/2819": {
+   "nation": "Cow Creek",
+   "territories": [
+    "cow-creek-umpqua"
+   ]
+  },
+  "https://www.lddjournal.org/article/id/1261/": {
+   "nation": "St. Lawrence Island",
+   "territories": [
+    "sivuqaq-st-lawrence-island-yupik"
+   ]
+  },
+  "https://www.loc.gov/item/02016885/": {
+   "nation": "Wabanaki",
+   "territories": [
+    "wabanaki-confederacy"
+   ]
+  },
+  "https://www.loc.gov/item/02018380/": {
+   "nation": "Confederated Salish and Kootenai Tribes",
+   "territories": [
+    "salish-kootenai-tribes"
+   ]
+  },
+  "https://www.loc.gov/item/16020268/": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://www.loc.gov/item/2006676036/": {
+   "nation": "Paiute",
+   "territories": [
+    "northern-paiute",
+    "southern-paiute"
+   ]
+  },
+  "https://www.loc.gov/item/2012646825/": {
+   "nation": "Quechan",
+   "territories": [
+    "quechan-kwatsaan"
+   ]
+  },
+  "https://www.loc.gov/item/2013645354/": {
+   "nation": "Chinook",
+   "territories": [
+    "chinook"
+   ]
+  },
+  "https://www.loc.gov/item/2015655567/": {
+   "nation": "Passamaquoddy",
+   "territories": [
+    "wabanaki-confederacy",
+    "passamaquoddy"
+   ]
+  },
+  "https://www.loc.gov/item/2015655578/": {
+   "nation": "Passamaquoddy",
+   "territories": [
+    "wabanaki-confederacy",
+    "passamaquoddy"
+   ]
+  },
+  "https://www.loc.gov/item/2016883789/": {
+   "nation": "Three Affiliated",
+   "territories": [
+    "mandan-hidatsa-and-arikara"
+   ]
+  },
+  "https://www.loc.gov/item/2017651270/": {
+   "nation": "Modoc",
+   "territories": [
+    "modoc",
+    "modoc-oklahoma",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2017651271/": {
+   "nation": "Modoc",
+   "territories": [
+    "modoc",
+    "modoc-oklahoma",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2020777855/": {
+   "nation": "Wabanaki",
+   "territories": [
+    "wabanaki-confederacy"
+   ]
+  },
+  "https://www.loc.gov/item/2021670772/": {
+   "nation": "Anishinaabe",
+   "territories": [
+    "anishinabek-ᐊᓂᔑᓈᐯᒃ"
+   ]
+  },
+  "https://www.loc.gov/item/2021690349/": {
+   "nation": "Cherokee",
+   "territories": [
+    "cherokee",
+    "cherokee-oklahoma"
+   ]
+  },
+  "https://www.loc.gov/item/2022694550/": {
+   "nation": "Summit Lake",
+   "territories": [
+    "northern-paiute"
+   ]
+  },
+  "https://www.loc.gov/item/2022695580/": {
+   "nation": "Eastern Shoshone",
+   "territories": [
+    "eastern-shoshone"
+   ]
+  },
+  "https://www.loc.gov/item/2022695685/": {
+   "nation": "Eastern Shoshone",
+   "territories": [
+    "eastern-shoshone"
+   ]
+  },
+  "https://www.loc.gov/item/2022696051/": {
+   "nation": "Eastern Shoshone",
+   "territories": [
+    "eastern-shoshone"
+   ]
+  },
+  "https://www.loc.gov/item/2022696442/": {
+   "nation": "Eastern Shoshone",
+   "territories": [
+    "eastern-shoshone"
+   ]
+  },
+  "https://www.loc.gov/item/2024682965/": {
+   "nation": "Klamath",
+   "territories": [
+    "modoc",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2024771030/": {
+   "nation": "Quechan",
+   "territories": [
+    "quechan-kwatsaan"
+   ]
+  },
+  "https://www.loc.gov/item/2024775118/": {
+   "nation": "Red Lake",
+   "territories": [
+    "anishinabek-ᐊᓂᔑᓈᐯᒃ"
+   ]
+  },
+  "https://www.loc.gov/item/2024782764/": {
+   "nation": "Klamath",
+   "territories": [
+    "modoc",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2024782941/": {
+   "nation": "Klamath",
+   "territories": [
+    "modoc",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2024860368/": {
+   "nation": "Red Lake",
+   "territories": [
+    "anishinabek-ᐊᓂᔑᓈᐯᒃ"
+   ]
+  },
+  "https://www.loc.gov/item/2024863043/": {
+   "nation": "Klamath",
+   "territories": [
+    "modoc",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2024884386/": {
+   "nation": "Klamath",
+   "territories": [
+    "modoc",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2024892968/": {
+   "nation": "Klamath",
+   "territories": [
+    "modoc",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2024894146/": {
+   "nation": "Fort Belknap",
+   "territories": [
+    "assiniboine"
+   ]
+  },
+  "https://www.loc.gov/item/2025850591/": {
+   "nation": "Klamath",
+   "territories": [
+    "modoc",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/2025865997/": {
+   "nation": "Paiute",
+   "territories": [
+    "northern-paiute",
+    "southern-paiute"
+   ]
+  },
+  "https://www.loc.gov/item/2025866061/": {
+   "nation": "Miami",
+   "territories": [
+    "miami",
+    "miami-oklahoma"
+   ]
+  },
+  "https://www.loc.gov/item/2025869093/": {
+   "nation": "Sioux",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "assiniboine",
+    "yanktonai-2"
+   ]
+  },
+  "https://www.loc.gov/item/2025870765/": {
+   "nation": "Miami",
+   "territories": [
+    "miami",
+    "miami-oklahoma"
+   ]
+  },
+  "https://www.loc.gov/item/2025883187/": {
+   "nation": "Red Lake",
+   "territories": [
+    "anishinabek-ᐊᓂᔑᓈᐯᒃ"
+   ]
+  },
+  "https://www.loc.gov/item/2026561784/": {
+   "nation": "Wyandotte",
+   "territories": [
+    "wyandot-anderdon",
+    "wyandotte-oklahoma"
+   ]
+  },
+  "https://www.loc.gov/item/2026564520/": {
+   "nation": "Quechan",
+   "territories": [
+    "quechan-kwatsaan"
+   ]
+  },
+  "https://www.loc.gov/item/2026570989/": {
+   "nation": "Sioux",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "assiniboine",
+    "yanktonai-2"
+   ]
+  },
+  "https://www.loc.gov/item/2026587185/": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://www.loc.gov/item/2026588840/": {
+   "nation": "Klamath",
+   "territories": [
+    "modoc",
+    "klamath",
+    "yahooskin"
+   ]
+  },
+  "https://www.loc.gov/item/24002620/": {
+   "nation": "Nanticoke",
+   "territories": [
+    "nentego-nanticoke",
+    "manokin"
+   ]
+  },
+  "https://www.loc.gov/item/39026178/": {
+   "nation": "Haida",
+   "territories": [
+    "tlingit",
+    "x̱aayda"
+   ]
+  },
+  "https://www.loc.gov/item/39026292/": {
+   "nation": "Haida",
+   "territories": [
+    "tlingit",
+    "x̱aayda"
+   ]
+  },
+  "https://www.loc.gov/item/41051292/": {
+   "nation": "Yup'ik",
+   "territories": [
+    "yupik"
+   ]
+  },
+  "https://www.loc.gov/item/41051347/": {
+   "nation": "Tlingit",
+   "territories": [
+    "tlingit",
+    "x̱aayda",
+    "navajo"
+   ]
+  },
+  "https://www.loc.gov/item/41051360/": {
+   "nation": "Yup'ik",
+   "territories": [
+    "yupik"
+   ]
+  },
+  "https://www.loc.gov/item/41051362/": {
+   "nation": "Tlingit",
+   "territories": [
+    "tlingit",
+    "x̱aayda",
+    "navajo"
+   ]
+  },
+  "https://www.loc.gov/item/50061123/": {
+   "nation": "Holikachuk",
+   "territories": [
+    "holikachuk"
+   ]
+  },
+  "https://www.loc.gov/item/50061131/": {
+   "nation": "Tlingit",
+   "territories": [
+    "tlingit",
+    "x̱aayda",
+    "navajo"
+   ]
+  },
+  "https://www.loc.gov/item/50061149/": {
+   "nation": "Holikachuk",
+   "territories": [
+    "holikachuk"
+   ]
+  },
+  "https://www.loc.gov/item/50061206/": {
+   "nation": "Tlingit",
+   "territories": [
+    "tlingit",
+    "x̱aayda",
+    "navajo"
+   ]
+  },
+  "https://www.loc.gov/item/93502570/": {
+   "nation": "Swinomish",
+   "territories": [
+    "swinomish",
+    "kikiallus"
+   ]
+  },
+  "https://www.loc.gov/item/98507328/": {
+   "nation": "Tewa",
+   "territories": [
+    "pueblos",
+    "hopi"
+   ]
+  },
+  "https://www.loc.gov/item/99471962/": {
+   "nation": "Hopi",
+   "territories": [
+    "hopi"
+   ]
+  },
+  "https://www.loc.gov/item/afc1981004_afs20615a/": {
+   "nation": "Fort Sill Apache",
+   "territories": [
+    "chiricahua-apache"
+   ]
+  },
+  "https://www.loc.gov/item/afc9999005.20226/": {
+   "nation": "Comanche",
+   "territories": [
+    "nʉmʉnʉʉ-comanche",
+    "kiowa-comanche-apache-oklahoma",
+    "chiricahua-apache"
+   ]
+  },
+  "https://www.loc.gov/item/afccal000377/": {
+   "nation": "Zuni",
+   "territories": [
+    "zuni"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1938206-T25CIP147/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1940001-T25CIP147/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1949023-T25CIP147/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1958004-T25CIP147/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1965021-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1965021-T25CIP243/": {
+   "nation": "Ute",
+   "territories": [
+    "ute"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1965067-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1965067-T25CIP243/": {
+   "nation": "Ute",
+   "territories": [
+    "ute"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1966033-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1966033-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1966033-T25CIP243/": {
+   "nation": "Ute",
+   "territories": [
+    "ute"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1967044-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1967044-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1967044-T25CIP243/": {
+   "nation": "Ute",
+   "territories": [
+    "ute"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1968043-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1968043-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1969045-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1969045-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1970042-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1970042-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1971049-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1971049-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1972053-T25C1P215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1972053-T25C1P233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1973053-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1973053-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1974053-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1974053-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1975054-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1975054-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1976047-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1976047-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1977056-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1977056-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1978056-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1978056-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1978056-T25CIP258/": {
+   "nation": "Yurok",
+   "territories": [
+    "yurok",
+    "hoopa-3",
+    "hoopa"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1979060-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1979060-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1980066-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1980066-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1981072-T25CIP215/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1981072-T25CIP233/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1982072-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1982072-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1983074-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1983074-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1984072-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1984072-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1985071-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1985071-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1986071-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1986071-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1987075-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1987075-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1988082-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1988082-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1989082-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1989082-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1990083-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1990083-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1991082-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1991082-T25CIP177/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1992082-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1993082-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1994082-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/cfr1995085-T25CIP137/": {
+   "nation": "Gila River",
+   "territories": [
+    "tohono-oodham",
+    "akimel-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/lcwaN0047957/": {
+   "nation": "Cow Creek",
+   "territories": [
+    "cow-creek-umpqua"
+   ]
+  },
+  "https://www.loc.gov/item/mm83003859/": {
+   "nation": "Assiniboine",
+   "territories": [
+    "oceti-sakowin-sioux",
+    "assiniboine",
+    "yanktonai-2"
+   ]
+  },
+  "https://www.loc.gov/item/omhbib000603/": {
+   "nation": "Omaha",
+   "territories": [
+    "omaha"
+   ]
+  },
+  "https://www.loc.gov/item/omhbib000604/": {
+   "nation": "Omaha",
+   "territories": [
+    "omaha"
+   ]
+  },
+  "https://www.loc.gov/item/omhbib000810/": {
+   "nation": "Omaha",
+   "territories": [
+    "omaha"
+   ]
+  },
+  "https://www.loc.gov/item/omhbib000812/": {
+   "nation": "Omaha",
+   "territories": [
+    "omaha"
+   ]
+  },
+  "https://www.loc.gov/item/usrep249110/": {
+   "nation": "Tohono O'odham",
+   "territories": [
+    "tohono-oodham",
+    "papago-tohono-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/usrep273315/": {
+   "nation": "Tohono O'odham",
+   "territories": [
+    "tohono-oodham",
+    "papago-tohono-oodham"
+   ]
+  },
+  "https://www.loc.gov/item/usrep489838/": {
+   "nation": "Chickasaw",
+   "territories": [
+    "chickasaw",
+    "chickasaw-oklahoma"
+   ]
+  },
+  "https://www.osti.gov/biblio/1431498": {
+   "nation": "Mescalero Apache",
+   "territories": [
+    "mescalero-apache",
+    "chiricahua-apache",
+    "western-apache",
+    "kiowa-comanche-apache-oklahoma"
+   ]
+  }
+ }
+}

@@ -34,7 +34,7 @@ Grounding: the CARE Principles for Indigenous Data Governance (Collective benefi
 
 ## Signatures
 
-18. **A signature is a person's own, and stays theirs.** Signing is open only on treaties with a documented wrong. A signer gives a name and a town, and an email only if they choose. The page shows a first name, a last initial and a town. Each treaty's list (names and towns, never emails) is offered to the nations tied to it, and each nation decides whether and how to use it (Jordan, 2026-11-27). Emails are used only for the updates a signer asked for and are never shared. A signer can take their signature back. Signatures live outside the code (data/signatures locally, /var/lib/reztoration on the server) and never go into git.
+18. **A signature is a person's own, and stays theirs.** Signing is open only on treaties with a documented wrong. A signer gives a name and a town, and an email only if they choose. The page shows a first name, a last initial and a town. When a treaty's list reaches 1,000 names it is sent (names and towns, never emails) to the bodies of the United States government that can make it right, listed in data/research/government-bodies.json, with a copy to the nations tied to the treaty (Jordan, 2026-11-30; before that the list was only offered to the nation). Jordan approves each sending; nothing goes out by itself. The letter says the signers speak for themselves and not for any nation, and repeats what the nation has itself asked for, with sources (rule 16). Emails are used only for the updates a signer asked for and are never shared. A signer can take their signature back. Signatures live outside the code (data/signatures locally, /var/lib/reztoration on the server) and never go into git.
 
 ## Telling us
 

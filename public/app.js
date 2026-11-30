@@ -1109,7 +1109,7 @@ function makeRightHtml(t) {
   return h;
 }
 
-// Step 3: sign. Names and towns are offered to the nation; emails never leave the server.
+// Step 3: sign. At 1,000 names the list goes to the government bodies that can act, with a copy to the nation; emails never leave the server.
 const signedKey = 'rez-signed';
 const mySigs = () => { try { return JSON.parse(localStorage.getItem(signedKey) || '{}'); } catch { return {}; } };
 const saveSigs = (o) => { try { localStorage.setItem(signedKey, JSON.stringify(o)); } catch {} };
@@ -1120,15 +1120,18 @@ function nationWords(t) {
   return today.length === 1 ? today[0] : today.length ? `the ${today.length} nations tied to this land` : 'the nations tied to this land';
 }
 function signersHtml(sg) {
-  if (!sg?.count) return '<p class="note">Be the first to sign.</p>';
-  return `<p class="signtotal"><b>${sg.count.toLocaleString()}</b> ${sg.count === 1 ? 'person has' : 'people have'} signed</p><ul class="signers">${sg.recent.map((r) => `<li>${esc(r.name)}<small>${esc(r.place)}</small></li>`).join('')}</ul>`;
+  const goal = sg?.goal || 1000;
+  if (!sg?.count) return `<p class="note">Be the first to sign. At ${goal.toLocaleString()} names the list is sent.</p>`;
+  const pct = Math.min(100, Math.round((sg.count / goal) * 100));
+  const toGo = sg.count >= goal ? 'The list has reached its goal and is being sent.' : `${(goal - sg.count).toLocaleString()} more and the list is sent.`;
+  return `<p class="signtotal"><b>${sg.count.toLocaleString()}</b> of ${goal.toLocaleString()} ${sg.count === 1 ? 'person has' : 'people have'} signed</p><div class="signbar" role="progressbar" aria-valuemin="0" aria-valuemax="${goal}" aria-valuenow="${Math.min(sg.count, goal)}" aria-label="Signatures toward ${goal.toLocaleString()}"><i style="width:${Math.max(pct, 1)}%"></i></div><p class="note">${toGo}</p><ul class="signers">${sg.recent.map((r) => `<li>${esc(r.name)}<small>${esc(r.place)}</small></li>`).join('')}</ul>`;
 }
 function setSignCount(n) { const b = body.querySelector('.signcount'); if (b) b.textContent = n ? n.toLocaleString() : ''; }
 function drawSignBox(box, t) {
   const key = t.signFor || t.id;
   const mine = mySigs()[key];
   if (mine) {
-    box.innerHTML = `<div class="card signed"><b>You signed for this treaty's restoration on ${esc(mine.date)}.</b> Thank you. Your name joins the list offered to ${esc(nationWords(t))}.<div class="links"><button class="linkbtn unsign">Take my signature back</button></div></div>${signersHtml(t.signatures)}`;
+    box.innerHTML = `<div class="card signed"><b>You signed for this treaty's restoration on ${esc(mine.date)}.</b> Thank you. Your name is on the list. At 1,000 names it is sent to Congress and the Interior Department, with a copy to ${esc(nationWords(t))}.<div class="links"><button class="linkbtn unsign">Take my signature back</button></div></div>${signersHtml(t.signatures)}`;
     box.querySelector('.unsign').onclick = async () => {
       const r = await postJSON('/api/unsign', { id: mine.id, token: mine.token });
       if (r.ok || r.status === 404) { const all = mySigs(); delete all[key]; saveSigs(all); }
@@ -1139,14 +1142,14 @@ function drawSignBox(box, t) {
     return;
   }
   const opts = Object.entries(STATE_NAMES).sort((a, b) => a[1].localeCompare(b[1])).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('');
-  box.innerHTML = `<p>Add your name to ask that this treaty be made right. The list for this treaty is offered to ${esc(nationWords(t))}, and they decide whether and how to use it.</p>
+  box.innerHTML = `<p>Add your name to ask that this treaty be made right. When 1,000 people have signed, the list is sent to the parts of the government that can act on it: the committees of Congress that handle Indian affairs and the Interior Department. A copy goes to ${esc(nationWords(t))}.</p>
     <form class="signform" novalidate>
       <label>Your name<input name="name" autocomplete="name" maxlength="80" required></label>
       <div class="row2"><label>Town<input name="town" autocomplete="address-level2" maxlength="60" required></label>
       <label>State<select name="state" autocomplete="address-level1"><option value="">Choose</option>${opts}<option value="Outside the US">Outside the US</option></select></label></div>
       <label>Email <small>(optional, never shown or shared)</small><input name="email" type="email" autocomplete="email" maxlength="120"></label>
-      <label class="check"><input type="checkbox" name="updates" disabled> Email me when this list is offered to the nation, and what comes of it</label>
-      <label class="check"><input type="checkbox" name="consent"> Show my first name, last initial and town here, and offer my full name and town to the nation with this list.</label>
+      <label class="check"><input type="checkbox" name="updates" disabled> Email me when this list is sent, and what comes of it</label>
+      <label class="check"><input type="checkbox" name="consent"> Show my first name, last initial and town here, and send my full name and town with this list to the government and the nation.</label>
       <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
       <button class="signbtn" type="submit">Sign for restoration</button>
       <p class="formmsg" role="status" aria-live="polite"></p>
@@ -1170,7 +1173,7 @@ function drawSignBox(box, t) {
     btn.disabled = false;
     if (!r.ok) { say(r.body.error || 'Something went wrong. Please try again.'); return; }
     const all = mySigs(); all[key] = { id: r.body.id, token: r.body.token, date: new Date().toISOString().slice(0, 10) }; saveSigs(all);
-    t.signatures = { count: r.body.count, recent: r.body.recent || [] };
+    t.signatures = { count: r.body.count, goal: r.body.goal, recent: r.body.recent || [] };
     setSignCount(r.body.count);
     if (bt.data) { const c = bt.data.cards.find((x) => x.id === key); if (c) c.signatures = r.body.count; }
     drawSignBox(box, t);
