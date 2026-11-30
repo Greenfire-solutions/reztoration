@@ -10,7 +10,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SSH = (process.env.REZ_SSH || `-i ${path.join(os.homedir(), '.ssh/oracle_free')} ubuntu@reztoration.greenfire.earth`).split(' ');
+// The server's key is known on this Mac under its number, so the name is checked against that.
+const SSH = (process.env.REZ_SSH || `-i ${path.join(os.homedir(), '.ssh/oracle_free')} -o HostKeyAlias=161.153.53.8 ubuntu@reztoration.greenfire.earth`).split(' ');
 const CARD_URL = process.env.REZ_CARD_URL || 'http://localhost:8520/api/tool/app_needs_you';
 const seenFile = path.join(root, 'data/signatures/messages-seen.json');
 const dry = process.argv.includes('--dry');
