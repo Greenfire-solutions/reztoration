@@ -178,9 +178,9 @@ async function load() {
   state.lands = lands;
   makeLabels(territories);
   getJSON('/api/stats').then(showStats).catch(() => {});
-  let saved = 'then';
-  try { saved = localStorage.getItem('rez-view') || 'then'; } catch {}
-  setMode(saved === 'today' ? 'today' : 'then');
+  // Every visit opens on the broken treaties. The view switch is still there, and a link
+  // to the businesses list (#businesses) still opens that view through routeFromHash below.
+  setMode('then');
   loadTreaties().catch(() => {});
   routeFromHash();
   maybeWelcome();
@@ -1005,7 +1005,6 @@ function drawBusinesses() {
 
 function setMode(m) {
   mode = m;
-  try { localStorage.setItem('rez-view', m); } catch {}
   document.body.dataset.mode = m;
   document.querySelectorAll('.mode button').forEach((b) => b.classList.toggle('on', b.dataset.mode === m));
   const today = m === 'today';
