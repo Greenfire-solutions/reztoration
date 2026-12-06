@@ -50,7 +50,7 @@ const CHROME = CHROME_CANDIDATES.find((p) => existsSync(p))
 const argv = process.argv.slice(2)
 const URL_ = argv[0]
 if (!URL_ || URL_.startsWith('--')) {
-  console.error('usage: node prove-page.mjs <url> [--expect "sel=n"]... [--min-nodes n] [--shot out.png] [--click sel] [--wait ms] [--advancing expr] [--gpu] [--timeout ms] [--allow-console] [--cookie name=value]')
+  console.error('usage: node prove-page.mjs <url> [--expect "sel=n"]... [--min-nodes n] [--shot out.png] [--click sel] [--wait ms] [--advancing expr] [--gpu] [--phone] [--timeout ms] [--allow-console] [--cookie name=value]')
   process.exit(1)
 }
 const flag = (n, d = null) => {
@@ -203,6 +203,15 @@ try {
   for (const c of flagAll('cookie')) {
     const i = c.indexOf('=')
     await send('Network.setCookie', { name: c.slice(0, i), value: c.slice(i + 1), url: new URL(URL_).origin }, sessionId)
+  }
+  /* --phone: a real phone, not a narrow desktop window (headless Chrome will not
+     go under 500px wide). iPhone 14 size, 3x pixels, touch, mobile viewport rules
+     and an iPhone Safari user agent, so the page takes every phone path it has. */
+  if (flag('phone')) {
+    const w = Number(flag('width', 390)) || 390, h = Number(flag('height', 844)) || 844
+    await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 3, mobile: true, screenWidth: w, screenHeight: h }, sessionId)
+    await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 }, sessionId)
+    await send('Emulation.setUserAgentOverride', { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1', platform: 'iPhone' }, sessionId)
   }
   await send('Page.navigate', { url: URL_ }, sessionId)
 

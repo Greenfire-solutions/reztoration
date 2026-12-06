@@ -20,7 +20,7 @@ const canvas = $('#map');
 // The map is then left out and everything else still works: search, lists, treaties, signing.
 let renderer = null;
 for (const antialias of [true, false]) {
-  try { renderer = new THREE.WebGLRenderer({ canvas, antialias, powerPreference: 'default' }); break; } catch (e) { console.warn('3D map unavailable:', e.message); }
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias, powerPreference: 'default' }); break; } catch (e) { console.warn('3D map unavailable:', e.message); if (!antialias) window.__rezReport?.('no-3d', e.message); }
 }
 function noMapNote(show) {
   let n = $('#nomap');
@@ -34,7 +34,7 @@ function noMapNote(show) {
 if (renderer) {
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.setSize(innerWidth, innerHeight);
-  canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); noMapNote(true); });
+  canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); noMapNote(true); window.__rezReport?.('3d-lost', ''); });
   canvas.addEventListener('webglcontextrestored', () => noMapNote(false));
 } else {
   noMapNote(true);
@@ -1133,7 +1133,7 @@ function makeRightHtml(t) {
 const signedKey = 'rez-signed';
 const mySigs = () => { try { return JSON.parse(localStorage.getItem(signedKey) || '{}'); } catch { return {}; } };
 const saveSigs = (o) => { try { localStorage.setItem(signedKey, JSON.stringify(o)); } catch {} };
-const deviceId = () => { try { let d = localStorage.getItem('rez-device'); if (!d) { d = crypto.randomUUID(); localStorage.setItem('rez-device', d); } return d; } catch { return ''; } };
+const deviceId = () => { try { let d = localStorage.getItem('rez-device'); if (!d) { d = crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, '0')).join(''); localStorage.setItem('rez-device', d); } return d; } catch { return ''; } };
 const postJSON = (u, data) => fetch(u, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) }).then(async (r) => ({ ok: r.ok, status: r.status, body: await r.json().catch(() => ({})) }));
 function nationWords(t) {
   const today = t.presentDayTribes || [];
@@ -1562,5 +1562,5 @@ function makeNationLabels(list) {
   }
 }
 
-load().catch((e) => { document.body.insertAdjacentHTML('beforeend', `<p style="position:fixed;top:45%;width:100%;text-align:center">The map could not load: ${esc(e.message)}</p>`); });
+load().then(() => { window.__rezLoaded = true; window.__rezReport?.('loaded', renderer ? 'map' : 'no map'); }).catch((e) => { window.__rezReport?.('load-failed', e?.stack || e?.message || String(e)); document.body.insertAdjacentHTML('beforeend', `<p style="position:fixed;top:45%;width:100%;text-align:center">The map could not load: ${esc(e.message)}</p>`); });
 window.__rez = { state, camera, controls, renderer, tre, tod, groups };

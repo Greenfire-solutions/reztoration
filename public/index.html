@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-LISC2v1R94i6G5TO2ZfX7kL9O6LzktVbLzzZapzId28='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; media-src https:; frame-src https://archive.org; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; media-src https:; frame-src https://archive.org; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Reztoration: broken treaties, and how to make them right</title>
 <meta name="description" content="A map of the treaties the United States broke with Native nations. See what was done wrong, what each nation has asked for to make it right, and sign for its restoration.">
 <link rel="canonical" href="https://reztoration.greenfire.earth/">
@@ -22,9 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.svg">
 <link rel="stylesheet" href="/style.css">
-<script type="importmap">
-{ "imports": { "three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/examples/jsm/" } }
-</script>
+<script src="/boot.js"></script>
 </head>
 <body>
 <canvas id="map"></canvas>
@@ -172,6 +170,6 @@
   <div class="info"></div>
 </dialog>
 
-<script type="module" src="/app.js"></script>
+<script src="/app.bundle.js"></script>
 </body>
 </html>

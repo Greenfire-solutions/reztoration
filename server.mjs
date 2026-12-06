@@ -41,6 +41,7 @@ function readJson(req) {
 }
 // Signing is only for a treaty with a documented wrong (or a nation's documented account).
 const signable = (id) => { const t = treaties.treaty(id); return t && t.canSign && !t.sameEventAs ? t : null; };
+const oops = { hour: 0, n: 0 };
 async function handlePost(req, res, p) {
   if (!String(req.headers['content-type'] || '').startsWith('application/json')) return send(res, 415, { error: 'send JSON' });
   const { body, tooBig, bad } = await readJson(req);
@@ -54,6 +55,17 @@ async function handlePost(req, res, p) {
   if (p === '/api/unsign') {
     const r = signatures.remove(body.id, body.token);
     return r.ok ? send(res, 200, r) : send(res, r.status, { error: r.error });
+  }
+  if (p === '/api/oops') {
+    // How far the page got on a visitor's device (see public/boot.js). Kept to the server log only,
+    // without the visitor's IP; capped so a flood cannot fill the disk.
+    const hour = Math.floor(Date.now() / 3600e3);
+    if (oops.hour !== hour) { oops.hour = hour; oops.n = 0; }
+    if (++oops.n > 3000) return send(res, 204, '');
+    const clean = (v, n) => String(v ?? '').replace(/[\u0000-\u001f\u007f]+/g, ' ').slice(0, n);
+    const line = { stage: clean(body.stage, 30), msg: clean(body.msg, 600), ua: clean(body.ua, 300), w: Number(body.w) || 0, h: Number(body.h) || 0, dpr: Number(body.dpr) || 0, at: clean(body.at, 60) };
+    console.log('[client] ' + JSON.stringify(line));
+    return send(res, 204, '');
   }
   if (p === '/api/tell') {
     const r = messages.send(body, visitorIp(req, behindProxy));

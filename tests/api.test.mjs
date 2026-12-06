@@ -248,14 +248,32 @@ test('where refuses coordinates that are not on Earth', async () => {
   assert.equal((await get('/api/where?lon=-200&lat=10')).status, 400);
 });
 
-test('the page carries a Content-Security-Policy that allows its importmap', async () => {
+test('the page runs on older phones: no import map, no inline script, the bundle is current', async () => {
   const html = (await get('/')).body;
   const csp = html.match(/http-equiv="Content-Security-Policy" content="([^"]+)"/)?.[1];
   assert.ok(csp, 'no CSP');
-  const map = html.match(/<script type="importmap">([\s\S]*?)<\/script>/)[1];
-  const { createHash } = await import('node:crypto');
-  assert.ok(csp.includes(`'sha256-${createHash('sha256').update(map).digest('base64')}'`), 'CSP hash does not match the importmap; recompute it');
+  assert.match(csp, /script-src 'self';/);
   assert.match(csp, /object-src 'none'/);
+  // Import maps need iOS 16.4: an older iPhone would never start the page.
+  assert.doesNotMatch(html, /importmap|type="module"/);
+  assert.ok(!/<script(?![^>]*\bsrc=)[^>]*>/.test(html), 'an inline script would be blocked by the CSP');
+  assert.match(html, /<script src="\/boot\.js"><\/script>[\s\S]*<script src="\/app\.bundle\.js"><\/script>/);
+  assert.equal((await get('/app.bundle.js')).status, 200);
+  // The bundle must be rebuilt from app.js: build a fresh copy and compare.
+  const { execFileSync } = await import('node:child_process');
+  const { readFileSync, mkdtempSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const out = mkdtempSync(tmpdir() + '/rezb-') + '/b.js';
+  const args = JSON.parse(readFileSync(new URL('../package.json', import.meta.url))).scripts.bundle.split(' ').slice(1).map((a) => (a.startsWith('--outfile=') ? `--outfile=${out}` : a)).filter((a) => a !== '--sourcemap');
+  const { fileURLToPath } = await import('node:url');
+  execFileSync(fileURLToPath(new URL('../node_modules/.bin/esbuild', import.meta.url)), args, { cwd: fileURLToPath(new URL('..', import.meta.url)), stdio: 'pipe' });
+  const strip = (x) => x.replace(/\n\/\/# sourceMappingURL=.*\n?$/, '').trim();
+  assert.equal(strip(readFileSync(out, 'utf8')), strip(readFileSync(new URL('../public/app.bundle.js', import.meta.url), 'utf8')), 'public/app.bundle.js is stale: run npm run bundle');
+});
+
+test('a device can report how far the page got, and nothing else is kept', async () => {
+  const r = await fetch(BASE + '/api/oops', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ stage: 'test', msg: 'x', ua: 'test', w: 1, h: 1 }) });
+  assert.equal(r.status, 204);
 });
 
 // ---------- treaties ----------

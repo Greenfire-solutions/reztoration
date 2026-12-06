@@ -13,7 +13,8 @@
     "packet": "node scripts/packet.mjs",
     "messages:check": "node scripts/messages-check.mjs",
     "messages:live": "ssh -i ~/.ssh/oracle_free -o HostKeyAlias=161.153.53.8 ubuntu@reztoration.greenfire.earth 'sudo -u rez env REZ_SIGNATURES_DIR=/var/lib/reztoration/signatures node /opt/reztoration/scripts/messages.mjs'",
-    "check": "node scripts/research/check-findings.mjs && npm test && npm run test:pages"
+    "check": "npm run bundle && node scripts/research/check-findings.mjs && npm test && npm run test:pages",
+    "bundle": "esbuild public/app.js --bundle --format=iife --target=es2019,safari14,chrome80,firefox78 --minify --sourcemap --legal-comments=none --outfile=public/app.bundle.js"
   },
   "keywords": [],
   "author": "",
@@ -23,5 +24,8 @@
     "d3-geo": "^3.1.1",
     "polygon-clipping": "^0.15.7",
     "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
   }
 }
