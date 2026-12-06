@@ -410,3 +410,6 @@ details.remedy[open] > summary .rp { color: var(--ink); }
 
 .signbar { height: 8px; border-radius: 999px; background: rgba(255,255,255,.08); overflow: hidden; margin: 2px 0 6px; }
 .signbar i { display: block; height: 100%; background: #d9462f; border-radius: 999px; }
+
+/* Shown when the device cannot open the 3D map; the rest of the site still works. */
+.nomap { position: fixed; left: 50%; top: 40%; transform: translate(-50%, -50%); width: min(88vw, 420px); margin: 0; padding: 16px 18px; background: #1a1411; border: 1px solid #5a4c40; border-radius: 12px; color: #f2e8d8; font: 15px/1.5 Inter, system-ui, sans-serif; text-align: center; z-index: 1; }

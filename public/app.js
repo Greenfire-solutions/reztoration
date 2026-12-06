@@ -16,9 +16,29 @@ const getJSON = (u) => fetch(u).then((r) => (r.ok ? r.json() : Promise.reject(ne
 
 // ---------- scene ----------
 const canvas = $('#map');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-renderer.setSize(innerWidth, innerHeight);
+// A phone can refuse a 3D context (Low Power Mode, low memory, many tabs, some in-app browsers).
+// The map is then left out and everything else still works: search, lists, treaties, signing.
+let renderer = null;
+for (const antialias of [true, false]) {
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias, powerPreference: 'default' }); break; } catch (e) { console.warn('3D map unavailable:', e.message); }
+}
+function noMapNote(show) {
+  let n = $('#nomap');
+  if (!show) { if (n) n.hidden = true; return; }
+  if (!n) {
+    document.body.insertAdjacentHTML('beforeend', '<p id="nomap" class="nomap" role="status">The 3D map could not open on this device. Search, the list of broken treaties and everything else still work. Closing other tabs or turning off Low Power Mode and reloading may bring the map back.</p>');
+    n = $('#nomap');
+  }
+  n.hidden = false;
+}
+if (renderer) {
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setSize(innerWidth, innerHeight);
+  canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); noMapNote(true); });
+  canvas.addEventListener('webglcontextrestored', () => noMapNote(false));
+} else {
+  noMapNote(true);
+}
 const scene = new THREE.Scene();
 scene.background = new THREE.Color('#0d0b0a');
 scene.fog = new THREE.Fog('#0d0b0a', 900, 2200);
@@ -50,7 +70,7 @@ scene.add(sun);
 addEventListener('resize', () => {
   camera.aspect = innerWidth / innerHeight;
   camera.updateProjectionMatrix();
-  renderer.setSize(innerWidth, innerHeight);
+  renderer?.setSize(innerWidth, innerHeight);
 });
 
 // Map units are [x, z] with z pointing south. A Shape lives in XY, so we store (x, -z)
@@ -861,7 +881,7 @@ document.addEventListener('pointerdown', (e) => { const m = document.querySelect
 
 // ---------- loop ----------
 const clock = new THREE.Clock();
-renderer.setAnimationLoop(() => {
+renderer?.setAnimationLoop(() => {
   const dt = Math.min(clock.getDelta(), 0.05);
   if (flight) {
     flight.t = Math.min(1, flight.t + dt / 1.2);
